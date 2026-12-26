@@ -115,12 +115,13 @@
  "kurama": {
   "atual": 123,
   "cena": 0,
+      "foto": "img/kurama-ultimate.webp",
   "gat": 0,
   "integ": 90,
   "ocultar": false,
   "rel": -2
  },
- "dojutsu": {"acesso": "Somente com o chakra da Kurama", "aparencia": "Olhos dourados brilhantes com pupila vertical", "foto": "img/ketsugan.webp", "habilidades": ["Percepção de futuro: prever os movimentos dos adversários", "Cópia da signature da persona que o acompanha", "Modo Sincronização: ele e a persona se juntam em um só, com buffs e mais jutsus da persona"], "nivel": 1, "nome": "Ketsugan do Eco Futuro", "nota": "As personas são ecos das pessoas, não envelhecem.", "persona": "Menma"},  "rec": {
+ "dojutsu": {"acesso": "Somente com o chakra da Kurama", "aparencia": "Olhos dourados brilhantes com pupila vertical", "foto": "img/ketsugan.webp", "habilidades": ["Percepção de futuro: prever os movimentos dos adversários", "Cópia da signature da persona que o acompanha", "Modo Sincronização: ele e a persona se juntam em um só, com buffs e mais jutsus da persona"], "nivel": 1, "nome": "Ketsugan do Eco Futuro", "nota": "As personas são ecos das pessoas, não envelhecem.", "persona": "Menma", "efeitosPorPersona": {"geral": "Acesso ao chakra completo da persona + buff de +10% dos atributos da persona somados aos dele (nível 1).", "menma": "Além da regra geral, o manto da Kurama Negra como defesa viva e a presença de ódio (intimidação); preço: a influência do eco sobre ele.", "naruto": "Só a regra geral (nada além foi definido)."}, "niveis": [{"nivel": 1, "itens": ["Acesso somente com o chakra da Kurama", "Percepção de futuro — prevê os movimentos dos adversários", "Cópia da signature da persona ativa", "Modo Sincronização"]}, {"nivel": "2 em diante", "itens": ["Em breve — ainda não definido."]}], "possibilidade": "O Kenji pode vir a despertar o Sharingan — condições ainda não definidas."},  "personas": [{"id": "menma", "nome": "Menma", "status": "Persona atual", "desbloqueada": true, "signature": {"nome": "Dai Rasenringu"}, "sincronizacao": [{"nome": "Nove Bestas Mascaradas", "rank": "S", "custoEfetivo": 100, "modelo": "partição", "nota": "Execução efetivo 100. O Menma separa uma porção do chakra da Sincronização e a divide entre as nove bestas; cada besta luta com a própria fatia; quando uma besta é derrotada, ela volta a ser uma raposinha de uma cauda, e o que sobrou da fatia pode se recombinar e retornar."}], "ultimate": {"nome": "Bijūdama da Kurama Negra", "rank": "S+", "custoBruto": 1152, "custoEfetivo": 800, "nota": "Pago do chakra da Sincronização."}}, {"id": "naruto", "nome": "Naruto Uzumaki (início)", "status": "Bloqueada", "desbloqueada": false, "signature": {"nome": "Kage Bunshin no Jutsu", "rank": "B", "custoBruto": 36, "custoEfetivo": 25, "foto": "img/kage-bunshin.webp", "nota": "Execução bruto 36, efetivo 25, mais divisão: o chakra atual do Kenji (depois de pagar a execução) é dividido igualmente entre ele e os clones; cada clone tem a própria fatia como reserva e paga os jutsus dela; quando o clone se desfaz, o que sobrou da fatia volta pro Kenji, junto com a memória do que o clone viveu."}, "sincronizacao": [{"nome": "Kage Shuriken no Jutsu", "rank": "C", "custoEfetivo": 13, "foto": "img/fuuma-shuriken.webp", "nota": "O custo é a transformação do clone (um Henge), efetivo 13, pago da fatia do próprio clone transformado na Fūma Shuriken."}], "ultimate": {"nome": "Tajuu Kage Bunshin no Jutsu", "rank": "A", "custoBruto": 72, "custoEfetivo": 50, "foto": "img/tajuu-kage-bunshin.webp", "nota": "Execução bruto 72, efetivo 50, mais a mesma divisão (muitos clones, fatias pequenas — só vale a pena com um pool grande, como o da Sincronização)."}}], "notaFusao": "Ecos da mesma pessoa, do mesmo universo, se fundem: a versão mais antiga vira a forma padrão, com a memória dela e todas as suas habilidades. Ecos de universos diferentes não se fundem. Exemplo: se um dia existir o eco do Naruto do Exame Chunin, ele sobrepõe o eco do Naruto do início.", "rec": {
   "bem": true,
   "chakra": 166,
   "folego": 101,
@@ -212,7 +213,7 @@
   {
    "id": "j10",
    "custo": "15, 27, 39, 51",
-   "estado": "Bloqueado",
+   "estado": "Ainda não",
    "nome": "Ilusão que prende",
    "nota": "Regra do mundo. Chance = 50 + Genjutsu − (Sabedoria + Empatia do alvo) ÷ 2. Quebra com Kai.",
    "o": 10,
@@ -253,8 +254,7 @@
    "nota": "Rank S+. Signature do Menma, que o Kenji possui pela habilidade do dōjutsu (persona atual). Dano base 1280 em área de 100 m, um d20 para cada um na área; o anel destrói terreno e construções. Efetivo hoje 800: o Kenji soma 289 (166 dele + 123 da reserva da Kurama) — ele não paga esse jutsu; se sair, é a Kurama lançando por ele. Ter não é saber usar.",
    "o": 14,
    "tipo": "Ninjutsu, rank S+",
-   "foto": "img/dai-rasenringu.webp"}, {"id": "j15", "custo": "Pela habilidade", "estado": "Possui pela habilidade", "nome": "Kage Bunshin no Jutsu", "nota": "Signature do eco do Naruto do início, que o Kenji possui pela habilidade do dōjutsu enquanto essa persona o acompanhar. Ter não é saber usar.", "o": 15, "tipo": "Ninjutsu", "foto": "img/kage-bunshin.webp"}, {"id": "j16", "custo": "Pela habilidade", "estado": "Possui pela habilidade — Sincronização", "nome": "Tajuu Kage Bunshin no Jutsu", "nota": "Ultimate do eco do Naruto do início: a versão em massa do Kage Bunshin, acessível em Sincronização. Custo de chakra altíssimo para uma criança de 6 anos — os números são do Victor, a definir.", "o": 16, "tipo": "Ninjutsu", "foto": "img/tajuu-kage-bunshin.webp"}, {"id": "j17", "custo": "Pela habilidade", "estado": "Possui pela habilidade — Sincronização", "nome": "Kage Shuriken no Jutsu (truque da Fūma Shuriken falsa)", "nota": "O truque que Naruto e Sasuke usaram contra Zabuza: um clone transformado na Fūma Shuriken gigante que é arremessada, com a de verdade escondida na sombra dela.", "o": 17, "tipo": "Ninjutsu", "foto": "img/fuuma-shuriken.webp"}, {"id": "j18", "custo": "Pela habilidade", "estado": "Possui pela habilidade — Sincronização", "nome": "Sexy no Jutsu", "nota": "Outra técnica do eco do Naruto do início, acessível em Sincronização.", "o": 18, "tipo": "Ninjutsu"
-  }
+   "foto": "img/dai-rasenringu.webp"}
  ],
  "itens": [
   {
