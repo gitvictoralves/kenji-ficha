@@ -131,7 +131,7 @@
  "jutsus": [
   {
    "id": "j01",
-   "custo": "",
+   "custo": "sem chakra",
    "estado": "Aprendendo",
    "nome": "Folha na testa",
    "nota": "Segurou de olhos abertos (42 contra 53). De olhos fechados ainda não (99, 91 e 61 contra 43).",
@@ -140,7 +140,7 @@
   },
   {
    "id": "j02",
-   "custo": "",
+   "custo": "sem chakra",
    "estado": "Aprendendo",
    "nome": "Selos de mão básicos",
    "nota": "Carneiro, Cobra, Tigre e seguintes, ainda sem chakra.",
@@ -154,7 +154,7 @@
    "nome": "Bunshin",
    "nota": "Selos Carneiro, Cobra, Tigre. Clones sem corpo, somem ao toque. Máximo 1 + Controle ÷ 15 (o exame de formatura pede 3). Manter: 1 por rodada. Byakugan e Sharingan veem através.",
    "o": 3,
-   "tipo": "Academia, rank E (confirmado)"
+   "tipo": "Academia, rank E"
   },
   {
    "id": "j04",
@@ -163,7 +163,7 @@
    "nome": "Henge",
    "nota": "Vira outra pessoa ou objeto parecido, sem ganhar força. Manter: 2 por rodada em luta ou por minuto fora. Dano ou susto: 50 + Controle − dano para não desfazer.",
    "o": 4,
-   "tipo": "Academia, rank E (confirmado)"
+   "tipo": "Academia, rank E"
   },
   {
    "id": "j05",
@@ -172,7 +172,7 @@
    "nome": "Kawarimi",
    "nota": "1 por rodada, depois do acerto e antes do dano, objeto a até 5 m. Chance = 50 + Velocidade − Precisão do atacante.",
    "o": 5,
-   "tipo": "Academia, rank E (confirmado, reação)"
+   "tipo": "Academia, rank E"
   },
   {
    "id": "j06",
@@ -181,7 +181,7 @@
    "nome": "Nawanuke",
    "nota": "Solta de corda: 50 + Destreza + Controle ÷ 2 − aperto (nó comum 20, ninja 40, fio de aço +20).",
    "o": 6,
-   "tipo": "Academia (rank não confirmado)"
+   "tipo": "Academia"
   },
   {
    "id": "j07",
@@ -190,7 +190,7 @@
    "nome": "Kakuremino",
    "nota": "Pano com a cor do lugar. Parado, quem procura testa 50 + Percepção − (Destreza + Armas ninja); andando, −20.",
    "o": 7,
-   "tipo": "Academia (rank não confirmado; Rin no Sho)"
+   "tipo": "Academia"
   },
   {
    "id": "j08",
@@ -199,7 +199,7 @@
    "nome": "Subir em árvore",
    "nota": "Manter: 1 por rodada em luta ou por minuto fora.",
    "o": 8,
-   "tipo": "Treino de controle (sem rank)"
+   "tipo": "Treino de controle"
   },
   {
    "id": "j09",
@@ -208,7 +208,7 @@
    "nome": "Andar sobre a água",
    "nota": "Manter: 2 por rodada em luta ou por minuto fora. Cair na água acaba com a técnica.",
    "o": 9,
-   "tipo": "Treino de controle (sem rank)"
+   "tipo": "Treino de controle"
   },
   {
    "id": "j10",
@@ -222,11 +222,11 @@
   {
    "id": "j11",
    "custo": "3",
-   "estado": "Bloqueado",
+   "estado": "Ainda não",
    "nome": "Liberação de Vento fraca",
    "nota": "Só depois de descobrir o Vento em cena e treinar com supervisão. Utilidade, dano 2 + Ninjutsu ÷ 10.",
    "o": 11,
-   "tipo": "Elemental (criação da campanha)"
+   "tipo": "Ninjutsu, Vento"
   },
   {
    "id": "j12",
@@ -235,7 +235,7 @@
    "nome": "Kai",
    "nota": "1 PA. Quebra genjutsu comum em si; no outro, encostando, custa o dobro.",
    "o": 12,
-   "tipo": "Academia (sem rank oficial)"
+   "tipo": "Academia"
   },
   {
    "id": "j13",
@@ -244,17 +244,37 @@
    "nome": "Sennen Goroshi",
    "nota": "Só pelas costas de alvo distraído: 1 de dano, o alvo perde 1 PA na próxima rodada.",
    "o": 13,
-   "tipo": "Taijutsu de brincadeira (rank não confirmado)"
+   "tipo": "Taijutsu"
   },
   {
      "id": "j14",
    "custo": "1152",
    "estado": "Possui pela habilidade",
    "nome": "Dai Rasenringu",
-   "nota": "Rank S+. Signature do Menma, que o Kenji possui pela habilidade do dōjutsu (persona atual). Dano base 1280 em área de 100 m, um d20 para cada um na área; o anel destrói terreno e construções. Efetivo hoje 800: o Kenji soma 289 (166 dele + 123 da reserva da Kurama) — ele não paga esse jutsu; se sair, é a Kurama lançando por ele. Ter não é saber usar.",
+   "nota": "Persona atual (Menma) — signature. Rank S+. Signature do Menma, que o Kenji possui pela habilidade do dōjutsu (persona atual). Dano base 1280 em área de 100 m, um d20 para cada um na área; o anel destrói terreno e construções. Efetivo hoje 800: o Kenji soma 289 (166 dele + 123 da reserva da Kurama) — ele não paga esse jutsu; se sair, é a Kurama lançando por ele. Ter não é saber usar.",
    "o": 14,
    "tipo": "Ninjutsu, rank S+",
-   "foto": "img/dai-rasenringu.webp"}
+   "foto": "img/dai-rasenringu.webp"
+    },
+    {
+      "id": "j15",
+      "custo": "100 + partição",
+      "estado": "Possui pela habilidade",
+      "nome": "Nove Bestas Mascaradas",
+      "nota": "Persona atual (Menma) — Sincronização. Execução com efetivo 100: ele separa uma porção do chakra da Sincronização, dividida entre as nove bestas; cada besta luta com a própria fatia. Derrotada, uma besta volta a ser uma raposinha de uma cauda, e o que sobrou pode se recombinar e retornar.",
+      "o": 15,
+      "tipo": "Ninjutsu, rank S",
+      "foto": "img/nove-bestas.webp"
+    },
+    {
+      "id": "j16",
+      "custo": "1152",
+      "estado": "Possui pela habilidade",
+      "nome": "Bijūdama da Kurama Negra",
+      "nota": "Persona atual (Menma) — ultimate. Dano em camadas: 2560 no epicentro (até 30 m), 1280 até 100 m e 640 até 200 m, com um d20 para cada um na área. Precisa de uma rodada de carga. Efetivo 800, pago do chakra da Sincronização. Cada uso desgasta o selo em −5 de integridade.",
+      "o": 16,
+      "tipo": "Ninjutsu, rank S+",
+      "foto": "img/bijuudama-negra.webp"}
  ],
  "itens": [
   {
