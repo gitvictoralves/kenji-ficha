@@ -1082,7 +1082,7 @@ function viewOf(l,it){
  if(l==="itens")return[h("h4",{},it.nome||"Sem nome"),h("div",{class:"meta"},it.qtd?h("span",{},"× "+it.qtd):null,it.onde?h("span",{},it.onde):null),it.nota?h("p",{},it.nota):null];
  return[it.foto?h("button",{type:"button",class:"face","data-zoom":it.foto,"data-cap":it.nome||""},h("img",{src:it.foto,alt:it.nome||"",loading:"lazy"})):null,h("h4",{},it.nome||"Sem nome"),h("div",{class:"meta"},it.quem?h("span",{},it.quem):null),it.nota?h("p",{},it.nota):null].filter(Boolean)}
 const JF={q:"",tipo:"",rank:"",pag:1};
-const jRank=t=>{const m=String(t||"").match(/rank\s+([A-Za-z][+-]?)/);return m?m[1]:"Sem rank"};
+const jRank=t=>{const m=String(t||"").match(/rank\s+([SABCDE][+-]?)/);return m?m[1]:"Sem rank"};
 const jTipo=t=>String(t||"").split(",")[0].trim()||"Outro";
 function jFilt(all){const q=JF.q.trim().toLowerCase();const f=all.filter(it=>{if(q&&!(String(it.nome||"").toLowerCase().includes(q)||String(it.tipo||"").toLowerCase().includes(q)||String(it.nota||"").toLowerCase().includes(q)))return false;if(JF.tipo&&jTipo(it.tipo)!==JF.tipo)return false;if(JF.rank&&jRank(it.tipo)!==JF.rank)return false;return true});const pages=Math.max(1,Math.ceil(f.length/10));if(JF.pag>pages)JF.pag=pages;return{list:f.slice((JF.pag-1)*10,JF.pag*10),total:f.length,pages}}
 function jCusto(x){const b=x.custoBruto!=null?"bruto "+x.custoBruto+", ":"";const e=x.custoEfetivo!=null?"efetivo "+x.custoEfetivo:"";return(b+e).trim()}
