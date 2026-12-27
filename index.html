@@ -890,7 +890,7 @@ const vidaDia=()=>a("vig")/2+a("est")/4+a("vig")/6+(a("vig")+a("est"))/12;
 const perV=n=>{const p=S.ficha.per.find(x=>x.n===n);if(!p)return null;return p.b?a(p.b)+num(p.p):null};
 const prof=n=>num(S.ficha.per.find(x=>x.n===n)?.p);
 const ctrl=()=>perV("Controle de Chakra")??0;
-const eff=b=>Math.max(1,Math.ceil(b*50/(50+ctrl())));
+const eff=b=>Math.max(1,b);
 const rank=v=>v>=93?"S+":v>=80?"S":v>=65?"A":v>=50?"B":v>=35?"C":v>=20?"D":v>=10?"E":"F";
 const teto=g=>Math.round((3*g+100)/4);
 const desvio=()=>(2*D().vel+a("per"))/3;
@@ -1150,7 +1150,7 @@ function drawCombate(){const p=penalty();
 
 /* ---------- lists (view + edit) ---------- */
 function viewOf(l,it){
- if(l==="jutsus"){const b=num(it.custo);return[it.foto?h("button",{type:"button",class:"face","data-zoom":it.foto,"data-cap":it.nome||""},h("img",{src:it.foto,alt:it.nome||"",loading:"lazy"})):null,h("h4",{},it.nome||"Sem nome",h("span",{class:"stamp"+(it.estado==="Possui pela habilidade"?" persona":"")},it.estado||""),h("span",{class:"rank rank-"+(jRank(it.tipo)||"sem").toLowerCase().replace("+","plus").replace(" ","-")},"rank "+(jRank(it.tipo)||"Sem rank"))),h("div",{class:"meta"},it.tipo?h("span",{},it.tipo):null,it.custo?h("span",{},"Custo "+it.custo+(b?" · o Kenji paga "+eff(b):"")):null),it.nota?h("p",{},it.nota):null].filter(Boolean)}
+ if(l==="jutsus"){const b=num(it.custo);return[it.foto?h("button",{type:"button",class:"face","data-zoom":it.foto,"data-cap":it.nome||""},h("img",{src:it.foto,alt:it.nome||"",loading:"lazy"})):null,h("h4",{},it.nome||"Sem nome",h("span",{class:"stamp"+(it.estado==="Possui pela habilidade"?" persona":"")},it.estado||""),h("span",{class:"rank rank-"+(jRank(it.tipo)||"sem").toLowerCase().replace("+","plus").replace(" ","-")},"rank "+(jRank(it.tipo)||"Sem rank"))),h("div",{class:"meta"},it.tipo?h("span",{},it.tipo):null,it.custo?h("span",{},"Custo "+it.custo+""):null),it.nota?h("p",{},it.nota):null].filter(Boolean)}
  if(l==="itens")return[h("h4",{},it.nome||"Sem nome"),h("div",{class:"meta"},it.qtd?h("span",{},"× "+it.qtd):null,it.onde?h("span",{},it.onde):null),it.nota?h("p",{},it.nota):null];
  return[it.foto?h("button",{type:"button",class:"face","data-zoom":it.foto,"data-cap":it.nome||""},h("img",{src:it.foto,alt:it.nome||"",loading:"lazy"})):null,h("h4",{},it.nome||"Sem nome"),h("div",{class:"meta"},it.quem?h("span",{},it.quem):null),it.nota?h("p",{},it.nota):null].filter(Boolean)}
 const JF={q:"",tipo:"",rank:"",pag:1};
