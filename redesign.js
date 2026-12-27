@@ -46,7 +46,7 @@
     }
     return null;
   }
-  function rankDoTipo(j) { var m = /rank\s*([A-Z]\+?)/i.exec((j && j.tipo) || ""); return m ? m[1] : null; } function execucaoDe(nota) {
+  function custoDoJutsu(j) { if (!j) return null; if (j.custoBruto != null) return Number(j.custoBruto); if (j.custo != null && String(j.custo) !== "") return Number(j.custo); return null; } function rankDoTipo(j) { var m = /rank\s*([A-Z]\+?)/i.exec((j && j.tipo) || ""); return m ? m[1] : null; } function execucaoDe(nota) {
     var m = /execu[^0-9]*?(\d+)/i.exec(String(nota || ""));
     return m ? Number(m[1]) : null;
   }
@@ -110,14 +110,14 @@
       habs += habCard("Signature", {
         nome: sig.nome,
         rank: sig.rank || (jSig && jSig.rank) || rankDoTipo(jSig),
-        custoBruto: (sig.custoBruto != null) ? sig.custoBruto : execucaoDe(sinc.nota),
+        custoBruto: (sig.custoBruto != null) ? sig.custoBruto : (custoDoJutsu(jSig) != null ? custoDoJutsu(jSig) : execucaoDe(sinc.nota)),
         foto: sig.foto || (jSig && jSig.foto),
         nota: sig.nota || ""
       });
       habs += habCard("Sincronização", {
         nome: sinc.nome,
         rank: sinc.rank || (jSinc && jSinc.rank) || rankDoTipo(jSinc),
-        custoBruto: (sinc.custoBruto != null) ? sinc.custoBruto : custoDaNota(sinc.nota),
+        custoBruto: (sinc.custoBruto != null) ? sinc.custoBruto : (execucaoDe(sinc.nota) != null ? execucaoDe(sinc.nota) : custoDaNota(sinc.nota)),
         foto: sinc.foto || (jSinc && jSinc.foto),
         nota: sinc.nota || ""
       });
@@ -158,9 +158,9 @@
       var div = document.createElement("div");
       div.className = "rd-selo-camadas";
       div.innerHTML =
-        '<div class="camada"><i>Camada 1</i><b>Contenção</b><span>O selo segura a Kurama dentro do Kenji.</span></div>' +
-        '<div class="camada"><i>Camada 2</i><b>Abafamento</b><span>A energia da raposa não vaza para fora.</span></div>' +
-        '<div class="camada"><i>Camada 3</i><b>Chave externa</b><span>Só abre com a chave — e com a permissão do Kenji.</span></div>' +
+        '<div class="camada"><i>Camada 1</i><b>Jaula</b><span>O selo segura a Kurama dentro do Kenji.</span></div>' +
+        '<div class="camada"><i>Camada 2</i><b>Mordaça</b><span>A energia da raposa não vaza para fora.</span></div>' +
+        '<div class="camada"><i>Camada 3</i><b>Coleira</b><span>Só abre com a chave — e com a permissão do Kenji.</span></div>' +
         '<div class="camada"><i>Camada 4</i><b>Âncora</b><span>A rede da vontade do Kenji mantém o selo firme.</span></div>';
       selo.parentNode.insertBefore(div, selo);
     }
