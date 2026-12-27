@@ -70,8 +70,8 @@
     for (var j = 0; j < campos.length; j++) {
       if (campos[j].value === NOTA_ANTIGA) campos[j].value = NOTA_NOVA;
     }
-    try { if (typeof DEF !== "undefined" && DEF && DEF.fotoChakra) DEF.fotoChakra = CHAKRA_NOVO; } catch (e) {}
-    try { if (window.__SEED && window.__SEED.fotoChakra) window.__SEED.fotoChakra = CHAKRA_NOVO; } catch (e) {}
+    try { if (typeof S !== "undefined" && S && S.fotoChakra) { S.fotoChakra.src = CHAKRA_NOVO; S.fotoChakra.nota = NOTA_NOVA; } } catch (e) {} try { if (typeof DEF !== "undefined" && DEF && DEF.fotoChakra && typeof DEF.fotoChakra === "object") { DEF.fotoChakra.src = CHAKRA_NOVO; DEF.fotoChakra.nota = NOTA_NOVA; } } catch (e) {}
+    try { if (window.__SEED && window.__SEED.fotoChakra && typeof window.__SEED.fotoChakra === "object") { window.__SEED.fotoChakra.src = CHAKRA_NOVO; window.__SEED.fotoChakra.nota = NOTA_NOVA; } } catch (e) {}
   }
 
   /* ---------- Personas: cartoes com foto ---------- */
