@@ -34,7 +34,7 @@
     return n >= 1000 ? String(Math.floor(n / 1000)) + "." + String(n % 1000).padStart(3, "0") : String(n);
   }
   function dados() {
-    try { if (window.__SEED) return window.__SEED; } catch (e) {}
+    try { if (typeof S !== "undefined" && S && S.personas) return S; } catch (e) {} try { if (typeof DEF !== "undefined" && DEF && DEF.personas) return DEF; } catch (e) {} try { if (window.__SEED) return window.__SEED; } catch (e) {}
     try { if (typeof DEF !== "undefined" && DEF) return DEF; } catch (e) {}
     return null;
   }
