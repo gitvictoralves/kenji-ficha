@@ -883,9 +883,8 @@ const A=()=>S.ficha.atr,a=k=>num(A()[k]);
 const v3=()=>({nin:(3*a("cha")+2*a("sab")+2*a("int")+a("des")+a("est"))/9,gen:(3*a("cha")+2*a("int")+2*a("emp")+a("per")+a("sab"))/9,tai:(3*a("agi")+2*a("for")+2*a("des")+a("vig")+a("cha"))/9,vel:(4*a("agi")+2*a("per")+a("for")+a("est")+a("cha"))/9});
 const D=()=>{if(S.ficha.derivAuto!==false){const v=v3();for(const k in v)v[k]=Math.round(v[k]*10)/10;return v}const d=S.ficha.deriv;return{nin:num(d.nin),gen:num(d.gen),tai:num(d.tai),vel:num(d.vel)}};
 const gch=()=>num(S.ficha.gen?.cha);
-/* linhagem (regras revisadas §7, aprovadas 26/12): Reserva Transbordante Uzumaki = + genética de Chakra ÷ 4 */
-const resTrans=()=>Math.floor(gch()/4);
-const maxes=()=>({vida:80+2*a("vig")+a("est"),chakra:40+3*a("cha")+a("est")+resTrans(),folego:30+2*a("est")+a("agi")});
+/* reserva própria de chakra: tabela por faixa do atributo de Chakra (regras revisadas §1) */
+const faixaCha=v=>v>=93?2300:v>=80?1800:v>=65?1270:v>=50?850:v>=35?550:v>=20?300:v>=10?120:30;const maxes=()=>({vida:80+2*a("vig")+a("est"),chakra:faixaCha(a("cha")),folego:30+2*a("est")+a("agi")});
 const vidaDia=()=>a("vig")/2+a("est")/4+a("vig")/6+(a("vig")+a("est"))/12;
 const perV=n=>{const p=S.ficha.per.find(x=>x.n===n);if(!p)return null;return p.b?a(p.b)+num(p.p):null};
 const prof=n=>num(S.ficha.per.find(x=>x.n===n)?.p);
@@ -910,7 +909,7 @@ const has=k=>S.itens.some(i=>(i.nome||"").toLowerCase().includes(k)&&num(i.qtd||
 const idade=()=>num(S.ficha.idade)||6;
 function penalty(){const m=maxes(),f=num(S.rec.folego)/m.folego,lost=1-num(S.rec.vida)/m.vida;
  const bem=S.rec.bem!==false;const fol=bem?(f<=.1?-7:f<=.25?-3:0):(f<=.25?-7:f<=.5?-3:0);const fer=-5*Math.min(3,Math.max(0,Math.floor(lost*4+1e-9)));return{fol,fer,tot:fol+fer}}
-const kMax=()=>Math.floor((55+7*idade()+3*ctrl()/2)*(0.5+num(S.kurama.integ)/200));
+const kMax=()=>{const v=a("cha");return v>=93?1500:v>=80?1250:v>=65?1000:v>=50?750:v>=35?500:250;};
 const kCalma=()=>clamp(50+ctrl()+num(S.kurama.rel)*2-(15+num(S.kurama.gat)*10),5,95);
 const knows=name=>S.jutsus.some(j=>(j.nome||"").toLowerCase().startsWith(name.toLowerCase())&&j.estado==="Sabe");
 /* técnicas rank E e manutenção (regras revisadas §10, aprovadas 26/12) */
@@ -945,7 +944,7 @@ function barEl(k,l,c,f,onBump,onFull){const dual=k==="chakra";return h("div",{cl
   h("button",{type:"button",class:"wide2",on:{click:()=>{onBump(num($("rg-"+k).value));$("rg-"+k).value=""}}},"Recuperar")),
  h("div",{class:"f"},f))}
 $("res").append(...RES.map(([k,l,c,f])=>barEl(k,l,c,"Máximo = "+f,d=>bump(k,d),()=>{S.rec[k]=maxes()[k];saveDoc("rec");refresh(true)})));
-$("k-bar").append(barEl("kurama","Chakra da Kurama","#d9462b","Separado dos 145 próprios",d=>kbump(d),()=>{S.kurama.atual=kMax();saveDoc("kurama");refresh(true)}));
+$("k-bar").append(barEl("kurama","Chakra da Kurama","#d9462b","Separado dos "+fmt(maxes().chakra)+" próprios",d=>kbump(d),()=>{S.kurama.atual=kMax();saveDoc("kurama");refresh(true)}));
 function bump(k,d){const m=maxes()[k];S.rec[k]=clamp(Math.round((num(S.rec[k])+d)*10)/10,0,m);saveDoc("rec");if(k==="vida")vidaCheck();refresh(true)}
 function vidaCheck(){const m=maxes();$("vf-banner").hidden=!(num(S.rec.vida)<=0&&num(S.rec.vontade)>=1);if($("duelo").checked&&!L.dueloEnd&&num(S.rec.vida)<=m.vida/2){L.dueloEnd=true;dueloMsg("A Jun parou o duelo: o Kenji chegou à metade da Vida.",false)}}
 function dueloMsg(t,win){$("duelo-txt").textContent=t;const b=$("duelo-banner");b.hidden=false;b.classList.toggle("win",!!win);toast(t);if($("d-log").checked)addLog("Rodada "+L.r+": "+t)}
@@ -1230,7 +1229,7 @@ document.querySelectorAll("[data-reset]").forEach(b=>b.addEventListener("click",
 const CAL_BASE=2028; // Ano n começa em abril de CAL_BASE+n
 const MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
 const EVS=[ // m (1-12), d, fim opcional {m2,d2}, t = título, k = cn (cânone) ou cp (campanha), x = nota, f = férias/feriado
- {m:4,d:2,t:"Primeiro dia de Academia: cerimônia de entrada",k:"cp",x:"Começo do ano letivo. A Jun recebe a turma de 42 alunos.",f:1},
+ {m:4,d:2,t:"Primeiro dia de Academia: cerimônia de entrada",k:"cp",x:"Começo do ano letivo. A Jun recebe a turma de 43 alunos.",f:1},
  {m:4,d:1,m2:4,d2:10,t:"Hanami: cerejeiras floridas",k:"cp",x:"Piqueniques de família debaixo das árvores."},
  {m:4,d:2,m2:4,d2:6,t:"Semana 1: sentir o chakra, folha, selos sem chakra, postura",k:"cp"},
  {m:4,d:9,m2:4,d2:20,t:"Semanas 2 e 3: fio de chakra nos selos, taijutsu leve, mira com ferramenta de treino, história, matemática e tática",k:"cp"},
@@ -1315,7 +1314,7 @@ function keRoll(base,what){const c=clamp(50+a("emp")-keDif(base),5,95),r=rnd(100
  if($("d-log").checked)addLog("Sentir emoção ("+what+"): chance "+c+", rolou "+r+". "+(ok?"Sentiu.":"Não sentiu."))}
 $("ke-dir").addEventListener("click",()=>keRoll(30,"raiva dirigida a ele"));$("ke-amb").addEventListener("click",()=>keRoll(45,"clima ruim no lugar"));
 function drawLin(){$("lin").replaceChildren(
- h("li",{},h("b",{},"Reserva transbordante (Uzumaki): "),"+"+resTrans()+" de Chakra máximo (genética de Chakra "+fmt(gch())+" ÷ 4). Enche mais e demora mais para encher do zero."),
+ h("li",{},h("b",{},"Reserva transbordante (Uzumaki): "),"reserva própria pela tabela por faixa do atributo de Chakra ("+fmt(maxes().chakra)+" de Chakra máximo; genética de Chakra "+fmt(gch())+"). Enche mais e demora mais para encher do zero."),
  h("li",{},h("b",{},"Vitalidade (Uzumaki) e corpo do Ashura (Senju): "),"1 dia de descanso dá "+fmt(vidaDia())+" de Vida, em vez de "+fmt(a("vig")/2+a("est")/4)+". Vida longa. Não é regeneração em luta."),
  h("li",{},h("b",{},"Cansaço mais tarde (Senju): "),"se comeu e dormiu bem, o −3 do Fôlego só entra abaixo de 25% e o −7 abaixo de 10%."),
  h("li",{},h("b",{},"Mil habilidades (Senju): "),"a primeira perícia de cada área nova (ninjutsu, taijutsu, genjutsu, medicina, selos) não tem desconto por ser fora da especialidade."))}
@@ -1323,7 +1322,7 @@ function drawKurama(){drawLin();const g=clamp(num(S.kurama.gat),0,5);[...$("k-ga
  $("k-gat-txt").replaceChildren(h("b",{},"Gatilho "+g+", "+GATS[g][0].toLowerCase()+": "),GATS[g][1]);
  $("kd-ch").textContent=kDir(num($("kd-st").value)||1,kdMods())+"%";
  $("ke-info").textContent="Agora: raiva dirigida a ele "+clamp(50+a("emp")-keDif(30),5,95)+"%, clima ruim no lugar "+clamp(50+a("emp")-keDif(45),5,95)+"%.";const mx=kMax(),cur=Math.min(num(S.kurama.atual),mx),c=num(S.kurama.cena);
- $("k-form").textContent="= piso((55 + 7 × "+idade()+" anos + 3 × "+ctrl()+" ÷ 2) × (0,5 + "+num(S.kurama.integ)+" ÷ 200)) = "+mx;
+ $("k-form").textContent="= 5.000 × 5% = "+mx;
  $("k-total").textContent=fmt(maxes().chakra+mx)+" ("+fmt(maxes().chakra)+" próprio + "+mx+" da Kurama)";
  $("k-cena").textContent=fmt(c);$("k-mark").style.left="calc("+Math.min(100,c/131*100)+"% - 2px)";
  $("k-faixa").textContent=c>=92?"Faixa vermelha: teste de calma agora (chance "+kCalma()+"%). Falha dá marcas temporárias.":c>=40?"Faixa amarela: calor e olhar estranho por instantes, fome depois.":"Faixa verde: nenhum sinal visível.";
