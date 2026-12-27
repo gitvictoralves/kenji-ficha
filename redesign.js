@@ -66,7 +66,7 @@
         if (src !== CHAKRA_NOVO) im.setAttribute("src", CHAKRA_NOVO);
       }
     }
-    var campos = document.querySelectorAll("input[type=text], textarea");
+    var campos = document.querySelectorAll("input, textarea");
     for (var j = 0; j < campos.length; j++) {
       if (String(campos[j].value || "").trim() === NOTA_ANTIGA) campos[j].value = NOTA_NOVA;
     }
