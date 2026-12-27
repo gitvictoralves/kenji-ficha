@@ -1127,7 +1127,7 @@ $("vf-use").addEventListener("click",()=>{const [vk,vn,vb]=kVila();if(num(S.rec.
 $("vf-save").addEventListener("click",()=>$("vf-use").click());
 $("duelo-new").addEventListener("click",()=>{L.dueloEnd=false;$("duelo-banner").hidden=true;Object.assign(L,{r:1,atk:0,kaw:0,ilu:0,esc:0,exposed:0,clones:0,sust:{}});const m=num($("op-m").value);if(m)$("op-v").value=m;refresh(true)});
 function drawCombate(){const p=penalty();
- $("ck-pa").textContent=pa();const kb=kB();$("ck-desv").textContent=fmt(desvio()+p.tot-L.exposed+kb.def);$("ck-bloq").textContent=fmt(bloqueio()+p.tot-L.exposed+kb.def);$("ck-pc").textContent=fmt(precCorpo()+p.tot+kb.prec);drawKst();$("ck-corp").textContent=fmt(corp());$("ck-ctl").textContent=ctrl()+" (×"+(50/(50+ctrl())).toLocaleString("pt-BR",{maximumFractionDigits:2})+")";
+ $("ck-pa").textContent=pa();const kb=kB();$("ck-desv").textContent=fmt(desvio()+p.tot-L.exposed+kb.def);$("ck-bloq").textContent=fmt(bloqueio()+p.tot-L.exposed+kb.def);$("ck-pc").textContent=fmt(precCorpo()+p.tot+kb.prec);drawKst();$("ck-corp").textContent=fmt(corp());$("ck-ctl").textContent=ctrl();
  $("r-n").textContent=L.r;$("r-info").textContent=(L.exposed?"Exposto pela finta: −10 na defesa · ":"")+"Ataques nesta rodada: "+L.atk+(L.kaw?" · Kawarimi usado "+L.kaw+"×":"")+(L.esc?" · escudo ativado "+L.esc+"×":"");
  $("r-clock").textContent=L.r>12?"Passou de 12 rodadas: cansaço de −5 a cada 3 rodadas, e o mestre oferece saída.":"";
  const m=maxes();const L2=s=>h("span",{class:"lock"},s);
