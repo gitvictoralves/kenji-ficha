@@ -68,7 +68,7 @@
     }
     var campos = document.querySelectorAll("input[type=text], textarea");
     for (var j = 0; j < campos.length; j++) {
-      if (campos[j].value === NOTA_ANTIGA) campos[j].value = NOTA_NOVA;
+      if (String(campos[j].value || "").trim() === NOTA_ANTIGA) campos[j].value = NOTA_NOVA;
     }
     try { if (typeof S !== "undefined" && S && S.fotoChakra) { S.fotoChakra.src = CHAKRA_NOVO; S.fotoChakra.nota = NOTA_NOVA; } } catch (e) {} try { if (typeof DEF !== "undefined" && DEF && DEF.fotoChakra && typeof DEF.fotoChakra === "object") { DEF.fotoChakra.src = CHAKRA_NOVO; DEF.fotoChakra.nota = NOTA_NOVA; } } catch (e) {}
     try { if (window.__SEED && window.__SEED.fotoChakra && typeof window.__SEED.fotoChakra === "object") { window.__SEED.fotoChakra.src = CHAKRA_NOVO; window.__SEED.fotoChakra.nota = NOTA_NOVA; } } catch (e) {}
@@ -228,5 +228,5 @@
     var obs = new MutationObserver(agenda);
     obs.observe(document.documentElement, { childList: true, subtree: true, attributes: true });
   } catch (e) {}
-  enhance();
+  enhance(); setTimeout(enhance, 1500);
 })();
