@@ -932,7 +932,7 @@ const vila=k=>VILAS.find(v=>v[0]===k)||VILAS[0];
 const kVila=()=>vila(S.ficha.vila||"Konoha");
 
 /* ---------- resources ---------- */
-const RES=[["vida","Vida","var(--vida)","80 + 2×Vigor + Estamina"],["chakra","Chakra","var(--chakra)","40 + 3×Chakra + Estamina"],["folego","Fôlego","var(--folego)","30 + 2×Estamina + Agilidade"]];
+const RES=[["vida","Vida","var(--vida)","80 + 2×Vigor + Estamina"],["chakra","Chakra","var(--chakra)","tabela por faixa do atributo de Chakra (faixa D → 300)"],["folego","Fôlego","var(--folego)","30 + 2×Estamina + Agilidade"]];
 function barEl(k,l,c,f,onBump,onFull){const dual=k==="chakra";return h("div",{class:"bar bar-"+k},
  h("div",{class:"t"},h("b",{},l),h("span",{class:"num",id:"rn-"+k}),h("span",{class:"max",id:"rm-"+k}),dual?h("span",{class:"kur-tag",id:"rk2"},"+",h("b",{id:"rk2-n"}),h("span",{}," da Kurama")):null),
  dual?h("div",{class:"stroke dual"},h("div",{class:"seg",id:"rs-own"},h("i",{id:"rt-"+k,style:"background:"+c})),h("div",{class:"seg k",id:"rs-kur"},h("i",{id:"rt-kur2"})))
