@@ -418,30 +418,6 @@ nav a{padding:10px 12px}
 @media (min-width:768px){#l-jutsus.rows,#l-personas.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#l-jutsus.rows .row,#l-personas.rows .row{margin:0}}
 @media (min-width:1100px){#l-jutsus.rows{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* == Fim do redesign premium == */
-/* NPCs */
-.npc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-.npc-tab{padding:8px 14px;border-radius:999px;border:1px solid #d4a017}
-.npc-tab{background:transparent;color:inherit;font:inherit;cursor:pointer}
-.npc-tab[aria-selected="true"]{background:#d4a017;color:#1c1a12;font-weight:700}
-#l-npcs{display:grid;grid-template-columns:1fr;gap:16px}
-@media (min-width:768px){#l-npcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1100px){#l-npcs{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.npc-card{background:rgba(255,255,255,.04);border:1px solid rgba(212,160,23,.35)}
-.npc-card{border-radius:14px;overflow:hidden;cursor:pointer}
-.npc-foto{width:100%;height:180px;object-fit:cover;display:block}
-.npc-inicial{height:180px;display:flex;align-items:center;justify-content:center}
-.npc-inicial{font-size:64px;font-weight:700;color:#d4a017}
-.npc-inicial{background:linear-gradient(135deg,rgba(212,160,23,.25),rgba(139,92,246,.25))}
-.npc-corpo{padding:12px 14px 14px}
-.npc-nome{font-size:1.15rem;font-weight:700;margin:0 0 2px}
-.npc-papel{margin:0;color:#cbbd9a}
-.npc-rel{margin:8px 0 0;color:#d4a017;font-weight:600}
-.npc-detalhe-foto{width:100%;max-height:340px;object-fit:cover;display:block}
-.npc-detalhe-foto{border-radius:14px 14px 0 0}
-.npc-voltar{margin:0 0 12px}
-.npc-sec h3{color:#d4a017;margin:18px 0 6px}
-.npc-sec p{white-space:pre-line;margin:0 0 8px}
-.npc-ficha div{padding:4px 0;border-bottom:1px solid rgba(255,255,255,.08)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <link rel="stylesheet" href="redesign.css"></head>
@@ -466,7 +442,7 @@ nav a{padding:10px 12px}
    <a href="#combate"><svg><use href="#ic-kunai"/></svg>Combate</a>
    <a href="#jutsus"><svg><use href="#ic-shuriken"/></svg>Jutsus</a>
    <a href="#kurama"><svg><use href="#ic-flame"/></svg>Kurama</a>
-   <a href="#dojutsu"><svg><use href="#ic-eye"/></svg>Dōjutsu</a><a href="#personas"><svg><use href="#ic-eye"/></svg>Personas</a><a href="#npcs"><svg><use href="#ic-scroll"/></svg>NPCs</a>
+   <a href="#dojutsu"><svg><use href="#ic-eye"/></svg>Dōjutsu</a><a href="#personas"><svg><use href="#ic-eye"/></svg>Personas</a> 
    <a href="#cofre"><svg><use href="#ic-chest"/></svg>Cofre</a>
    <a href="#dados"><svg><use href="#ic-dice"/></svg>Dados</a>
   </nav>
@@ -695,20 +671,10 @@ nav a{padding:10px 12px}
  <h3>Nível e persona</h3>
  <div class="meters"><div><label for="d-nivel">Nível</label><input id="d-nivel" data-b="dojutsu.nivel" type="number" min="1"></div><div><label for="d-persona">Persona atual</label><input id="d-persona" data-b="dojutsu.persona" type="text"></div><div><span class="small">As personas são ecos das pessoas, não envelhecem.</span></div></div>
  <h3>Habilidades</h3><div class="card"><ul class="rules" style="margin:0;padding-inline-start:18px"><li>Percepção de futuro: prever os movimentos dos adversários.</li><li>Cópia da signature da persona que o acompanha.</li><li>Modo Sincronização: ele e a persona se juntam em um só, com buffs e mais jutsus da persona.</li><li><b>Efeitos por persona:</b> regra geral — acesso ao chakra completo da persona + buff de +10% dos atributos da persona somados aos dele (nível 1). <b>Menma:</b> além da regra geral, o manto da Kurama Negra como defesa viva e a presença de ódio (intimidação); preço: a influência do eco sobre ele. <b>Naruto do início:</b> só a regra geral (nada além foi definido).</li><li><b>Níveis do Ketsugan:</b> Nível 1 — acesso somente com o chakra da Kurama; percepção de futuro — prevê os movimentos dos adversários; cópia da signature da persona ativa; Modo Sincronização. Níveis 2 em diante: Em breve — ainda não definido.</li></ul><p>Possibilidade: o Kenji pode vir a despertar o Sharingan — condições ainda não definidas.</p><p><b>Preço da Sincronização com o Menma — Trilha de Influência (0 a 10):</b> +1 por cena em Sincronização com ele, +1 extra ao usar a Bijūdama; 1–3 só presença, 4–6 impulsos (teste de Calma/Vontade sob provocação), 7–9 ele pode exigir uma ação por sessão, 10 ele assume por uma cena e a trilha volta a 5; reduz com tempo sem ele e com cenas de vínculo. E a Bijūdama desgasta o selo: −5 de integridade por uso (recupera +1 por semana sem Sincronização com ele, até 90).</p></div></div></section><section id="personas" hidden><div class="wrap"><h2>Personas</h2><p class="lead">Colecionável: as personas que o Kenji já encontrou — e as que ainda estão por desbloquear.</p><p class="pnota">Ecos da mesma pessoa, do mesmo universo, se fundem: a versão mais antiga vira a forma padrão, com a memória dela e todas as suas habilidades. Ecos de universos diferentes não se fundem. Exemplo: se um dia existir o eco do Naruto do Exame Chunin, ele sobrepõe o eco do Naruto do início.</p><div id="l-personas"></div></div></section>
-<section id="npcs" hidden><div class="wrap">
-<h2>NPCs</h2>
-<p class="lead">As pessoas que cruzam o caminho do Kenji.</p>
-<div class="npc-tabs" role="tablist" aria-label="NPCs">
-<button type="button" class="npc-tab" data-aba="conhecidos">Conhecidos pelo Kenji</button>
-<button type="button" class="npc-tab" data-aba="todos">Todos os NPCs</button>
-</div>
-<div id="npc-detalhe" hidden></div>
-<div id="l-npcs"></div>
-</div></section>
 <section id="cofre" hidden><div class="wrap">
  <h2>Cofre</h2>
- <p class="lead">O que o Kenji tem, quem ele conhece e o que já aconteceu. Só o que ele já viu em jogo.</p>
- <nav class="subnav" aria-label="Partes do Cofre"><button type="button" data-sub="bolsa">Bolsa e itens</button><button type="button" data-sub="gente">Gente</button><button type="button" data-sub="diario">Diário</button><button type="button" data-sub="calendario">Calendário</button><button type="button" data-sub="mundo">Mundo e ganchos</button></nav>
+ <p class="lead">O que o Kenji tem e o que já aconteceu. Só o que ele já viu em jogo.</p>
+ <nav class="subnav" aria-label="Partes do Cofre"><button type="button" data-sub="bolsa">Bolsa e itens</button> <button type="button" data-sub="diario">Diário</button><button type="button" data-sub="calendario">Calendário</button><button type="button" data-sub="mundo">Mundo e ganchos</button></nav>
  <div class="sub" data-sub="bolsa">
  <div class="grid2" style="margin-top:16px">
   <div class="card">
@@ -740,22 +706,6 @@ nav a{padding:10px 12px}
  <tr><td>Jogo de treino (2 kunai e 5 shuriken)</td><td>120</td><td>A Academia também empresta</td></tr>
  </tbody></table></div></div></details>
  <div class="addbar"><button type="button" data-add="itens">Acrescentar item</button></div>
- </div>
- <div class="sub" data-sub="gente">
- <h3>Gente que o Kenji conhece</h3>
- <div class="fam">
-  <figure class="pic"><button type="button" data-zoom="img/pais.webp" data-cap="Senju Renji e Uzumaki Akari"><img src="img/pais.webp" alt="Senju Renji e Uzumaki Akari juntos" loading="lazy"></button><figcaption><b>Renji e Akari</b>Pai e mãe do Kenji</figcaption></figure>
-  <div><div class="rows" id="l-gente"></div>
- <div class="addbar"><button type="button" data-add="gente">Acrescentar pessoa</button></div>
-  </div>
- </div>
- <h3>Rostos que toda criança de Konoha conhece</h3>
- <div class="faces">
-  <figure class="pic"><button type="button" data-zoom="img/minato.webp" data-cap="Minato, Quarto Hokage"><img src="img/minato.webp" alt="Minato" loading="lazy"></button><figcaption><b>Minato</b>Quarto Hokage</figcaption></figure>
-  <figure class="pic"><button type="button" data-zoom="img/hiruzen.webp" data-cap="Sarutobi Hiruzen, Terceiro Hokage"><img src="img/hiruzen.webp" alt="Sarutobi Hiruzen" loading="lazy"></button><figcaption><b>Sarutobi Hiruzen</b>Terceiro Hokage, hoje conselheiro aposentado</figcaption></figure>
-  <figure class="pic"><button type="button" data-zoom="img/hashirama.webp" data-cap="Senju Hashirama, Primeiro Hokage"><img src="img/hashirama.webp" alt="Senju Hashirama" loading="lazy"></button><figcaption><b>Senju Hashirama</b>Primeiro Hokage, fundador da vila</figcaption></figure>
-  <figure class="pic"><button type="button" data-zoom="img/tobirama.webp" data-cap="Senju Tobirama, Segundo Hokage"><img src="img/tobirama.webp" alt="Senju Tobirama" loading="lazy"></button><figcaption><b>Senju Tobirama</b>Segundo Hokage</figcaption></figure>
- </div>
  </div>
  <div class="sub" data-sub="diario">
  <h3>Diário</h3>
@@ -869,7 +819,7 @@ const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTi
 
 /* ---------- storage ---------- */
 let db=null,mode="wait";const ready={},pend={},timers={},chain={};
-const DOCS=["ficha","rec","cofre","estado","kurama","dojutsu","personas","fotoChakra","fotoKurama"],LNAMES=["jutsus","itens","gente","registro","npcs"];
+const DOCS=["ficha","rec","cofre","estado","kurama","dojutsu","personas","fotoChakra","fotoKurama"],LNAMES=["jutsus","itens","registro"];
 const LKEY="kenji-ficha-cofre-v1";
 function saveLocal(){try{localStorage.setItem(LKEY,JSON.stringify(S))}catch(e){}}
 function writeDoc(path,data){const k=path;pend[k]=(pend[k]||0)+1;chain[k]=(chain[k]||Promise.resolve()).then(()=>db.doc(path).set(data)).catch(()=>toast("Não consegui salvar agora. Tente de novo.")).finally(()=>{pend[k]--});return chain[k]}
@@ -1415,68 +1365,16 @@ function startDb(){mode="db";
   const incoming=qs.docs.map(d=>({...d.data(),id:d.id??d.ref?.id}));const keep=S[l].filter(x=>pend[l+"/"+x.id]>0);
   S[l]=[...incoming.filter(x=>!keep.some(k=>k.id===x.id)),...keep];if(!cache)ready[l]=true;renderList(l);refresh(true);unlock()},()=>{st.textContent="Não consegui ler o que foi salvo"})}}
 const lt=setTimeout(()=>{if($("app").disabled)st.textContent="Ainda carregando o que você salvou…"},10000);
-const TABS=["ficha","combate","jutsus","kurama","dojutsu","personas","npcs","cofre","dados"];
+const TABS=["ficha","combate","jutsus","kurama","dojutsu","personas","cofre","dados"];
 function route(){const id=TABS.includes(location.hash.slice(1))?location.hash.slice(1):"ficha";
  for(const t of TABS)$(t).hidden=t!==id;
  document.querySelectorAll(".tabs a").forEach(x=>{if(x.getAttribute("href")==="#"+id)x.setAttribute("aria-current","page");else x.removeAttribute("aria-current")});
- requestAnimationFrame(()=>{fitAll();for(const l of ["jutsus","itens","gente"])$("l-"+l).querySelectorAll("textarea").forEach(fit)})}
+ requestAnimationFrame(()=>{fitAll();for(const l of ["jutsus","itens"])$("l-"+l).querySelectorAll("textarea").forEach(fit)})}
 addEventListener("hashchange",()=>{route();scrollTo(0,0)});route();
 refresh();addEventListener("resize",fitAll);document.fonts?.ready.then(fitAll);
 const cu=window.claude?.use?.("db");
 if(!cu)startLocal();else cu.then(x=>{if(x){db=x;startDb()}else startLocal()},()=>startLocal());
 }
-</script>
-<script>
-(function(){
-function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;")
-.replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
-var aba="conhecidos";
-var sel=null;
-function lista(){try{if(window.S&&S.npcs&&S.npcs.length)return S.npcs;}catch(e){}
-try{if(typeof __SEED!=="undefined"&&__SEED.npcs)return __SEED.npcs;}catch(e){}return [];}
-function foto(n){if(n.foto)return "<img class=\"npc-foto\" src=\""+esc(n.foto)+
-"\" alt=\"Foto de "+esc(n.nome)+"\" loading=\"lazy\">";
-return "<div class=\"npc-inicial\">"+esc((n.nome||"?").charAt(0))+"</div>";}
-function fotoG(n){if(n.foto)return "<img class=\"npc-detalhe-foto\" src=\""+esc(n.foto)+
-"\" alt=\"Foto de "+esc(n.nome)+"\">";
-return "<div class=\"npc-inicial\">"+esc((n.nome||"?").charAt(0))+"</div>";}
-function bloco(t,x){if(!x)return "";return "<div class=\"npc-sec\"><h3>"+t+"</h3><p>"+esc(x)+"</p></div>";}
-function fichaHtml(n){if(!n.ficha)return "";var ls=n.ficha.split("\n");
-var h="<div class=\"npc-sec npc-ficha\"><h3>Ficha</h3>";
-for(var i=0;i<ls.length;i++){if(ls[i])h+="<div>"+esc(ls[i])+"</div>";}return h+"</div>";}
-function card(n,idx){var rel=(aba==="conhecidos"&&n.relacao)?"<p class=\"npc-rel\">"+esc(n.relacao)+"</p>":"";
-return "<article class=\"npc-card\" data-i=\""+idx+"\" tabindex=\"0\" role=\"button\" aria-label=\"Ver ficha de "
-+esc(n.nome)+"\">"+foto(n)+"<div class=\"npc-corpo\"><h3 class=\"npc-nome\">"+esc(n.nome)+"</h3><p class=\"npc-papel\">"
-+esc(n.papel)+"</p>"+rel+"</div></article>";}
-function render(){var box=document.getElementById("l-npcs");if(!box)return;
-var det=document.getElementById("npc-detalhe");var all=lista();
-var tabs=document.querySelectorAll(".npc-tab");
-for(var t=0;t<tabs.length;t++){tabs[t].setAttribute("aria-selected",tabs[t].getAttribute("data-aba")===aba?"true":"false");}
-if(sel!==null&&all[sel]){var n=all[sel];box.style.display="none";det.hidden=false;
-var rel=(aba==="conhecidos"&&n.relacao)?"<p class=\"npc-rel\">"+esc(n.relacao)+"</p>":"";
-det.innerHTML="<button type=\"button\" class=\"npc-voltar\" id=\"npc-voltar\">Voltar</button>";
-det.innerHTML+="<div class=\"npc-card\">"+fotoG(n)+"<div class=\"npc-corpo\"><h3 class=\"npc-nome\">"+esc(n.nome)+"</h3>";
-det.innerHTML+="<p class=\"npc-papel\">"+esc(n.papel)+"</p>"+rel+"</div></div>";
-det.innerHTML+=fichaHtml(n)+bloco("História",n.historia)+bloco("Comportamento",n.comportamento)+bloco("Aparições",n.aparicoes);
-var v=document.getElementById("npc-voltar");if(v)v.onclick=function(){sel=null;render();};return;}
-det.hidden=true;det.innerHTML="";box.style.display="";
-var list=aba==="conhecidos"?all.filter(function(n){return n.conhecido==="sim";}):all;
-var h="";for(var i=0;i<list.length;i++){h+=card(list[i],all.indexOf(list[i]));}
-box.innerHTML=h||"<p>Nenhum NPC aqui ainda.</p>";
-var cs=box.querySelectorAll(".npc-card");
-for(var j=0;j<cs.length;j++){cs[j].addEventListener("click",function(){sel=parseInt(this.getAttribute("data-i"),10);render();});
-cs[j].addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();sel=parseInt(this.getAttribute("data-i"),10);render();}});}}
-function init(){var tabs=document.querySelectorAll(".npc-tab");
-for(var i=0;i<tabs.length;i++){tabs[i].addEventListener("click",function(){aba=this.getAttribute("data-aba");sel=null;render();});}render();}
-document.addEventListener("click",function(e){var a=e.target.closest?e.target.closest("a[href=\"#npcs\"]"):null;if(a)setTimeout(render,50);});
-window.addEventListener("hashchange",function(){setTimeout(render,50);});
-if(document.getElementById("npcs")){var mo=new MutationObserver(function(){render();});
-mo.observe(document.getElementById("npcs"),{attributes:true,attributeFilter:["hidden"]});}
-init();
-setTimeout(render,600);
-setTimeout(render,2000);
-window.renderNpcs=render;
-})();
 </script>
 <script src="redesign.js" defer></script></body>
 </html>
