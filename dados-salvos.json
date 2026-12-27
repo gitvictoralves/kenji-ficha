@@ -6,7 +6,7 @@
  "estado": {
   "ganchos": "- O primeiro dia inteiro: a manhã em casa, o caminho, a sala e quem senta perto.\n- O que a família e a vila acham das marcas nas bochechas.\n- Olhos azuis sem explicação na família (pai castanhos, mãe verdes).\n- Descobrir o Vento em cena, sem data e sem forçar.",
   "onde": "Recomeço do zero: a manhã do primeiro dia de Academia, na casa cheia. A Sessão 01 com a Muse virou ensaio e não aconteceu nesta história.",
-  "pendencias": "- Fórmula geral de perícia e tabela de dificuldade.\n- Folha na testa: dificuldade 19/29 ou 20/30.\n- Perícia com dois atributos-base (ex.: Persuasão).\n- Custo de manutenção das técnicas sustentadas.\n- Tabela de preços e mesada.\n- Números de cansaço e de margem.\n- Como treino vira número na ficha.\n- Ações da Cabaça além do Escudo.\n- Natureza secundária.\n- Pacote de auditoria nota 7,0 (testado, não aplicado)."
+  "pendencias": "- Fórmula geral de perícia e tabela de dificuldade.\n- Folha na testa: dificuldade 19/29 ou 20/30.\n- Custo de manutenção das técnicas sustentadas.\n- Tabela de preços e mesada.\n- Números de cansaço e de margem.\n- Como treino vira número na ficha.\n- Ações da Cabaça além do Escudo.\n- Natureza secundária.\n- Pacote de auditoria nota 7,0 (testado, não aplicado)."
  },
  "ficha": {
   "aniversario": "13 de outubro",
@@ -59,17 +59,17 @@
     "p": 4
    },
    {
-    "b": "",
+    "b": "car+emp",
     "n": "Persuasão",
     "p": 5
    },
    {
-    "b": "",
+    "b": "sab+des",
     "n": "Culinária",
     "p": 4
    },
    {
-    "b": "",
+    "b": "for+agi",
     "n": "Taijutsu básico",
     "p": 5
    },
@@ -79,7 +79,7 @@
     "p": 0
    },
    {
-    "b": "",
+    "b": "for+est",
     "n": "Atletismo",
     "p": 5
    },
@@ -94,17 +94,17 @@
     "p": 6
    },
    {
-    "b": "",
+    "b": "int+des",
     "n": "Fūinjutsu básico",
     "p": 1
    },
    {
-    "b": "",
+    "b": "sab+per",
     "n": "Sobrevivência",
     "p": 3
    },
    {
-    "b": "",
+    "b": "int",
     "n": "Leitura e escrita",
     "p": 4
    }
