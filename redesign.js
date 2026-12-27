@@ -46,7 +46,7 @@
     }
     return null;
   }
-  function execucaoDe(nota) {
+  function rankDoTipo(j) { var m = /rank\s*([A-Z]\+?)/i.exec((j && j.tipo) || ""); return m ? m[1] : null; } function execucaoDe(nota) {
     var m = /execu[^0-9]*?(\d+)/i.exec(String(nota || ""));
     return m ? Number(m[1]) : null;
   }
@@ -99,8 +99,8 @@
     root.className = "rd-personas-lados";
     d.personas.forEach(function (p) {
       var sig = p.signature || {};
-      var sinc = sig.sincronizacao || {};
-      var ult = sig.ultimate || {};
+      var sinc = (p.sincronizacao && p.sincronizacao[0]) || sig.sincronizacao || {};
+      var ult = sig.ultimate || p.ultimate || {};
       var jSig = jutsuPorNome(sig.nome);
       var jSinc = jutsuPorNome(sinc.nome);
       var jUlt = jutsuPorNome(ult.nome);
@@ -109,21 +109,21 @@
       var habs = "";
       habs += habCard("Signature", {
         nome: sig.nome,
-        rank: sig.rank || (jSig && jSig.rank),
+        rank: sig.rank || (jSig && jSig.rank) || rankDoTipo(jSig),
         custoBruto: (sig.custoBruto != null) ? sig.custoBruto : execucaoDe(sinc.nota),
         foto: sig.foto || (jSig && jSig.foto),
         nota: sig.nota || ""
       });
       habs += habCard("Sincronização", {
         nome: sinc.nome,
-        rank: sinc.rank || (jSinc && jSinc.rank),
+        rank: sinc.rank || (jSinc && jSinc.rank) || rankDoTipo(jSinc),
         custoBruto: (sinc.custoBruto != null) ? sinc.custoBruto : custoDaNota(sinc.nota),
         foto: sinc.foto || (jSinc && jSinc.foto),
         nota: sinc.nota || ""
       });
       habs += habCard("Ultimate", {
         nome: ult.nome,
-        rank: ult.rank || (jUlt && jUlt.rank),
+        rank: ult.rank || (jUlt && jUlt.rank) || rankDoTipo(jUlt),
         custoBruto: ult.custoBruto,
         foto: ult.foto || (jUlt && jUlt.foto),
         nota: ult.nota || ""
