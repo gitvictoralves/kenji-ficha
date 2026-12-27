@@ -517,7 +517,7 @@
    "id": "j03",
    "custo": "4 + 2 por clone a mais",
    "estado": "Ainda não",
-   "nome": "Bunshin",
+   "nome": "Bunshin",      "foto": "img/kenji-bunshin.webp",
    "nota": "Selos Carneiro, Cobra, Tigre. Clones sem corpo, somem ao toque. Máximo 1 + Controle ÷ 15 (o exame de formatura pede 3). Manter: 1 por rodada. Byakugan e Sharingan veem através.",
    "o": 3,
    "tipo": "Academia, rank E"
@@ -526,7 +526,7 @@
    "id": "j04",
    "custo": "8",
    "estado": "Ainda não",
-   "nome": "Henge",
+   "nome": "Henge",      "foto": "img/kenji-henge-v2.webp",
    "nota": "Vira outra pessoa ou objeto parecido, sem ganhar força. Manter: 2 por rodada em luta ou por minuto fora. Dano ou susto: 50 + Controle − dano para não desfazer.",
    "o": 4,
    "tipo": "Academia, rank E"
@@ -535,7 +535,7 @@
    "id": "j05",
    "custo": "14 +10 por uso, +7 de Fôlego",
    "estado": "Ainda não",
-   "nome": "Kawarimi",
+   "nome": "Kawarimi",      "foto": "img/kenji-kawarimi.webp",
    "nota": "1 por rodada, depois do acerto e antes do dano, objeto a até 5 m. Chance = 50 + Velocidade − Precisão do atacante.",
    "o": 5,
    "tipo": "Academia, rank E"
@@ -544,7 +544,7 @@
    "id": "j06",
    "custo": "2",
    "estado": "Ainda não",
-   "nome": "Nawanuke",
+   "nome": "Nawanuke",      "foto": "img/kenji-nawanuke-v2.webp",
    "nota": "Solta de corda: 50 + Destreza + Controle ÷ 2 − aperto (nó comum 20, ninja 40, fio de aço +20).",
    "o": 6,
    "tipo": "Academia"
@@ -553,7 +553,7 @@
    "id": "j07",
    "custo": "4",
    "estado": "Ainda não",
-   "nome": "Kakuremino",
+   "nome": "Kakuremino",      "foto": "img/kenji-kakuremino.webp",
    "nota": "Pano com a cor do lugar. Parado, quem procura testa 50 + Percepção − (Destreza + Armas ninja); andando, −20.",
    "o": 7,
    "tipo": "Academia"
