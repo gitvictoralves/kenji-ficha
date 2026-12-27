@@ -411,7 +411,7 @@
     },
     {
       "nome": "Hiruzen Sarutobi",
-      "foto": "img/hiruzen.webp",
+      "foto": "img/hiruzen-ultimate.webp",
       "papel": "Terceiro Hokage",
       "conhecido": "",
       "relacao": "",
@@ -466,7 +466,7 @@
     },
     {
       "nome": "Uchiha Jun",
-      "foto": "",
+      "foto": "img/uchiha-jun-v2.webp",
       "papel": "Professora do Kenji na Academia",
       "conhecido": "sim",
       "relacao": "Professora do Kenji na Academia. Ela sabe do que o Kenji faz em casa.",
@@ -485,6 +485,116 @@
       "historia": "Personagem criado pelo Victor com a Alice em 2026-12-26: um aluno baseado em Bruce Lee (mais do que no Rock Lee), para ser aluno do Guy. O Guy viu o taijutsu puro do menino e o tomou como pupilo ainda criança. Entra na campanha como colega de sala do Kenji no primeiro dia da Academia. A arte dele adolescente está guardada (ren-shoryu-futuro.webp) para quando ele envelhecer na história.",
       "comportamento": "Calmo, intenso e direto — nada do fogo barulhento do Rock Lee. A frase dele é 'seja água': sem forma fixa, ele se molda ao oponente. Questiona até o Guy, sempre com respeito — e o Guy adora e sofre com isso. No taijutsu, não decora forma: intercepta — lê o ataque e chega antes. Pode usar ninjutsu básico, mas escolhe o corpo: 'o corpo basta'. Assinatura em formação: o Issun-ken, o soco de uma polegada, devastador a centímetros de distância (na idade dele, ainda em forma de treino); nunchaku de madeira como arma de treino.",
       "aparicoes": "Ainda não apareceu em cena — estreia como colega de sala do Kenji na Academia."
+    },
+    {
+      "nome": "Sarutobi Kaede",
+      "foto": "img/sarutobi-kaede.webp",
+      "papel": "Neta do Terceiro Hokage — melhor amiga do Kenji",
+      "conhecido": "",
+      "relacao": "",
+      "ficha": "Nome completo: Sarutobi Kaede\nIdade: 5 anos\nClã / família: Sarutobi (neta de Hiruzen Sarutobi, o Terceiro Hokage)",
+      "historia": "",
+      "comportamento": "",
+      "aparicoes": ""
+    },
+    {
+      "nome": "Jūgo",
+      "foto": "img/jugo-ultimate.webp",
+      "papel": "O 'Jūgo da Balança'",
+      "conhecido": "",
+      "relacao": "",
+      "ficha": "Nome completo: Jūgo\nIdade: ~14 anos\nClã / família: Clã Jūgo",
+      "historia": "",
+      "comportamento": "",
+      "aparicoes": ""
+    },
+    {
+      "nome": "Momochi Zabuza",
+      "foto": "img/zabuza-ultimate.webp",
+      "papel": "Espadachim da Névoa — mestre do assassinato silencioso",
+      "conhecido": "",
+      "relacao": "",
+      "ficha": "Nome completo: Momochi Zabuza\nIdade: 24 anos\nClã / família: — (Kirigakure)",
+      "historia": "",
+      "comportamento": "",
+      "aparicoes": ""
+    },
+    {
+      "nome": "Haku",
+      "foto": "img/haku-ultimate.webp",
+      "papel": "Usuário do Hyōton, da Névoa",
+      "conhecido": "",
+      "relacao": "",
+      "ficha": "Nome completo: Haku\nIdade: 13 anos\nClã / família: — (Kirigakure)",
+      "historia": "",
+      "comportamento": "",
+      "aparicoes": ""
+    },
+    {
+      "nome": "Deidara",
+      "foto": "img/deidara-ultimate.webp",
+      "papel": "Prodígio de Iwagakure — argila explosiva",
+      "conhecido": "",
+      "relacao": "",
+      "ficha": "Nome completo: Deidara\nIdade: (não informada)\nClã / família: — (Iwagakure)",
+      "historia": "",
+      "comportamento": "",
+      "aparicoes": ""
+    },
+    {
+      "nome": "Uzumaki Kaen",
+      "foto": "img/uzumaki-kaen.webp",
+      "papel": "Herdeiro Uzumaki",
+      "conhecido": "",
+      "relacao": "",
+      "ficha": "Nome completo: Uzumaki Kaen\nIdade: 13 anos\nClã / família: Uzumaki",
+      "historia": "",
+      "comportamento": "",
+      "aparicoes": ""
+    },
+    {
+      "nome": "Jiraiya",
+      "foto": "img/jiraiya-ultimate.webp",
+      "papel": "Um dos Sannin — escritor, espião e andarilho",
+      "conhecido": "",
+      "relacao": "",
+      "ficha": "Nome completo: Jiraiya\nIdade: ~44 anos\nClã / família: —",
+      "historia": "",
+      "comportamento": "",
+      "aparicoes": ""
+    },
+    {
+      "nome": "Yamanaka Fū",
+      "foto": "img/yamanaka-fu.webp",
+      "papel": "Professor substituto da turma do Kenji",
+      "conhecido": "",
+      "relacao": "",
+      "ficha": "Nome completo: Yamanaka Fū\nIdade: (não informada)\nClã / família: Yamanaka",
+      "historia": "",
+      "comportamento": "",
+      "aparicoes": ""
+    },
+    {
+      "nome": "Nagato",
+      "foto": "img/nagato-ultimate.webp",
+      "papel": "Líder da Akatsuki em Amegakure",
+      "conhecido": "",
+      "relacao": "",
+      "ficha": "Nome completo: Nagato\nIdade: ~25 anos\nClã / família: Uzumaki",
+      "historia": "",
+      "comportamento": "",
+      "aparicoes": ""
+    },
+    {
+      "nome": "Orochimaru",
+      "foto": "img/orochimaru-ultimate.webp",
+      "papel": "Um dos Sannin",
+      "conhecido": "",
+      "relacao": "",
+      "ficha": "Nome completo: Orochimaru\nIdade: (não informada)\nClã / família: —",
+      "historia": "",
+      "comportamento": "",
+      "aparicoes": ""
     }
   ],
   "notaFusao": "Ecos da mesma pessoa, do mesmo universo, se fundem: a versão mais antiga vira a forma padrão, com a memória dela e todas as suas habilidades. Ecos de universos diferentes não se fundem. Exemplo: se um dia existir o eco do Naruto do Exame Chunin, ele sobrepõe o eco do Naruto do início.", "rec": {
