@@ -113,7 +113,7 @@
   "talento": "Presença de Herdeiro: Liderança e Intimidação +10 quando age pelo grupo"
  },
  "kurama": {
-  "atual": 123,
+  "atual": 250,
   "cena": 0,
       "foto": "img/kurama-ultimate.webp",
   "gat": 0,
@@ -121,7 +121,7 @@
   "ocultar": false,
   "rel": -2
  },
- "dojutsu": {"acesso": "Somente com o chakra da Kurama", "aparencia": "Olhos dourados brilhantes com pupila vertical", "foto": "img/ketsugan.webp", "habilidades": ["Percepção de futuro: prever os movimentos dos adversários", "Cópia da signature da persona que o acompanha", "Modo Sincronização: ele e a persona se juntam em um só, com buffs e mais jutsus da persona"], "nivel": 1, "nome": "Ketsugan do Eco Futuro", "nota": "As personas são ecos das pessoas, não envelhecem.", "persona": "Menma", "efeitosPorPersona": {"geral": "Acesso ao chakra completo da persona + buff de +10% dos atributos da persona somados aos dele (nível 1).", "menma": "Além da regra geral, o manto da Kurama Negra como defesa viva e a presença de ódio (intimidação); preço: a influência do eco sobre ele.", "naruto": "Só a regra geral (nada além foi definido)."}, "niveis": [{"nivel": 1, "itens": ["Acesso somente com o chakra da Kurama", "Percepção de futuro — prevê os movimentos dos adversários", "Cópia da signature da persona ativa", "Modo Sincronização"]}, {"nivel": "2 em diante", "itens": ["Em breve — ainda não definido."]}], "possibilidade": "O Kenji pode vir a despertar o Sharingan — condições ainda não definidas."},  "personas": [{"id": "menma", "foto": "img/sincronizacao-menma.webp", "nome": "Menma", "status": "Persona atual", "desbloqueada": true, "signature": {"nome": "Dai Rasenringu"}, "sincronizacao": [{"nome": "Nove Bestas Mascaradas", "rank": "S", "custoEfetivo": 100, "modelo": "partição", "nota": "Execução efetivo 100. O Menma separa uma porção do chakra da Sincronização e a divide entre as nove bestas; cada besta luta com a própria fatia; quando uma besta é derrotada, ela volta a ser uma raposinha de uma cauda, e o que sobrou da fatia pode se recombinar e retornar."}], "ultimate": {"nome": "Bijūdama da Kurama Negra", "rank": "S+", "custoBruto": 1152, "custoEfetivo": 800, "nota": "Pago do chakra da Sincronização."}}, {"id": "naruto", "foto": "img/sincronizacao-naruto.webp", "nome": "Naruto Uzumaki (início)", "status": "Bloqueada", "desbloqueada": false, "signature": {"nome": "Kage Bunshin no Jutsu", "rank": "B", "custoBruto": 36, "custoEfetivo": 25, "foto": "img/kage-bunshin.webp", "nota": "Execução bruto 36, efetivo 25, mais divisão: o chakra atual do Kenji (depois de pagar a execução) é dividido igualmente entre ele e os clones; cada clone tem a própria fatia como reserva e paga os jutsus dela; quando o clone se desfaz, o que sobrou da fatia volta pro Kenji, junto com a memória do que o clone viveu."}, "sincronizacao": [{"nome": "Kage Shuriken no Jutsu", "rank": "C", "custoEfetivo": 13, "foto": "img/fuuma-shuriken.webp", "nota": "O custo é a transformação do clone (um Henge), efetivo 13, pago da fatia do próprio clone transformado na Fūma Shuriken."}], "ultimate": {"nome": "Tajuu Kage Bunshin no Jutsu", "rank": "A", "custoBruto": 72, "custoEfetivo": 50, "foto": "img/tajuu-kage-bunshin.webp", "nota": "Execução bruto 72, efetivo 50, mais a mesma divisão (muitos clones, fatias pequenas — só vale a pena com um pool grande, como o da Sincronização)."}}],
+ "dojutsu": {"acesso": "Somente com o chakra da Kurama", "aparencia": "Olhos dourados brilhantes com pupila vertical", "foto": "img/ketsugan.webp", "habilidades": ["Percepção de futuro: prever os movimentos dos adversários", "Cópia da signature da persona que o acompanha", "Modo Sincronização: ele e a persona se juntam em um só, com buffs e mais jutsus da persona"], "nivel": 1, "nome": "Ketsugan do Eco Futuro", "nota": "As personas são ecos das pessoas, não envelhecem.", "persona": "Menma", "efeitosPorPersona": {"geral": "Acesso ao chakra completo da persona + buff de +10% dos atributos da persona somados aos dele (nível 1).", "menma": "Além da regra geral, o manto da Kurama Negra como defesa viva e a presença de ódio (intimidação); preço: a influência do eco sobre ele.", "naruto": "Só a regra geral (nada além foi definido)."}, "niveis": [{"nivel": 1, "itens": ["Acesso somente com o chakra da Kurama", "Percepção de futuro — prevê os movimentos dos adversários", "Cópia da signature da persona ativa", "Modo Sincronização"]}, {"nivel": "2 em diante", "itens": ["Em breve — ainda não definido."]}], "possibilidade": "O Kenji pode vir a despertar o Sharingan — condições ainda não definidas."},  "personas": [{"id": "menma", "foto": "img/sincronizacao-menma.webp", "nome": "Menma", "chakra": "7.300", "status": "Persona atual", "desbloqueada": true, "signature": {"nome": "Dai Rasenringu"}, "sincronizacao": [{"nome": "Nove Bestas Mascaradas", "rank": "S", "modelo": "partição", "nota": "Execução 100. O Menma separa uma porção do chakra da Sincronização e a divide entre as nove bestas; cada besta luta com a própria fatia; quando uma besta é derrotada, ela volta a ser uma raposinha de uma cauda, e o que sobrou da fatia pode se recombinar e retornar."}], "ultimate": {"nome": "Bijūdama da Kurama Negra", "rank": "S+", "custoBruto": 1152, "nota": "Pago do chakra da Sincronização."}}, {"id": "naruto", "foto": "img/sincronizacao-naruto.webp", "nome": "Naruto Uzumaki (início)", "chakra": "1.270", "status": "Bloqueada", "desbloqueada": false, "signature": {"nome": "Kage Bunshin no Jutsu", "rank": "B", "custoBruto": 36, "foto": "img/kage-bunshin.webp", "nota": "Execução 36, mais divisão: o chakra atual do Kenji (depois de pagar a execução) é dividido igualmente entre ele e os clones; cada clone tem a própria fatia como reserva e paga os jutsus dela; quando o clone se desfaz, o que sobrou da fatia volta pro Kenji, junto com a memória do que o clone viveu."}, "sincronizacao": [{"nome": "Kage Shuriken no Jutsu", "rank": "C", "foto": "img/fuuma-shuriken.webp", "nota": "O custo é a transformação do clone (um Henge), 13, pago da fatia do próprio clone transformado na Fūma Shuriken."}], "ultimate": {"nome": "Tajuu Kage Bunshin no Jutsu", "rank": "A", "custoBruto": 72, "foto": "img/tajuu-kage-bunshin.webp", "nota": "Execução 72, mais a mesma divisão (muitos clones, fatias pequenas — só vale a pena com um pool grande, como o da Sincronização)."}}],
   "npcs": [
     {
       "nome": "Anko Mitarashi",
@@ -300,7 +300,7 @@
       "aparicoes": ""
     },
     {
-      "nome": "Menma",
+      "nome": "Menma", "chakra": "7.300",
       "foto": "img/menma.webp",
       "papel": "a ameaça que quer entrar e queimar — onde Toneri estuda a anomalia, Menma é a anomalia que venceu",
       "conhecido": "",
@@ -474,11 +474,22 @@
       "historia": "Professora do Kenji na Academia.",
       "comportamento": "",
       "aparicoes": ""
+    },
+    {
+      "nome": "Ren Shōryū",
+      "foto": "img/ren-shoryu.webp",
+      "papel": "Aluno da Academia; pupilo mirim de Might Guy",
+      "conhecido": "sim",
+      "relacao": "Colega de turma na Academia — o espelho invertido do Kenji: corpo perfeito e taijutsu puro contra o chakra infinito dele.",
+      "ficha": "Nome completo: Ren Shōryū (小龍 — pequeno dragão). Idade: 6 anos. Clã / família: sem clã conhecido; família comum de Konoha (a definir pelo Victor, se quiser). Ocupação / papel na história: aluno da Academia, na mesma sala do Kenji; pupilo mirim de Might Guy, que o treina fora da escola. Relação com o Kenji: colega de turma — o espelho invertido dele: o Kenji é a criança do chakra infinito que ainda não sabe usar nada; o Shōryū é a criança do corpo perfeito que já sabe exatamente o que faz.",
+      "historia": "Personagem criado pelo Victor com a Alice em 2026-12-26: um aluno baseado em Bruce Lee (mais do que no Rock Lee), para ser aluno do Guy. O Guy viu o taijutsu puro do menino e o tomou como pupilo ainda criança. Entra na campanha como colega de sala do Kenji no primeiro dia da Academia. A arte dele adolescente está guardada (ren-shoryu-futuro.webp) para quando ele envelhecer na história.",
+      "comportamento": "Calmo, intenso e direto — nada do fogo barulhento do Rock Lee. A frase dele é 'seja água': sem forma fixa, ele se molda ao oponente. Questiona até o Guy, sempre com respeito — e o Guy adora e sofre com isso. No taijutsu, não decora forma: intercepta — lê o ataque e chega antes. Pode usar ninjutsu básico, mas escolhe o corpo: 'o corpo basta'. Assinatura em formação: o Issun-ken, o soco de uma polegada, devastador a centímetros de distância (na idade dele, ainda em forma de treino); nunchaku de madeira como arma de treino.",
+      "aparicoes": "Ainda não apareceu em cena — estreia como colega de sala do Kenji na Academia."
     }
   ],
   "notaFusao": "Ecos da mesma pessoa, do mesmo universo, se fundem: a versão mais antiga vira a forma padrão, com a memória dela e todas as suas habilidades. Ecos de universos diferentes não se fundem. Exemplo: se um dia existir o eco do Naruto do Exame Chunin, ele sobrepõe o eco do Naruto do início.", "rec": {
   "bem": true,
-  "chakra": 166,
+  "chakra": 300,
   "folego": 101,
   "vida": 157,
   "vontade": 0
@@ -606,7 +617,7 @@
    "custo": "1152",
    "estado": "Possui pela habilidade",
    "nome": "Dai Rasenringu",
-   "nota": "Persona atual (Menma) — signature. Rank S+. Signature do Menma, que o Kenji possui pela habilidade do dōjutsu (persona atual). Dano base 1280 em área de 100 m, um d20 para cada um na área; o anel destrói terreno e construções. Efetivo hoje 800: o Kenji soma 289 (166 dele + 123 da reserva da Kurama) — ele não paga esse jutsu; se sair, é a Kurama lançando por ele. Ter não é saber usar.",
+   "nota": "Persona atual (Menma) — signature. Rank S+. Signature do Menma, que o Kenji possui pela habilidade do dōjutsu (persona atual). Dano base 1280 em área de 100 m, um d20 para cada um na área; o anel destrói terreno e construções. Custo bruto 1.152, sem desconto. O Kenji soma 550 (300 dele + 250 que o selo libera da Kurama) — ele não paga esse jutsu; se sair da mão dele, é a Kurama lançando por ele (no transbordo de 2 caudas o total passa de 1.152). Ter não é saber usar.",
    "o": 14,
    "tipo": "Ninjutsu, rank S+",
    "foto": "img/dai-rasenringu.webp"
@@ -616,7 +627,7 @@
       "custo": "100 + partição",
       "estado": "Possui pela habilidade",
       "nome": "Nove Bestas Mascaradas",
-      "nota": "Persona atual (Menma) — Sincronização. Execução com efetivo 100: ele separa uma porção do chakra da Sincronização, dividida entre as nove bestas; cada besta luta com a própria fatia. Derrotada, uma besta volta a ser uma raposinha de uma cauda, e o que sobrou pode se recombinar e retornar.",
+      "nota": "Persona atual (Menma) — Sincronização. Execução 100: ele separa uma porção do chakra da Sincronização, dividida entre as nove bestas; cada besta luta com a própria fatia. Derrotada, uma besta volta a ser uma raposinha de uma cauda, e o que sobrou pode se recombinar e retornar.",
       "o": 15,
       "tipo": "Ninjutsu, rank S",
       "foto": "img/nove-bestas.webp"
@@ -626,7 +637,7 @@
       "custo": "1152",
       "estado": "Possui pela habilidade",
       "nome": "Bijūdama da Kurama Negra",
-      "nota": "Persona atual (Menma) — ultimate. Dano em camadas: 2560 no epicentro (até 30 m), 1280 até 100 m e 640 até 200 m, com um d20 para cada um na área. Precisa de uma rodada de carga. Efetivo 800, pago do chakra da Sincronização. Cada uso desgasta o selo em −5 de integridade.",
+      "nota": "Persona atual (Menma) — ultimate. Dano em camadas: 2560 no epicentro (até 30 m), 1280 até 100 m e 640 até 200 m, com um d20 para cada um na área. Precisa de uma rodada de carga. Custo bruto 1.152, pago do chakra da Sincronização. Cada uso desgasta o selo em −5 de integridade.",
       "o": 16,
       "tipo": "Ninjutsu, rank S+",
       "foto": "img/bijuudama-negra.webp"}
