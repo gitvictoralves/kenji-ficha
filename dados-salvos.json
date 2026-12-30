@@ -98,7 +98,7 @@
     "b": "sab",
     "n": "Controle de Chakra",
     "p": 6,
-    "prog": 5
+    "prog": 7
    },
    {
     "b": "int+des",
@@ -1575,8 +1575,8 @@
   {
    "id": "r20",
    "t": 1798605900000,
-   "txt": "Regra de evolução por treino aprovada (30/12). Progresso até agora: Controle de Chakra 5/32 e Atletismo 2/30."
+   "txt": "Regra de evolução por treino aprovada (30/12). Progresso até agora: Controle de Chakra 7/32 (5 do dia 1 e 2 da folha 5 do dia 2) e Atletismo 2/30."
   }
  ],
- "versao": "2026-12-30"
+ "versao": "2026-12-30b"
 }
