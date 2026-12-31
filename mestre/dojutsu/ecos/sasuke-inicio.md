@@ -22,7 +22,7 @@ O lado Indra por um menino da idade dele: buscar força sozinho. E o espelho do 
 ## Segredo da mestra
 - No cânone o Sasuke é a reencarnação do Indra. O Kenji carrega Indra e Ashura juntos (caderno §9). Perto desse eco o lado Indra dele puxa forte, e o Sharingan dele pode acender em reflexo.
 - O eco do Itachi é da mesma linha e fica na casa do Fugaku (itachi.md). Se o Kenji tiver o Sasuke na cabeça e chegar perto daquela casa, a cena é pesada. Os dois são pessoas diferentes: não se fundem.
-- Com o Naruto e o Sasuke na cabeça, os dois ecos podem falar com o Kenji (regra dos 3 na cabeça, regras §16). Briga de meninos dentro da cabeça dele é um gancho bom e leve.
+- Com o Naruto e o Sasuke na cabeça, os dois ecos podem falar com o Kenji (regra dos 3 na cabeça, regras §16.1). Briga de meninos dentro da cabeça dele é um gancho bom e leve.
 - A Jun pediu que o Kenji não use o Sharingan na frente de ninguém, principalmente do Ren (onde-paramos.md). Olho aceso no distrito Uchiha é risco.
 
 ## Gancho de cena

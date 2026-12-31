@@ -515,7 +515,7 @@ Pedido do Victor (31/12/2026): "colocar uma regra de só 3 Ecos na cabeça por m
 
 - Na cabeça do Kenji cabem **até 3 ecos desbloqueados** ao mesmo tempo. Esses 3 podem conversar com ele.
 - A **persona atual** é sempre um dos 3. Trocar a persona atual entre eles custa 0 e pode ser a qualquer momento. Só a persona atual empresta a signature e a Sincronização.
-- Um eco desbloqueado que não está entre os 3 fica **guardado**: não fala e não pode ser persona atual.
+- Um eco desbloqueado que não está entre os 3 fica **guardado**: não fala e não pode ser persona atual. Guardado ainda pode **sentir** algo forte por dentro (um eco ligado a ele, um lugar da história dele), mas não fala, não empresta nada e não age; o Kenji, no máximo, percebe um aperto ou um calor sem palavras.
 - Quem está na cabeça só muda **num descanso** (uma noite de sono). Aí o Kenji guarda e traz quem quiser, até 3.
 - Eco recém-conectado entra na cabeça na hora se houver vaga; sem vaga, fica guardado até o próximo descanso.
 - Hoje: **Naruto do início (persona atual) e Menma**, 2 de 3 vagas.

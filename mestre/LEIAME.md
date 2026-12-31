@@ -15,7 +15,7 @@ npcs/         um arquivo por NPC, com foto, ficha, história e comportamento
 vilas/        gente do mundo em camadas (Konoha do dia a dia, clãs), com nota de importância
 propostas/    histórias aprofundadas da Chihiro, Jun, Fū, Taro e Yui
 cenas/        prólogo (Minato e Hiruzen leem as matrículas)
-dojutsu/      Ketsugan do Eco Futuro e Sharingan v3
+dojutsu/      Ketsugan do Eco Futuro, Sharingan v3 e ecos/ (lista dos ecos, um arquivo por eco)
 jutsus/       jutsus com a origem de cada um
 turma/        equipes e senseis da turma dos 43
 referencias/  artes de referência dos olhos do Kenji

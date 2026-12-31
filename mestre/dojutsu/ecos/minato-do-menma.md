@@ -20,7 +20,7 @@ Culpa de pai. Quer saber onde errou e se ainda tem volta para o filho.
 A outra metade da história do Menma, contada por quem amou ele.
 
 ## Segredo da mestra
-- **O Menma vai sentir.** Mesmo sem ser a persona atual, ele está desbloqueado. Como ele reage a um eco do pai (fúria, silêncio, pedido) é decisão do Victor, porque toca no "como o Menma entraria neste mundo" (caderno §8, decisões abertas).
+- **O Menma vai sentir.** Se estiver na cabeça, ele pode falar disso com o Kenji. Se estiver guardado, ele sente algo forte por dentro, mas não fala nem empresta nada (regras §16.1); o Kenji pode notar só um aperto, um calor ou um silêncio diferente. Como ele reage a um eco do pai (fúria, silêncio, pedido) é decisão do Victor, porque toca no "como o Menma entraria neste mundo" (caderno §8, decisões abertas).
 - O Minato deste mundo está vivo, não é pai de ninguém e memorizou o nome Senju Kenji no prólogo (caderno §9). Dois Minatos perto do mesmo menino.
 - O que o eco sabe sobre o passado do Menma fica a definir com o Victor antes de qualquer fala.
 

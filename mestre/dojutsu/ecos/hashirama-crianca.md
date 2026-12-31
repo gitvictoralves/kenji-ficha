@@ -22,7 +22,7 @@ Que o sonho de juntar pessoas custa caro, e que dá para sonhar grande sendo peq
 ## Segredo da mestra
 - O selo do Kenji tem um **fio de raiz feito de chakra de célula do Hashirama** (caderno §9, "O selo do Kenji"). Linkar o coração ao eco do Hashirama pode fazer esse fio vibrar: o que acontece (dor, calor, a coisa atrás da grade acordando irritada) fica a definir em cena. A Kurama odeia esse fio.
 - **Fusão:** o Vale do Fim guarda o Hashirama adulto da batalha, da mesma linha. Pela regra da aba Personas, ecos da mesma pessoa e do mesmo universo se fundem e a versão mais antiga vira a padrão. Se o Kenji tiver os dois, o menino vira a forma padrão, com a memória e as habilidades do adulto.
-- Nesta linha o Hashirama morreu pelas mãos do Madara no Vale do Fim (direção atual, caderno §8, ainda sem confirmação do Victor). O menino não sabe disso.
+- Nesta linha o Hashirama morreu pelas mãos do Madara no Vale do Fim (direção atual, caderno §8, ainda a confirmar com o Victor). O menino não sabe disso. O eco do menino não depende dessa confirmação.
 
 ## Gancho de cena
 Um dia de folga do clone, o Kenji segue o rio até as pedras, joga uma para quicar e alguém do lado bate palmas.

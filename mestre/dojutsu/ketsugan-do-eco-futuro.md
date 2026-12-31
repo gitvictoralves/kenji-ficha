@@ -59,17 +59,17 @@ A pedido do Victor ("Pode criar novos Ecos pro Kenji se conectar, não necessari
 - Curva das pedras chatas do rio, rio acima do campo do rio: Hashirama menino (peso 3) e, na outra margem, Madara menino (peso 5).
 - Abrigo de evacuação dentro do Monte dos Hokages: Kotori, a menina que não dormiu (peso 4, futuro da visão).
 - Trilha da floresta pelo portão norte: Kushina menina (peso 4).
-- Pedra Memorial: o olho só acende fraco pelo Obito; a conexão é em Kannabi.
+- Pedra Memorial: o olho só acende fraco pelo Obito; a conexão é em Kannabi (regra da mestra, a confirmar com o Victor).
 - Pátio da família secundária, no complexo Hyūga: Neji menino (peso 5).
 - Píer do lago, na beira do distrito Uchiha, ao pôr do sol: Sasuke Uchiha (início), pedido do Victor em 31/12 (peso 4).
 - Casa do Fugaku, no distrito Uchiha: Uchiha Itachi da linha do Naruto, 13 anos, no minuto logo depois da noite do massacre do clã, antes de o Sasuke entrar; irmão do eco do Sasuke do início (peso 8).
 - Topo do Monte dos Hokages, na cabeça do Quarto: Minato do mundo do Menma (peso 9).
 
 **Fora de Konoha**
-- Ponte de Kannabi, País da Grama: Uchiha Obito (peso 5).
+- Ponte de Kannabi, País da Grama: Uchiha Obito (peso 5). Onde ele morreu nesta linha está a confirmar com o Victor.
 - Pracinha de Sunagakure: Gaara menino (peso 6).
 - Vale da emboscada, fora de Amegakure: Yahiko (peso 6).
-- Vale do Fim: Hashirama e Madara da batalha (peso 10) e Uzumaki Mito (peso 8).
+- Vale do Fim: Hashirama e Madara da batalha (peso 10) e Uzumaki Mito (peso 8; o momento dela depende da morte do Hashirama pelo Madara ali, ainda a confirmar com o Victor).
 - A Lua: Ōtsutsuki Hamura (peso 10).
 
 ## Substituição de persona e os 3 ecos na cabeça
@@ -80,7 +80,7 @@ Pedido do Victor (31/12/2026): "colocar uma regra de só 3 Ecos na cabeça por m
 
 - Na cabeça do Kenji cabem **até 3 ecos desbloqueados** ao mesmo tempo. Esses 3 podem conversar com ele.
 - A **persona atual** é sempre um dos 3. Trocar a persona atual entre eles custa 0 e pode ser a qualquer momento. Só a persona atual empresta a signature e a Sincronização.
-- Um eco desbloqueado que não está entre os 3 fica **guardado**: não fala e não pode ser persona atual.
+- Um eco desbloqueado que não está entre os 3 fica **guardado**: não fala e não pode ser persona atual. Guardado ainda pode **sentir** algo forte por dentro (um eco ligado a ele, um lugar da história dele), mas não fala, não empresta nada e não age; o Kenji, no máximo, percebe um aperto ou um calor sem palavras.
 - Quem está na cabeça só muda **num descanso** (uma noite de sono). Aí o Kenji guarda e traz quem quiser, até 3.
 - Eco recém-conectado entra na cabeça na hora se houver vaga; sem vaga, fica guardado até o próximo descanso.
 - Hoje: **Naruto do início (persona atual) e Menma**, 2 de 3 vagas.

@@ -19,51 +19,51 @@ A nota fica no topo de cada página, no índice abaixo, nas tabelas de `mestre/v
 - [Asuma Sarutobi](asuma-sarutobi.md) · **4/10** — mestre de vento no auge; referência de vento para o Kenji sem a Kurama.
 - [Genma Shiranui](genma-shiranui.md) · **2/10** — escolta de elite de Minato; senbon de precisão e Hiraishin de apoio.
 - [Uchiha Chihiro](chihiro-uchiha.md) · **8/10** — estudante da Academia; a menina que confia mais num papel conferido do que numa pessoa falando.
-- [Ebisu](ebisu.md) · **3/10** — tutor de elite, formador de herdeiros; perceberia cedo que o chakra do Kenji não é normal.
+- [Ebisu](ebisu.md) · **3/10** — tutor de elite, formador de herdeiros; perceberia cedo que o chakra do Kenji não é normal. *[segredo de mestre: caderno, seção 9]*
 - [Kotetsu Hagane e Izumo Kamizuki](kotetsu-e-izumo.md) · **2/10** — a dupla do portão: controle de fronteira que percebe quando o papel não bate com a pessoa.
-- [Raidō Namiashi](raido-namiashi.md) · **2/10** — muralha de escolta de Minato; fecha com Genma e Aoba o círculo de guardas que Danzō precisa atravessar sem ser visto.
+- [Raidō Namiashi](raido-namiashi.md) · **2/10** — muralha de escolta de Minato; fecha com Genma e Aoba o círculo de guardas que Danzō precisa atravessar sem ser visto. *[segredo de mestre: caderno, seção 9]*
 - [Aoba Yamashiro](aoba-yamashiro.md) · **5/10** — rede de informação viva de Minato; o olho terrestre da Lua, com o power-up de Toneri. *[segredo de mestre: caderno, seção 9]*
 - [Toneri Ōtsutsuki](toneri-otsutsuki.md) · **7/10** — o observador da Lua: calmo, curioso e perigoso, que trata o Kenji como anomalia a estudar. *[segredo de mestre: caderno, seção 9]*
 - [Fugaku Uchiha](fugaku-uchiha.md) · **7/10** — chefe do clã e capitão da Polícia: o patriarca jogador, com o Mangekyō assumido como ameaça política.
 - [Hiashi Hyūga](hiashi-hyuga.md) · **3/10** — líder do clã Hyūga. *(foto salva; aguardando o Victor ditar a definição "Ultimate" dele)*
-- [Kurenai Yūhi](kurenai-yuhi.md) · **3/10** — a defesa mental de Konoha: quebra ilusão e fareja Kotoamatsukami como cheiro errado na percepção.
-- [Ibiki Morino](ibiki-morino.md) · **3/10** — a muralha de informação: percebe mentira pela respiração e reconhece memória apagada.
-- [Shizune](shizune.md) · **3/10** — medicina de guerra em formação: quem percebe primeiro um selo mexido num exame de rotina.
+- [Kurenai Yūhi](kurenai-yuhi.md) · **3/10** — a defesa mental de Konoha: quebra ilusão e fareja Kotoamatsukami como cheiro errado na percepção. *[segredo de mestre: caderno, seção 9]*
+- [Ibiki Morino](ibiki-morino.md) · **3/10** — a muralha de informação: percebe mentira pela respiração e reconhece memória apagada. *[segredo de mestre: caderno, seção 9]*
+- [Shizune](shizune.md) · **3/10** — medicina de guerra em formação: quem percebe primeiro um selo mexido num exame de rotina. *[segredo de mestre: caderno, seção 9]*
 - [Hayate Gekkō](hayate-gekko.md) · **2/10** — a lâmina de reconhecimento: cada corte decidido antes de o inimigo perceber que foi visto.
 - [Yamato](yamato.md) · **5/10** — o experimento estabilizado: contenção e espelho do Kenji, prova viva do que Orochimaru e Danzō fizeram. *[segredo de mestre: caderno, seção 9]*
-- [Madara Uchiha](madara-uchiha.md) · **4/10** — o imperador que já sabia onde o sonho de Hashirama ia rachar; inclui a linha alternativa do teste de Toneri no Vale do Fim.
+- [Madara Uchiha](madara-uchiha.md) · **4/10** — o imperador que já sabia onde o sonho de Hashirama ia rachar; inclui a linha alternativa do teste de Toneri no Vale do Fim. *[segredo de mestre: caderno, seção 9]*
 - [Tobirama Senju](tobirama-senju.md) · **4/10** — o estrategista completo: Hiraishin em rede, clones como sistema de informação e a sombra que Danzō herdou sem o limite.
 - [Hashirama Senju](hashirama-senju.md) · **4/10** — o Deus Shinobi sem desperdício: a floresta viva e o sistema que protege Konoha depois da morte.
 - [Shisui Uchiha](shisui-uchiha.md) · **8/10** — ANBU do Minato e o ponto onde Danzō, Zetsu e Madara se cruzam; o primeiro alvo do experimento de Toneri. *[segredo de mestre: caderno, seção 9]*
 - [Madara Uchiha (atual)](madara-atual.md) · **8/10** — o cérebro escondido sem sucessor (Obito morreu): descobriu o plano do Zetsu Negro e finge acreditar, enquanto disputa o Shisui. *[segredo de mestre: caderno, seção 9]*
 - [Menma](menma.md) · **10/10** — o espelho escuro do Kenji: a criança jinchūriki que cresceu, venceu e decidiu que o mundo merecia queimar. *[segredo de mestre: caderno, seção 9]*
 - [Danzō Shimura](danzo-shimura.md) · **10/10** — o comandante da Raiz aos 62: o homem que manda em segredos, selos e crianças. *[segredo de mestre: caderno, seção 9]*
-- [Tsunade](tsunade.md) · **7/10** — a herdeira Senju de sorte extrema: rica, vulgar, medicinalmente absurda — e com dinheiro para investigar quem mexeu com um Senju.
+- [Tsunade](tsunade.md) · **7/10** — a herdeira Senju de sorte extrema: rica, vulgar, medicinalmente absurda — e com dinheiro para investigar quem mexeu com um Senju. *[segredo de mestre: caderno, seção 9]*
 - [Zetsu](zetsu.md) · **7/10** — metade branco, metade preto: o espião antigo cujas raízes vigiam o mundo — e cuja metade negra tem um plano próprio. *[segredo de mestre: caderno, seção 9]*
-- [Ren Shōryū](ren-shoryu.md) · **6/10** — aluno da Academia, colega de turma do Kenji; pupilo mirim de Might Guy, o taijutsu puro contra o chakra infinito do Kenji.
+- [Ren Shōryū](ren-shoryu.md) · **6/10** — aluno da Academia, colega de turma do Kenji; pupilo mirim de Might Guy, o taijutsu puro contra o chakra infinito do Kenji. *[segredo de mestre: caderno, seção 9]*
 - [Bandidos — modelos reutilizáveis](bandidos-modelos.md) — artes-modelo genéricas para os bandidos das missões (principalmente rank C).
-- [Sarutobi Kaede](sarutobi-kaede.md) · **7/10** — melhor amiga do Kenji; neta do Hiruzen e filha da Tsunade; entra na Academia no ano seguinte.
+- [Sarutobi Kaede](sarutobi-kaede.md) · **7/10** — melhor amiga do Kenji; neta do Hiruzen e filha da Tsunade; entra na Academia no ano seguinte. *[segredo de mestre: caderno, seção 9]*
 - [Jūgo](jugo-ultimate.md) · **3/10** — o "Jūgo da Balança"; a nascente do selo amaldiçoado.
 - [Momochi Zabuza](zabuza-ultimate.md) · **3/10** — assassinato silencioso; a Kubikiribōchō e o Haku.
 - [Haku](haku-ultimate.md) · **3/10** — Hyōton; o companheiro do Zabuza.
 - [Deidara](deidara-ultimate.md) · **3/10** — prodígio de Iwagakure; argila explosiva.
-- [Uzumaki Kaen](uzumaki-kaen.md) · **6/10** — herdeiro Uzumaki de Uzushiogakure; correntes adamantinas.
+- [Uzumaki Kaen](uzumaki-kaen.md) · **6/10** — herdeiro Uzumaki de Uzushiogakure; correntes adamantinas. *[segredo de mestre: caderno, seção 9]*
 - [Jiraiya](jiraiya-ultimate.md) · **6/10** — Sannin; andarilho, escritor e espião.
 - [Yamanaka Fū](yamanaka-fu.md) · **8/10** — professor substituto da turma; agente da Raiz. *[segredo de mestre: caderno, seção 9]*
-- [Nagato](nagato-ultimate.md) · **6/10** — líder público da Akatsuki em Amegakure; Rinnegan.
+- [Nagato](nagato-ultimate.md) · **6/10** — líder público da Akatsuki em Amegakure; Rinnegan. *[segredo de mestre: caderno, seção 9]*
 - [Orochimaru](orochimaru-ultimate.md) · **9/10** — a Vila do Som; o Kenji é o alvo dele. *[segredo de mestre: caderno, seção 9]*
 - [Kaguya Ōtsutsuki — Ultimate](kaguya-ultimate.md) · **7/10** — [segredo de mestre] a deusa que desistiu de recuperar.
 - [Toneri Ōtsutsuki — desta linha](toneri-desta-linha.md) · **5/10** — [segredo de mestre] o menino cego da Lua.
 - [Danzō Shimura — Modo Raiz Primordial](danzo-raiz-primordial.md) · **10/10** — [segredo de mestre] visão do futuro: jinchūriki das Dez Caudas.
 - [Akatsuki — registro da organização](akatsuki-ultimate.md) · **6/10** — [segredo de mestre] registro da organização.
-- [Hidan Ultimate](hidan-ultimate.md) · **2/10** — Jovem cultista de Jashin em formação na Akatsuki: foice de três lâminas e o círculo ritual.
-- [Kakuzu Ultimate](kakuzu-ultimate.md) · **3/10** — Caçador de recompensas da Akatsuki: fios pretos, corações roubados e contratos.
-- [Kisame Ultimate](kisame-ultimate.md) · **3/10** — O tubarão da Névoa na Akatsuki: Samehada, cúpula de água e tubarões de chakra.
-- [Konan Ultimate](konan-ultimate.md) · **4/10** — O anjo de Amegakure: rede de papel da Chuva e guardiã do segredo do Nagato.
-- [Chinoike Akane](chinoike-akane.md) · **3/10** — Criação do Victor para a Akatsuki: Ketsuryūgan e genjutsu de sangue sob a lua vermelha.
-- [Hōzuki Suiren](hozuki-suiren.md) · **3/10** — Criação do Victor para a Akatsuki: espadachim da Névoa de corpo líquido, especialista em infiltração.
-- [Kaguya Ran](kaguya-ran.md) · **3/10** — Criação do Victor para a Akatsuki: sobrevivente do clã Kaguya, ossos como lâminas e a dança de guerra.
-- [Yuki Shimo](yuki-shimo.md) · **3/10** — Criação do Victor para a Akatsuki: renegado da Névoa do clã Yuki, espelhos de gelo e assassinato silencioso.
+- [Hidan Ultimate](hidan-ultimate.md) · **2/10** — Jovem cultista de Jashin em formação na Akatsuki: foice de três lâminas e o círculo ritual. *[segredo de mestre: caderno, seção 9]*
+- [Kakuzu Ultimate](kakuzu-ultimate.md) · **3/10** — Caçador de recompensas da Akatsuki: fios pretos, corações roubados e contratos. *[segredo de mestre: caderno, seção 9]*
+- [Kisame Ultimate](kisame-ultimate.md) · **3/10** — O tubarão da Névoa na Akatsuki: Samehada, cúpula de água e tubarões de chakra. *[segredo de mestre: caderno, seção 9]*
+- [Konan Ultimate](konan-ultimate.md) · **4/10** — O anjo de Amegakure: rede de papel da Chuva e guardiã do segredo do Nagato. *[segredo de mestre: caderno, seção 9]*
+- [Chinoike Akane](chinoike-akane.md) · **3/10** — Criação do Victor para a Akatsuki: Ketsuryūgan e genjutsu de sangue sob a lua vermelha. *[segredo de mestre: caderno, seção 9]*
+- [Hōzuki Suiren](hozuki-suiren.md) · **3/10** — Criação do Victor para a Akatsuki: espadachim da Névoa de corpo líquido, especialista em infiltração. *[segredo de mestre: caderno, seção 9]*
+- [Kaguya Ran](kaguya-ran.md) · **3/10** — Criação do Victor para a Akatsuki: sobrevivente do clã Kaguya, ossos como lâminas e a dança de guerra. *[segredo de mestre: caderno, seção 9]*
+- [Yuki Shimo](yuki-shimo.md) · **3/10** — Criação do Victor para a Akatsuki: renegado da Névoa do clã Yuki, espelhos de gelo e assassinato silencioso. *[segredo de mestre: caderno, seção 9]*
 - [Ōnoki Ultimate](onoki-ultimate.md) · **3/10** — Tsuchikage, o único velho na mesa: Liberação de Poeira aperfeiçoada, golems e militarismo após perder as duas bijūs.
 - [Mei Terumi Ultimate](mei-terumi-ultimate.md) · **3/10** — Mizukage jovem (~21): Lava e Fervura, reforma com mão de ferro após a morte do Yagura.
 - [A Ultimate](raikage-a-ultimate.md) · **3/10** — Raikage no auge: governa na força e no luto, com Gyūki e Matatabi soltos; molda o Darui.
