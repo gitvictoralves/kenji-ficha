@@ -26,4 +26,4 @@ Andarilho, escritor e espião. Olha o mundo com os olhos de quem já viu guerra 
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

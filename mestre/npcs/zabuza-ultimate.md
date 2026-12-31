@@ -26,4 +26,4 @@ Fala pouco e direto. Trata o Haku como ferramenta em público, mas o protege com
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

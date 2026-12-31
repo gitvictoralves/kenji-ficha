@@ -27,4 +27,4 @@ Não luta com pressa. Age pela doutrina: matar a porta primeiro, separação per
 ## Segredos
 
 - Arte: há duas variantes guardadas, `kaguya-ultimate.webp` (v1) e `kaguya-ultimate-v2.webp` (v2). A escolha da arte oficial está PENDENTE.
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

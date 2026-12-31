@@ -2,7 +2,7 @@
 
 Criado pela mestra em 31/12/2026, a pedido do Victor ("Segue pros Clãs"). Para cada clã grande: o que o clã é (só o que tem base oficial, regras §7), quem fala por ele, o que pensa dos Senju e do Kenji, um ou dois rostos e os ganchos. Escala de importância no README dos NPCs. Nenhum rosto novo chegou a 6, então ninguém ganhou página completa; quem já tinha página continua com ela.
 
-**O que um clã sabe do Kenji hoje (fim do dia 5):** o neto da Senju Ume, filho do instrutor Renji e da Uzumaki Akari, um Senju com marcas nas bochechas. Só a turma e o Kōsuke viram o clone, e só a Jun sabe do Sharingan. Tudo o que um clã "achar" do Kenji além disso vem de fofoca de criança, e é assim que deve ser narrado. Linhas marcadas **Segredo** são só da mestra.
+**O que um clã sabe do Kenji hoje (fim do dia 5):** o neto da Senju Ume, filho do instrutor Renji e da Uzumaki Akari, um Senju com marcas nas bochechas. Só a turma, o Kōsuke e a família viram o clone. Do Sharingan, em casa sabem a avó Ume, o Renji e a Akari; fora de casa, só a Jun (a Chihiro e a Yui só desconfiam do olho vermelho). Tudo o que um clã "achar" do Kenji além disso vem de fofoca de criança, e é assim que deve ser narrado. Linhas marcadas **Segredo** são só da mestra.
 
 Nesta linha os pais das equipes genin do cânone casaram com outras pessoas (caderno, seção 3): os chefes de clã existem, mas os filhos canônicos (Shikamaru, Ino, Chōji, Kiba, Shino, Hinata, Neji, Sasuke) não. Os filhos deles são os da turma dos 43.
 
@@ -135,7 +135,7 @@ Quem já existia e entra nesta camada: Fugaku (7), Mikoto (5), Uchiha Aya (5), U
 - **O clã:** cão parceiro desde criança, faro, Gatsūga (regras §7).
 - **Quem fala por ele:** a Inuzuka Tsume.
 - **O que pensa dos Senju:** gosta de gente que não esconde o que é.
-- **O que pensa do Kenji:** os cães sentem a Kurama como "bicho grande" e reagem: rosnam, deitam ou abanam o rabo (bijū e o faro, caderno seção 9: "um incômodo sem nome").
+- **Segredo (o que pensa do Kenji):** os cães sentem a Kurama como "bicho grande" e reagem: rosnam, deitam ou abanam o rabo (bijū e o faro, caderno seção 9: "um incômodo sem nome").
 - **Na turma:** Inuzuka Saki (cão velho de focinho grisalho) e Inuzuka Kaoru (filhote na mochila, o que rasga a página da Chihiro no gancho dela).
 
 ### Inuzuka Tsume (4)

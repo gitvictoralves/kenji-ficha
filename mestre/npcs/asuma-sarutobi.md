@@ -28,4 +28,4 @@ Cabeça fria de guardião: protege a formação, lê a distância da luta e cort
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

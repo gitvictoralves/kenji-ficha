@@ -26,4 +26,4 @@ Frio e paciente. Coleta órfãos e kekkei genkai como material, testa o selo ama
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

@@ -37,4 +37,4 @@ Vitória sem paz: o olhar de quem ganhou e não encontrou nada do outro lado. On
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

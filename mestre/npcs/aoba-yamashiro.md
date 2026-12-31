@@ -34,4 +34,4 @@ Homem de informação: separa boato de fato, lê memória com cuidado e percebe 
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

@@ -26,4 +26,4 @@ Calmo e gentil. Age como ferramenta do Zabuza por gratidão, e protege quem ama 
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

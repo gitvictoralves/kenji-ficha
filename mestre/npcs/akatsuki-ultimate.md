@@ -38,4 +38,4 @@ Premissas desta Akatsuki: Obito morto, Itachi não existe, jinchūrikis anterior
 ## Segredos
 
 - Shimo, Ran, Suiren e Akane entram como nomes na lista da organização, sem páginas próprias por enquanto.
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

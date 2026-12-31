@@ -26,4 +26,4 @@ Gentil de verdade e aterrorizado de si mesmo; a fúria é "o barulho do mundo".
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

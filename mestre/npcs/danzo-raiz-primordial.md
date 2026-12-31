@@ -28,4 +28,4 @@ Frio e metódico. Acredita que está salvando Konoha: criança é recurso, aliad
 
 - Artes: duas visões guardadas, `danzo-raiz-primordial-1.webp` e `danzo-raiz-primordial-2.webp`.
 - Se o Danzō virar jinchūriki das Dez Caudas, passou pelas mãos, dados ou traição do Orochimaru.
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

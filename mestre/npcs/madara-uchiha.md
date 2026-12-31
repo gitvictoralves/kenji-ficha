@@ -32,4 +32,4 @@ Imperador, não duelista: lê o tabuleiro inteiro antes de mover, usa cada recur
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

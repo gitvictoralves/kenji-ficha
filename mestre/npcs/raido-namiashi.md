@@ -28,4 +28,4 @@ Escolta antes de espadachim: lê a emboscada, ocupa o espaço entre a ameaça e 
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

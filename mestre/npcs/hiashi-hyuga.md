@@ -28,4 +28,4 @@ Hiashi na arte "Ultimate": cabelo preto longo preso atrás, o Byakugan ativado c
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

@@ -34,4 +34,4 @@ Frases dela: "Quem disse isso?", "Onde está escrito?", "Isso foi terça. Não, 
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`, seções 7 (perfil) e 9 (segredos).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`, seções 7 (perfil) e 9 (segredos).

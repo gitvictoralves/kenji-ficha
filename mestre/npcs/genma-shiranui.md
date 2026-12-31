@@ -28,4 +28,4 @@ Calmo sob pressão. Lê a emboscada antes de ela fechar, posiciona os fios, e re
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

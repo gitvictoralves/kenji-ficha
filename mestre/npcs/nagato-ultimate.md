@@ -26,4 +26,4 @@ Governa Amegakure como um sistema e vê o sofrimento como professor. Age como um
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

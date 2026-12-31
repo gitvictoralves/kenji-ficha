@@ -29,4 +29,4 @@ Calmo, cósmico e curioso — e perigoso exatamente por isso: trata anomalia com
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

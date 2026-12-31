@@ -30,4 +30,4 @@ O patriarca que carrega o clã inteiro nas costas — e desconfia de todo mundo:
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (§9).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (§9).

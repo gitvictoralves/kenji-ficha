@@ -28,4 +28,4 @@ Dupla afinada de portão: um segura a força (a maça do Kotetsu), o outro a pre
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

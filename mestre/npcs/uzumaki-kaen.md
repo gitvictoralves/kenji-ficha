@@ -26,4 +26,4 @@ Herdeiro consciente do peso do clã. Guarda as regras da família e o cofre de s
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

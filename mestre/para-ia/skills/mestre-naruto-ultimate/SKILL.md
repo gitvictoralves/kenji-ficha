@@ -79,7 +79,7 @@ Básico do cânone. Divergências do Ultimate sempre vencem.
 - **Kekkei genkai e hiden:** kekkei genkai vem do sangue (Sharingan, Byakugan, Mokuton). Hiden é técnica secreta do clã (sombras Nara, mente Yamanaka, expansão Akimichi). O que cada clã tem com base oficial está em `regras-revisadas.md`, parte 7.
 - **Ranks ninja:** estudante, genin, chūnin, jōnin, ANBU, Kage. Na campanha, rank é título e não muda habilidade.
 - **Ranks de técnica:** E a S. No cânone, **rank E é só treino e utilidade de Academia; não existe técnica de ataque rank E**. A regra genérica de "ninjutsu de dano rank E" é criação da campanha, de reserva.
-- **Academia:** aulas comuns junto com o básico ninja. O ano começa em abril. A formatura canônica pede o Bunshin. Na campanha, turma de 43 alunos, formatura possível antes dos 12, equipes não se definem agora.
+- **Academia:** aulas comuns junto com o básico ninja. O ano começa em abril. A formatura canônica pede o Bunshin. Na campanha, turma de 43 alunos, formatura aos 11 ou 12 e nunca antes (reforma 1 do Minato, regras do mestre §18, de 31/12/2026; substitui o antigo "formatura possível antes dos 12"; exceção para o Kenji só como gancho de história), equipes não se definem agora.
 - **Exame chūnin:** duas vezes por ano, as vilas se revezam (mangá, cap. 39).
 - **Vida cotidiana:** ryō (1 ryō ≈ 10 ienes, Hyō no Sho). Honoríficos: -sensei, -kun, -chan, -sama. Sobrenome antes do nome.
 - **O que uma criança de 6 anos sabe:** que jinchūrikis morreram há anos, que monstros enormes sumiram e que os adultos têm medo de não saber onde estão. A narração fica no tamanho do que o Kenji vê e ouve.

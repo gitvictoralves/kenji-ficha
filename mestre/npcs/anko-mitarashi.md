@@ -28,4 +28,4 @@ Caçadora antes de tudo: fareja plano de Orochimaru pelo padrão (selo, serpente
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

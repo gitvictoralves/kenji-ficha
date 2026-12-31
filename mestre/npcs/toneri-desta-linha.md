@@ -27,4 +27,4 @@ Vive isolado na Lua. Cego, não sabe que existe outro Toneri agindo nas bordas d
 ## Segredos
 
 - Não confundir com o Toneri Ultimate (ver `toneri-otsutsuki.md`): este é o Toneri desta linha, cego e isolado na Lua.
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.

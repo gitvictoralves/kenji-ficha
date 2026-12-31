@@ -2,7 +2,7 @@
 
 > **Importância na história:** 6/10 (escala no README desta pasta)
 
-Sem arte ainda.
+![Foto do Kazuki](uchiha-kazuki.webp)
 
 ## Ficha
 

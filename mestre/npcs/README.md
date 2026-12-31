@@ -1,6 +1,6 @@
 # NPCs — Campanha Naruto Ultimate (Senju Kenji)
 
-Área dos personagens importantes da campanha. Um arquivo por NPC, sempre no mesmo formato: foto, ficha, história e comportamento. Segredos de mestre **não** ficam aqui — ficam no caderno (`mestre/caderno-de-mestre-SPOILERS.md`) e a página do NPC só aponta a seção.
+Área dos personagens importantes da campanha. Um arquivo por NPC, sempre no mesmo formato: foto, ficha, história e comportamento. Esta pasta faz parte da área do mestre (aba Mestre, atrás do aviso de spoiler), então páginas e índice podem citar segredo. **Regra (31/12/2026):** o lugar oficial dos segredos é o caderno (`mestre/caderno/caderno-de-mestre-SPOILERS.md`, seção 9); quando uma página, o índice ou uma tabela de `mestre/vilas/` resume um segredo, marca como segredo e aponta a seção do caderno. Se a página e o caderno discordarem, vale o caderno. O que o jogador vê dos NPCs fica só no cartão da ficha (`dados-salvos.json`), sem segredo.
 
 ## Importância na história (0 a 10)
 
@@ -22,24 +22,24 @@ A nota fica no topo de cada página, no índice abaixo, nas tabelas de `mestre/v
 - [Ebisu](ebisu.md) · **3/10** — tutor de elite, formador de herdeiros; perceberia cedo que o chakra do Kenji não é normal.
 - [Kotetsu Hagane e Izumo Kamizuki](kotetsu-e-izumo.md) · **2/10** — a dupla do portão: controle de fronteira que percebe quando o papel não bate com a pessoa.
 - [Raidō Namiashi](raido-namiashi.md) · **2/10** — muralha de escolta de Minato; fecha com Genma e Aoba o círculo de guardas que Danzō precisa atravessar sem ser visto.
-- [Aoba Yamashiro](aoba-yamashiro.md) · **5/10** — rede de informação viva de Minato; o olho terrestre da Lua, com o power-up de Toneri.
-- [Toneri Ōtsutsuki](toneri-otsutsuki.md) · **7/10** — o observador da Lua: calmo, curioso e perigoso, que trata o Kenji como anomalia a estudar.
+- [Aoba Yamashiro](aoba-yamashiro.md) · **5/10** — rede de informação viva de Minato; o olho terrestre da Lua, com o power-up de Toneri. *[segredo de mestre: caderno, seção 9]*
+- [Toneri Ōtsutsuki](toneri-otsutsuki.md) · **7/10** — o observador da Lua: calmo, curioso e perigoso, que trata o Kenji como anomalia a estudar. *[segredo de mestre: caderno, seção 9]*
 - [Fugaku Uchiha](fugaku-uchiha.md) · **7/10** — chefe do clã e capitão da Polícia: o patriarca jogador, com o Mangekyō assumido como ameaça política.
 - [Hiashi Hyūga](hiashi-hyuga.md) · **3/10** — líder do clã Hyūga. *(foto salva; aguardando o Victor ditar a definição "Ultimate" dele)*
 - [Kurenai Yūhi](kurenai-yuhi.md) · **3/10** — a defesa mental de Konoha: quebra ilusão e fareja Kotoamatsukami como cheiro errado na percepção.
 - [Ibiki Morino](ibiki-morino.md) · **3/10** — a muralha de informação: percebe mentira pela respiração e reconhece memória apagada.
 - [Shizune](shizune.md) · **3/10** — medicina de guerra em formação: quem percebe primeiro um selo mexido num exame de rotina.
 - [Hayate Gekkō](hayate-gekko.md) · **2/10** — a lâmina de reconhecimento: cada corte decidido antes de o inimigo perceber que foi visto.
-- [Yamato](yamato.md) · **5/10** — o experimento estabilizado: contenção e espelho do Kenji, prova viva do que Orochimaru e Danzō fizeram.
+- [Yamato](yamato.md) · **5/10** — o experimento estabilizado: contenção e espelho do Kenji, prova viva do que Orochimaru e Danzō fizeram. *[segredo de mestre: caderno, seção 9]*
 - [Madara Uchiha](madara-uchiha.md) · **4/10** — o imperador que já sabia onde o sonho de Hashirama ia rachar; inclui a linha alternativa do teste de Toneri no Vale do Fim.
 - [Tobirama Senju](tobirama-senju.md) · **4/10** — o estrategista completo: Hiraishin em rede, clones como sistema de informação e a sombra que Danzō herdou sem o limite.
 - [Hashirama Senju](hashirama-senju.md) · **4/10** — o Deus Shinobi sem desperdício: a floresta viva e o sistema que protege Konoha depois da morte.
-- [Shisui Uchiha](shisui-uchiha.md) · **8/10** — ANBU do Minato e o ponto onde Danzō, Zetsu e Madara se cruzam; o primeiro alvo do experimento de Toneri.
-- [Madara Uchiha (atual)](madara-atual.md) · **8/10** — o cérebro escondido sem sucessor (Obito morreu): descobriu o plano do Zetsu Negro e finge acreditar, enquanto disputa o Shisui.
-- [Menma](menma.md) · **10/10** — o espelho escuro do Kenji: a criança jinchūriki que cresceu, venceu e decidiu que o mundo merecia queimar.
-- [Danzō Shimura](danzo-shimura.md) · **10/10** — o comandante da Raiz aos 62: o homem que manda em segredos, selos e crianças.
+- [Shisui Uchiha](shisui-uchiha.md) · **8/10** — ANBU do Minato e o ponto onde Danzō, Zetsu e Madara se cruzam; o primeiro alvo do experimento de Toneri. *[segredo de mestre: caderno, seção 9]*
+- [Madara Uchiha (atual)](madara-atual.md) · **8/10** — o cérebro escondido sem sucessor (Obito morreu): descobriu o plano do Zetsu Negro e finge acreditar, enquanto disputa o Shisui. *[segredo de mestre: caderno, seção 9]*
+- [Menma](menma.md) · **10/10** — o espelho escuro do Kenji: a criança jinchūriki que cresceu, venceu e decidiu que o mundo merecia queimar. *[segredo de mestre: caderno, seção 9]*
+- [Danzō Shimura](danzo-shimura.md) · **10/10** — o comandante da Raiz aos 62: o homem que manda em segredos, selos e crianças. *[segredo de mestre: caderno, seção 9]*
 - [Tsunade](tsunade.md) · **7/10** — a herdeira Senju de sorte extrema: rica, vulgar, medicinalmente absurda — e com dinheiro para investigar quem mexeu com um Senju.
-- [Zetsu](zetsu.md) · **7/10** — metade branco, metade preto: o espião antigo cujas raízes vigiam o mundo — e cuja metade negra tem um plano próprio.
+- [Zetsu](zetsu.md) · **7/10** — metade branco, metade preto: o espião antigo cujas raízes vigiam o mundo — e cuja metade negra tem um plano próprio. *[segredo de mestre: caderno, seção 9]*
 - [Ren Shōryū](ren-shoryu.md) · **6/10** — aluno da Academia, colega de turma do Kenji; pupilo mirim de Might Guy, o taijutsu puro contra o chakra infinito do Kenji.
 - [Bandidos — modelos reutilizáveis](bandidos-modelos.md) — artes-modelo genéricas para os bandidos das missões (principalmente rank C).
 - [Sarutobi Kaede](sarutobi-kaede.md) · **7/10** — melhor amiga do Kenji; neta do Hiruzen e filha da Tsunade; entra na Academia no ano seguinte.
@@ -49,13 +49,13 @@ A nota fica no topo de cada página, no índice abaixo, nas tabelas de `mestre/v
 - [Deidara](deidara-ultimate.md) · **3/10** — prodígio de Iwagakure; argila explosiva.
 - [Uzumaki Kaen](uzumaki-kaen.md) · **6/10** — herdeiro Uzumaki de Uzushiogakure; correntes adamantinas.
 - [Jiraiya](jiraiya-ultimate.md) · **6/10** — Sannin; andarilho, escritor e espião.
-- [Yamanaka Fū](yamanaka-fu.md) · **8/10** — professor substituto da turma; agente da Raiz.
+- [Yamanaka Fū](yamanaka-fu.md) · **8/10** — professor substituto da turma; agente da Raiz. *[segredo de mestre: caderno, seção 9]*
 - [Nagato](nagato-ultimate.md) · **6/10** — líder público da Akatsuki em Amegakure; Rinnegan.
-- [Orochimaru](orochimaru-ultimate.md) · **9/10** — a Vila do Som; o Kenji é o alvo dele.
-- [Kaguya Ōtsutsuki — Ultimate](kaguya-ultimate.md) · **7/10** — [SÓ PRIVADO] a deusa que desistiu de recuperar.
-- [Toneri Ōtsutsuki — desta linha](toneri-desta-linha.md) · **5/10** — [SÓ PRIVADO] o menino cego da Lua.
-- [Danzō Shimura — Modo Raiz Primordial](danzo-raiz-primordial.md) · **10/10** — [SÓ PRIVADO] visão do futuro: jinchūriki das Dez Caudas.
-- [Akatsuki — registro da organização](akatsuki-ultimate.md) · **6/10** — [SÓ PRIVADO] registro da organização.
+- [Orochimaru](orochimaru-ultimate.md) · **9/10** — a Vila do Som; o Kenji é o alvo dele. *[segredo de mestre: caderno, seção 9]*
+- [Kaguya Ōtsutsuki — Ultimate](kaguya-ultimate.md) · **7/10** — [segredo de mestre] a deusa que desistiu de recuperar.
+- [Toneri Ōtsutsuki — desta linha](toneri-desta-linha.md) · **5/10** — [segredo de mestre] o menino cego da Lua.
+- [Danzō Shimura — Modo Raiz Primordial](danzo-raiz-primordial.md) · **10/10** — [segredo de mestre] visão do futuro: jinchūriki das Dez Caudas.
+- [Akatsuki — registro da organização](akatsuki-ultimate.md) · **6/10** — [segredo de mestre] registro da organização.
 - [Hidan Ultimate](hidan-ultimate.md) · **2/10** — Jovem cultista de Jashin em formação na Akatsuki: foice de três lâminas e o círculo ritual.
 - [Kakuzu Ultimate](kakuzu-ultimate.md) · **3/10** — Caçador de recompensas da Akatsuki: fios pretos, corações roubados e contratos.
 - [Kisame Ultimate](kisame-ultimate.md) · **3/10** — O tubarão da Névoa na Akatsuki: Samehada, cúpula de água e tubarões de chakra.
@@ -67,7 +67,7 @@ A nota fica no topo de cada página, no índice abaixo, nas tabelas de `mestre/v
 - [Ōnoki Ultimate](onoki-ultimate.md) · **3/10** — Tsuchikage, o único velho na mesa: Liberação de Poeira aperfeiçoada, golems e militarismo após perder as duas bijūs.
 - [Mei Terumi Ultimate](mei-terumi-ultimate.md) · **3/10** — Mizukage jovem (~21): Lava e Fervura, reforma com mão de ferro após a morte do Yagura.
 - [A Ultimate](raikage-a-ultimate.md) · **3/10** — Raikage no auge: governa na força e no luto, com Gyūki e Matatabi soltos; molda o Darui.
-- [Sasori — o Kazekage Eterno](sasori-kazekage-ultimate.md) · **5/10** — Kazekage, corpo perfeito, exército de marionetes e Sunagakure como obra-prima. [SÓ PRIVADO] Membro secreto da Akatsuki: ninguém sabe.
+- [Sasori — o Kazekage Eterno](sasori-kazekage-ultimate.md) · **5/10** — Kazekage, corpo perfeito, exército de marionetes e Sunagakure como obra-prima. [segredo de mestre] Membro secreto da Akatsuki: ninguém sabe.
 - [Kakashi Ultimate](kakashi-ultimate.md) · **5/10** — capitão ANBU e sensei aceito (entra por ordem do Minato).
 - [Might Guy Ultimate](might-guy-ultimate.md) · **5/10** — jōnin de taijutsu, sensei aceito, além do Oitavo Portão.
 - [Rin Ultimate](rin-ultimate.md) · **5/10** — jōnin médica, sensei aceita.
@@ -86,7 +86,7 @@ A nota fica no topo de cada página, no índice abaixo, nas tabelas de `mestre/v
 - [Nara Yui](nara-yui.md) · **6/10** — colega de turma; desenha a planta de toda sala.
 - [Tanaka Kōsuke](tanaka-kosuke.md) · **6/10** — chūnin do campo do rio; supervisiona o clone.
 - [Uchiha Kazuki](uchiha-kazuki.md) · **6/10** — irmão mais velho da Chihiro; genin aprendiz de médico (criação da mestra em 31/12).
-- [Yamanaka Kaede](yamanaka-kaede.md) · **6/10** — florista, mãe da Mio; irmã do Fū sem saber.
+- [Yamanaka Kaede](yamanaka-kaede.md) · **6/10** — florista, mãe da Mio; irmã do Fū sem saber. *[segredo de mestre: caderno, seção 9]*
 - Rostos dos clãs de Konoha (chefes, anciãos e pais da turma) com nota abaixo de 6: [`mestre/vilas/clas-de-konoha.md`](../vilas/clas-de-konoha.md).
 - Gente do dia a dia de Konoha com nota abaixo de 6 (vizinhos, comércio, pais da turma, Academia, reformas do Minato): [`mestre/vilas/konoha.md`](../vilas/konoha.md).
 - Colegas de turma sem página (Uchiha Ren 5, Uchiha Itsuki 4 e os outros 1 a 3): a nota de cada um está em [`mestre/turma/importancia-da-turma.md`](../turma/importancia-da-turma.md) e no cartão da ficha.
@@ -94,7 +94,7 @@ A nota fica no topo de cada página, no índice abaixo, nas tabelas de `mestre/v
 ## Como entra um NPC novo
 
 1. O Victor passa a foto e as informações do NPC.
-2. 
+2. A mestra confere no caderno, nas vilas e na turma se o NPC já existe ou contradiz algo, e dá a nota de importância (0 a 10). Abaixo de 6, ele entra só na tabela da vila (`mestre/vilas/`) e no cartão da ficha; de 6 para cima, segue para o passo 3.
 3. A página é montada a partir do modelo (`modelo-npc.md`), reunindo o que já existir no repositório (propostas aprovadas, caderno, prompts).
 4. O Victor aprova a página.
 5. A página e a foto sobem para esta pasta no repositório, e o índice é atualizado.

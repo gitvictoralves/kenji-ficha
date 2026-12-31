@@ -28,4 +28,4 @@ Duas vozes num corpo só: o branco, falante e plantado em todo lugar; o negro, p
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

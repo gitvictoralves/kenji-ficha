@@ -41,4 +41,4 @@
 ## Decidido em 31/12 (antes era pendência)
 A mestra decidiu as pendências a pedido do Victor ("Defina por mim essas decisões"). Tudo está nas regras do mestre, seção 17: Fôlego do olho, como a Vontade do Fogo volta, persona atual (Naruto), chakra da turma (Taro 250, Itsuki 140, Ren 130, Chihiro 110, Yui 100; Kōsuke 550) e o truque da avó Ume (Controle de Chakra, fora do progresso).
 
-Não há pendência de regra aberta do jogo. As do sistema em geral estão nas regras do mestre, seção 3.
+Não há pendência de regra que afete a cena atual. As pendências do sistema em geral (preços, cansaço, natureza secundária e outras) continuam nas regras do mestre, seção 3.

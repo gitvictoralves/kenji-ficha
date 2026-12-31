@@ -2,7 +2,7 @@
 
 > **Importância na história:** 6/10 (escala no README desta pasta)
 
-Sem arte ainda.
+![Foto do Taro](../../img/akimichi-genta.webp)
 
 ## Ficha
 

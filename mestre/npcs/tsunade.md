@@ -32,4 +32,4 @@ Excesso como linguagem: brinda, aposta, ri alto e ocupa o salão inteiro — e p
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md` (seção a confirmar).
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md` (seção a confirmar).

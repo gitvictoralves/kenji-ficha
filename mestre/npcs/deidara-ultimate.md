@@ -26,4 +26,4 @@ Vê a explosão como arte. Calculista na detonação; gosta de espetáculo, mas 
 
 ## Segredos
 
-- Ficam no caderno do mestre: `mestre/caderno-de-mestre-SPOILERS.md`.
+- Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`.
