@@ -48,6 +48,29 @@ Um local pode guardar **mais de uma persona**, e nem toda conexão é simples. A
 
 - **Vale do Fim** — guarda a conexão com **Hashirama e Madara da batalha deles**: duas personas de peso máximo no mesmo lugar, e das mais difíceis para o Kenji atual.
 
+## Todos os locais de conexão (lista da mestra, 31/12/2026)
+
+A pedido do Victor ("Pode criar novos Ecos pro Kenji se conectar, não necessariamente as técnicas de cada mas definir quais são, locais e informações básicas"), a mestra criou 14 ecos novos. Um arquivo por eco e a tabela completa ficam em [ecos/indice.md](ecos/indice.md). Nenhum eco novo tem técnica: signature, Sincronização, ultimate, chakra e arte são do Victor.
+
+**Em Konoha**
+- Balanço da árvore grande da Academia: Naruto Uzumaki (início). Conectado no dia 3.
+- Postes do campo de treino atrás da Academia, só à noite: Rock Lee (peso 2).
+- Cerca do bosque de cedros atrás da Academia, só com neve: Hinata menina (peso 3).
+- Curva das pedras chatas do rio, rio acima do campo do rio: Hashirama menino (peso 3) e, na outra margem, Madara menino (peso 5).
+- Abrigo de evacuação dentro do Monte dos Hokages: Kotori, a menina que não dormiu (peso 4, futuro da visão).
+- Trilha da floresta pelo portão norte: Kushina menina (peso 4).
+- Pedra Memorial: o olho só acende fraco pelo Obito; a conexão é em Kannabi.
+- Pátio da família secundária, no complexo Hyūga: Neji menino (peso 5).
+- Casa do Fugaku, no distrito Uchiha: Uchiha Itachi (peso 8).
+- Topo do Monte dos Hokages, na cabeça do Quarto: Minato do mundo do Menma (peso 9).
+
+**Fora de Konoha**
+- Ponte de Kannabi, País da Grama: Uchiha Obito (peso 5).
+- Pracinha de Sunagakure: Gaara menino (peso 6).
+- Vale da emboscada, fora de Amegakure: Yahiko (peso 6).
+- Vale do Fim: Hashirama e Madara da batalha (peso 10) e Uzumaki Mito (peso 8).
+- A Lua: Ōtsutsuki Hamura (peso 10).
+
 ## Substituição de persona
 
 A persona que acompanha o Kenji **pode ser substituída** por outra já desbloqueada. Ao trocar, o link com a anterior se desfaz: **ela não pode mais falar com o Kenji**. Quem acompanha, fala com ele e empresta a signature é só a persona atual — se o Naruto do início entrar, o Menma sai e não fala mais com ele (definido pelo Victor em 2026-12-26).
