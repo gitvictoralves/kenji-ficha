@@ -1376,11 +1376,11 @@
     },
     {
       "nome": "Tanaka Kōsuke",
-      "foto": "",
+      "foto": "img/tanaka-kosuke.webp",
       "papel": "chūnin que cuida do campo de treino do rio à tarde",
       "conhecido": "sim",
       "relacao": "Viu o clone no dia 4 e foi falar com o pai do Kenji. Agora supervisiona o treino do clone quase toda tarde: um clone por vez, e se ele disser para, para. Chama o Kenji de \"mestre do clone\".",
-      "ficha": "Nome completo: Tanaka Kōsuke\nIdade: uns 20 anos\nClã / família: (não informado)\nChakra: 550 (aprovado em 30/12)",
+      "ficha": "Nome completo: Tanaka Kōsuke\nIdade: uns 20 anos\nClã / família: (não informado)\nChakra: 550 (aprovado em 30/12)\nAparência: Uns 20 anos, chūnin campo rio; alto magro, cabelo castanho curto bagunçado, olhos atentos, palito dente canto boca; colete verde chūnin, bandana Konoha testa, roupa azul-escura, bolsa kunai coxa; encostado tronco rio livro fechado mão outra bolso; relaxada preguiçosa olhar atento; campo rio fim tarde.",
       "historia": "",
       "comportamento": "Alto, colete verde, bandana na testa, palito de dente.",
       "aparicoes": "- Dia 4: no campo do rio, viu o Kage Bunshin.\n- Dia 5: tomou chá com a família de manhã; à tarde, treino do clone no rio.",
@@ -1388,11 +1388,11 @@
     },
     {
       "nome": "Hamada Goro",
-      "foto": "",
+      "foto": "img/hamada-goro.webp",
       "papel": "vendedor de arroz da esquina",
       "conhecido": "sim",
       "relacao": "O \"seu Goro\". O Kenji caiu nos sacos de arroz dele no dia 2 e voltou depois da aula para ajudar a carregar. Ofereceu trabalho aos sábados de manhã (moedinhas e um saco de arroz por mês), se a avó Ume deixar. Mostrou um atalho para a Academia.",
-      "ficha": "Nome completo: Hamada Goro\nIdade: (não informada)\nClã / família: civil de Konoha",
+      "ficha": "Nome completo: Hamada Goro\nIdade: (não informada)\nClã / família: civil de Konoha\nAparência: Uns 50 anos, civil vendedor arroz; corpo largo forte, bigode grosso, sobrancelhas grossas, cabelo curto grisalho faixa testa; camisa manga curta, avental azul símbolo arroz, calça amarrada canelas; saco arroz ombro mão cintura; cara fechada sorriso escondido bigode; barraca esquina sacos arroz rua manhã.",
       "historia": "",
       "comportamento": "Bigode grosso.",
       "aparicoes": "- Dia 2: a queda nos sacos e a ajuda depois da aula.\n- Dia 4: riu da folha na testa do Kenji.",
@@ -1412,11 +1412,11 @@
     },
     {
       "nome": "Kobayashi Fumiko",
-      "foto": "",
+      "foto": "img/kobayashi-fumiko.webp",
       "papel": "a dona Fumiko, do quintal das couves",
       "conhecido": "sim",
       "relacao": "O quintal dela é parte do atalho do seu Goro até a Academia. O combinado é passar sem pisar nas couves.",
-      "ficha": "Nome completo: Kobayashi Fumiko\nIdade: uns 70 anos\nClã / família: civil de Konoha (não é a Akimichi Fumiko da turma)",
+      "ficha": "Nome completo: Kobayashi Fumiko\nIdade: uns 70 anos\nClã / família: civil de Konoha (não é a Akimichi Fumiko da turma)\nAparência: Uns 70 anos, civil viúva, horta é a vida dela; baixinha curvada, cabelo grisalho coque com lenço, rosto enrugado firme; quimono trabalho avental mangas amarradas, sandálias palha, terra mãos; segurando couve enorme, vassoura palha cerca; brava de mentirinha carinho olhos; quintal couves cerca bambu telhado casa chá.",
       "historia": "Viúva, mora sozinha numa casinha entre o beco e a casa de chá. A horta é a vida dela.",
       "comportamento": "",
       "aparicoes": "- Dia 3: o Kenji passou pelo quintal dela no atalho do seu Goro, sem pisar nas couves, e chegou na hora.",
@@ -2211,5 +2211,5 @@
       "txt": "Regras aprovadas em 30/12: marco de treino, salto de tempo novo, refazer o que já acertou (+5), Vontade do Fogo também para rerolar, cura da Kurama. Controle de Chakra subiu de 6 para 7 (0/34); Atletismo 5/30; Taijutsu básico 7/30."
     }
   ],
-  "versao": "2026-12-31p"
+  "versao": "2026-12-31q"
 }
