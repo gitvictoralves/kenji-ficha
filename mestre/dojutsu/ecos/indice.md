@@ -40,7 +40,7 @@ A dificuldade sugerida usa os nomes da tabela de testes da ficha (Fácil 10, Com
 | [Neji menino, o pássaro na gaiola](neji-crianca.md) | do Naruto | pátio da família secundária, no complexo Hyūga | 5 | teste Difícil; precisa de convite |
 | [Gaara menino, a bola na areia](gaara-crianca.md) | do Naruto | pracinha de Sunagakure | 6 | teste Difícil; precisa ter falado com a coisa atrás da grade |
 | [Yahiko, o último passo](yahiko.md) | deste mundo | vale da emboscada, fora de Amegakure | 6 | automática; lugar perigoso |
-| [Uchiha Itachi, a noite da casa](itachi.md) | do Naruto | casa do Fugaku no distrito Uchiha (a casa da Chihiro) | 8 | teste Muito difícil; Sharingan aceso e um segredo guardado |
+| [Uchiha Itachi (linha do Naruto, 13 anos), o minuto depois do massacre, antes de o Sasuke entrar; irmão do eco do Sasuke do início](itachi.md) | do Naruto | casa do Fugaku no distrito Uchiha (a casa da Chihiro) | 8 | teste Muito difícil; Sharingan aceso e um segredo guardado |
 | [Uzumaki Mito, o selo no Vale](mito.md) | passado desta Konoha | Vale do Fim (terceiro eco do lugar) | 8 | teste Muito difícil; precisa saber o nome da coisa atrás da grade |
 | [Minato do mundo do Menma](minato-do-menma.md) | do Menma | topo do Monte dos Hokages, na cabeça do Quarto | 9 | teste Além; precisa ter conhecido o Minato daqui, sem o Menma como persona atual |
 | [Ōtsutsuki Hamura, o irmão que ficou](hamura.md) | passado antigo (Ōtsutsuki) | a Lua | 10 | a definir |
@@ -52,7 +52,7 @@ A dificuldade sugerida usa os nomes da tabela de testes da ficha (Fácil 10, Com
 - Trilha do portão norte (Kushina).
 - Pedra Memorial (Obito, só o sinal fraco).
 - Complexo Hyūga, casa da família secundária (Neji).
-- Distrito Uchiha: casa do Fugaku (Itachi); píer do lago, ao pôr do sol (Sasuke do início).
+- Distrito Uchiha: casa do Fugaku (Itachi da linha do Naruto, 13 anos, logo depois do massacre); píer do lago, ao pôr do sol (Sasuke do início).
 
 ## Fora de Konoha
 Ponte de Kannabi, País da Grama (Obito) · Sunagakure (Gaara) · vale da emboscada na Chuva (Yahiko) · Vale do Fim (Hashirama e Madara adultos, Mito) · a Lua (Hamura).

@@ -1,5 +1,7 @@
-# Eco: Uchiha Itachi, a noite da casa
+# Eco: Uchiha Itachi (linha do Naruto, 13 anos), o minuto depois do massacre
 
+> **Qual Itachi é (Victor, 31/12/2026: "pode atualizar para deixar claro que é esse Itachi"):** o Itachi da linha do Naruto, aos 13 anos, no minuto logo depois da noite do massacre do clã, na sala da casa dos pais, chorando sem barulho, antes de o Sasuke entrar pela porta. É o irmão mais velho do [eco do Sasuke do início](sasuke-inicio.md), da mesma linha. Não é um Itachi deste mundo: aqui ele não existe.
+>
 > **Peso 8/10** · conexão com teste (Muito difícil) e requisitos próprios · linha do Naruto
 > Criado pela mestra em 31/12/2026. Técnicas a definir com o Victor.
 

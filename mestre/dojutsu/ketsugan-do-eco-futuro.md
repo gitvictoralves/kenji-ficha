@@ -62,7 +62,7 @@ A pedido do Victor ("Pode criar novos Ecos pro Kenji se conectar, não necessari
 - Pedra Memorial: o olho só acende fraco pelo Obito; a conexão é em Kannabi.
 - Pátio da família secundária, no complexo Hyūga: Neji menino (peso 5).
 - Píer do lago, na beira do distrito Uchiha, ao pôr do sol: Sasuke Uchiha (início), pedido do Victor em 31/12 (peso 4).
-- Casa do Fugaku, no distrito Uchiha: Uchiha Itachi (peso 8).
+- Casa do Fugaku, no distrito Uchiha: Uchiha Itachi da linha do Naruto, 13 anos, no minuto logo depois da noite do massacre do clã, antes de o Sasuke entrar; irmão do eco do Sasuke do início (peso 8).
 - Topo do Monte dos Hokages, na cabeça do Quarto: Minato do mundo do Menma (peso 9).
 
 **Fora de Konoha**
