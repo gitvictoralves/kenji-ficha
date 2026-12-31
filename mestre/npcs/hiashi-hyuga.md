@@ -1,5 +1,7 @@
 # Hiashi Hyūga
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 ![Foto do Hiashi](hiashi-hyuga.webp)
 
 ## Ficha

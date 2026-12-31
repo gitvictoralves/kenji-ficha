@@ -1,5 +1,7 @@
 # Kakashi Ultimate — leitura, cópia, assassinato
 
+> **Importância na história:** 5/10 (escala no README desta pasta)
+
 > Artes geradas pela Alice em 2026-12-27, a pedido do Victor — ele era um dos senseis sem arte. A v1 (`kakashi-ultimate.webp`, o Kakashi clássico no telhado) foi julgada "muito genérica" por ele; a oficial é a **v2** (`kakashi-ultimate-v2.webp`), repensada como Ultimate.
 
 ## Quem é

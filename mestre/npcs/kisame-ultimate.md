@@ -1,5 +1,7 @@
 # Kisame Ultimate
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 > Arte oficial entregue pelo Victor em 2026-12-27 (`kisame-ultimate.webp`), com a descrição dele.
 
 ## Quem é

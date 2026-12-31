@@ -1,5 +1,7 @@
 # Akatsuki — registro da organização
 
+> **Importância na história:** 6/10 (escala no README desta pasta)
+
 ## Ficha
 
 - **Nome completo:** Akatsuki

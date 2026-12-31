@@ -1,5 +1,7 @@
 # Rin Ultimate — a médica que viveu
 
+> **Importância na história:** 5/10 (escala no README desta pasta)
+
 > Arte gerada pela Alice em 2026-12-27 (`rin-ultimate.webp`), a pedido do Victor — ela era uma dos senseis sem arte.
 
 ## Quem é

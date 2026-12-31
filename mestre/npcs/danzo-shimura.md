@@ -1,5 +1,7 @@
 # Danzō Shimura
 
+> **Importância na história:** 10/10 (escala no README desta pasta)
+
 ![Foto do Danzō](danzo-shimura.webp)
 
 ## Ficha

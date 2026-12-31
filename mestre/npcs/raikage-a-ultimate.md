@@ -1,5 +1,7 @@
 # A Ultimate — o Raikage no auge
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 > Definição e arte oficial entregues pelo Victor em 2026-12-27 (`raikage-a-ultimate.webp`).
 
 ## Quem tem que ser Raikage é o A no auge

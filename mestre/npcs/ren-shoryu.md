@@ -1,5 +1,7 @@
 # Ren Shōryū
 
+> **Importância na história:** 6/10 (escala no README desta pasta)
+
 ![Foto do NPC](ren-shoryu.webp)
 
 ## Ficha

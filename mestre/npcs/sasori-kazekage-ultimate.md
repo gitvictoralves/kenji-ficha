@@ -1,5 +1,7 @@
 # Sasori — o Kazekage Eterno
 
+> **Importância na história:** 5/10 (escala no README desta pasta)
+
 > Definição e artes oficiais entregues pelo Victor em 2026-12-27 (`sasori-kazekage-ultimate.webp` e `sasori-kazekage-ultimate-2.webp`).
 
 ## Sasori como Kazekage Ultimate

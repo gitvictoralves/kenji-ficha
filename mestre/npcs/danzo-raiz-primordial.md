@@ -1,5 +1,7 @@
 # Danzō Shimura — Modo Raiz Primordial
 
+> **Importância na história:** 10/10 (escala no README desta pasta)
+
 ![Foto do NPC](danzo-raiz-primordial-1.webp)
 
 ## Ficha

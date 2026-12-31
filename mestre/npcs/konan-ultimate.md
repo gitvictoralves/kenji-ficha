@@ -1,5 +1,7 @@
 # Konan Ultimate — o anjo da Chuva
 
+> **Importância na história:** 4/10 (escala no README desta pasta)
+
 > Arte oficial entregue pelo Victor em 2026-12-27 (`konan-ultimate.webp`), com a descrição dele.
 
 ## Quem é

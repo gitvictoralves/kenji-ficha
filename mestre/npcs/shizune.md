@@ -1,5 +1,7 @@
 # Shizune
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 ![Foto da Shizune](shizune.webp)
 
 ## Ficha

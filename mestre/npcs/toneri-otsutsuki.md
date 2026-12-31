@@ -1,5 +1,7 @@
 # Toneri Ōtsutsuki
 
+> **Importância na história:** 7/10 (escala no README desta pasta)
+
 ![Foto do Toneri](toneri-otsutsuki.webp)
 
 ## Ficha

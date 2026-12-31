@@ -242,7 +242,8 @@
    "ficha": "Nome completo: Anko Mitarashi\nIdade: jovem adulta\nClã / família: Konoha (sem clã nomeado)",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Aoba Yamashiro",
@@ -253,7 +254,8 @@
    "ficha": "Nome completo: Aoba Yamashiro\nIdade: (não informada)\nClã / família: Yamashiro, de Konoha",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 5
   },
   {
    "nome": "Asuma Sarutobi",
@@ -264,7 +266,8 @@
    "ficha": "Nome completo: Asuma Sarutobi\nIdade: (não informada)\nClã / família: Sarutobi — filho de Hiruzen",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 4
   },
   {
    "nome": "Uchiha Chihiro",
@@ -272,10 +275,11 @@
    "papel": "estudante da Academia, na turma da professora Uchiha Jun, junto com o Kenji. É a menina que pergunta: coleciona contradições e confia mais num papel conferido do que numa pessoa falando.",
    "conhecido": "sim",
    "relacao": "colega de turma. Para ela, o Kenji não é um rival: ele é \"a outra versão\" da fundação da vila, e a avó dele, Ume, é a fonte primária mais valiosa que existe. A confiança dela se ganha com prova, não com discurso — e mentira descoberta vai para o caderno, com data.",
-   "ficha": "Nome completo: Uchiha Chihiro\nIdade: 6 anos (aniversário em 3 de fevereiro)\nClã / família: Uchiha — filha de Uchiha Fugaku, chefe do clã e da Polícia Militar, e de Aya, arquivista civil do Arquivo Central da vila\nChakra: 110 (aprovado em 31/12)",
+   "ficha": "Nome completo: Uchiha Chihiro\nIdade: 6 anos (aniversário em 3 de fevereiro)\nClã / família: Uchiha — filha de Uchiha Fugaku, chefe do clã e da Polícia Militar, e de Aya, arquivista civil do Arquivo Central da vila; irmã mais nova do Uchiha Kazuki (13)\nChakra: 110 (aprovado em 31/12)",
    "historia": "Chihiro cresceu na casa do chefe do clã, no distrito Uchiha, organizada como um arquivo: a estante da mãe na sala, o gabinete do pai sempre trancado. Aos domingos à tarde, o pai a deixa separar relatórios velhos, já encerrados e sem importância, na mesa da cozinha — é o único tempo que os dois passam juntos sem plateia.\n\nO lema dela, \"provar fatos, não boatos\", veio da mãe: foi um papel achado por Aya no arquivo que provou a inocência de um Uchiha acusado, e foi assim que os pais se conheceram. O sonho dela é organizar o arquivo da Polícia. O medo, apagar um registro importante.\n\nEla quer o Sharingan pelo motivo errado para uma Uchiha: ler uma página inteira num olhar e nunca mais copiar errado. E treina pouco o Katon — um primo mais velho já a chamou de \"Uchiha sem fogo\". Um dia perguntou ao pai quem ele tinha perdido para despertar o Mangekyō. Ele não respondeu e saiu da mesa. Ela nunca mais perguntou em voz alta — mas a pergunta está na coluna de dúvidas do caderno dela, com data.",
    "comportamento": "Metódica, curiosa, pouco competitiva. Talento: memória documental e caligrafia. Seu defeito: acredita mais no que está escrito do que em quem está na frente dela; quando não tem certeza, não age — fica parada conferindo.\n\nGestos: empurra os óculos com o nó do dedo indicador, nunca com a ponta. Quando fica nervosa, confere as coisas três vezes: conta os lápis, confere a data da página, aperta o nó do lenço índigo. Não ri alto: quando acha graça, anota alguma coisa e esconde a boca atrás do caderno.\n\nFrases dela: \"Quem disse isso?\", \"Onde está escrito?\", \"Isso foi terça. Não, quarta.\" Chama o pai de \"pai\" em casa e de \"comandante\" na sede da Polícia, porque ele pediu uma vez e ela nunca esqueceu.",
-   "aparicoes": "- Turma da Academia (turma da professora Uchiha Jun), junto com o Kenji.\n- Dia 1: anotou tudo e desconfiou do olho do Kenji. No almoço, sentou com o grupo. O Kenji contou a ela da voz e do sonho do monstro de dez caudas (promessa de mindinho) e ela escreveu \"Acredito.\". Tem \"uma lista inteira\" de perguntas.\n- Dia 2: sentou do lado do Kenji; com a ajuda dele achou o próprio chakra (\"pequenininho, na barriga, mas é quente\") e depois o papel dela ficou 1 segundo. Dia 4: dupla com o Kenji para sentir chakra; pisou no pé do Ren para ele não entregar o professor secreto. Dia 5: anotou \"Professor existe. Nome: ?\" e saiu calada no fim da aula."
+   "aparicoes": "- Turma da Academia (turma da professora Uchiha Jun), junto com o Kenji.\n- Dia 1: anotou tudo e desconfiou do olho do Kenji. No almoço, sentou com o grupo. O Kenji contou a ela da voz e do sonho do monstro de dez caudas (promessa de mindinho) e ela escreveu \"Acredito.\". Tem \"uma lista inteira\" de perguntas.\n- Dia 2: sentou do lado do Kenji; com a ajuda dele achou o próprio chakra (\"pequenininho, na barriga, mas é quente\") e depois o papel dela ficou 1 segundo. Dia 4: dupla com o Kenji para sentir chakra; pisou no pé do Ren para ele não entregar o professor secreto. Dia 5: anotou \"Professor existe. Nome: ?\" e saiu calada no fim da aula.",
+   "importancia": 8
   },
   {
    "nome": "Danzō Shimura",
@@ -286,7 +290,8 @@
    "ficha": "Nome completo: Danzō Shimura\nIdade: cerca de 62 anos (o Danzō atual da campanha — não o do futuro)\nClã / família: Shimura",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 10
   },
   {
    "nome": "Ebisu",
@@ -297,7 +302,8 @@
    "ficha": "Nome completo: Ebisu\nIdade: (não informada)\nClã / família: Konoha (sem clã nomeado)",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Fugaku Uchiha",
@@ -305,10 +311,11 @@
    "papel": "chefe do clã Uchiha e capitão da Polícia Militar de Konoha",
    "conhecido": "",
    "relacao": "",
-   "ficha": "Nome completo: Fugaku Uchiha\nIdade: (não informada)\nClã / família: Uchiha — chefe do clã; casado com Aya, pai da Chihiro",
+   "ficha": "Nome completo: Fugaku Uchiha\nIdade: (não informada)\nClã / família: Uchiha — chefe do clã; casado com Aya, pai do Kazuki e da Chihiro",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 7
   },
   {
    "nome": "Genma Shiranui",
@@ -319,7 +326,8 @@
    "ficha": "Nome completo: Genma Shiranui\nIdade: (não informada)\nClã / família: Shiranui, de Konoha",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Hashirama Senju",
@@ -330,7 +338,8 @@
    "ficha": "Nome completo: Hashirama Senju\nIdade: (não informada — figura do passado, era da fundação)\nClã / família: Senju — Primeiro Hokage, cofundador de Konoha, irmão de Tobirama",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 4
   },
   {
    "nome": "Hayate Gekkō",
@@ -341,7 +350,8 @@
    "ficha": "Nome completo: Hayate Gekkō\nIdade: (não informada)\nClã / família: Gekkō, de Konoha",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Hiashi Hyūga",
@@ -352,7 +362,8 @@
    "ficha": "Nome completo: Hiashi Hyūga\nIdade: (não informada)\nClã / família: Hyūga — líder do clã",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Ibiki Morino",
@@ -363,7 +374,8 @@
    "ficha": "Nome completo: Ibiki Morino\nIdade: (não informada)\nClã / família: Morino, de Konoha",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Kotetsu Hagane e Izumo Kamizuki",
@@ -374,7 +386,8 @@
    "ficha": "Nomes completos: Kotetsu Hagane e Izumo Kamizuki\nIdade: (não informada)\nClã / família: Hagane e Kamizuki, de Konoha",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Kurenai Yūhi",
@@ -385,7 +398,8 @@
    "ficha": "Nome completo: Kurenai Yūhi\nIdade: (não informada)\nClã / família: Yūhi, de Konoha",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Madara Uchiha (atual)",
@@ -396,7 +410,8 @@
    "ficha": "Nome completo: Madara Uchiha\nIdade: velho — sobreviveu tempo demais, ligado à Estátua Demoníaca\nClã / família: Uchiha — cofundador de Konoha\nOlhos (cânone desta campanha): Madara **não tem Rinnegan** — o Rinnegan dele está com o Nagato. Ele aparece com um Sharingan vermelho emprestado visível, o outro olho coberto pelo cabelo branco, segurando uma haste negra, com um selo de contenção gravado na pedra perto dele.",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 8
   },
   {
    "nome": "Madara Uchiha",
@@ -407,7 +422,8 @@
    "ficha": "Nome completo: Madara Uchiha\nIdade: jovem adulto no auge (no tempo de Hashirama)\nClã / família: Uchiha — cofundador de Konoha",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 4
   },
   {
    "nome": "Menma",
@@ -419,7 +435,8 @@
    "ficha": "Nome completo: Menma\nIdade: adulto\nClã / família: Uzumaki (da Konoha alternativa)\nHabilidade signature: o **Dai Rasenringu (Grande Anel Espiral)** — a forma máxima do Rasenringu, o Rasengan negro dele: uma esfera escura cercada por anéis de chakra em órbita, formada sem clones de sombra, que no mundo dele devastou uma grande parte de Konoha num golpe só. Secundária e única dele: as **Nove Bestas Mascaradas**, criaturas vivas feitas ao dividir o chakra da Kurama Negra (que, derrotadas, voltam a ser raposinhas de uma cauda e se recombinam na bijū completa).\nLigação com o dōjutsu do Kenji: o Kenji copia, pelo dōjutsu, as habilidades de quem o acompanha — e ganha a signature dessa \"persona\" enquanto ela o acompanhar. Com o Menma ao lado, o Dai Rasenringu está com o Kenji. Ter a habilidade, porém, não é conseguir usá-la: usar é outros quinhentos.",
    "historia": "",
    "comportamento": "",
-   "aparicoes": "- Dia 1 de manhã: apareceu no reflexo.\n- Dia 1 à noite: respondeu quando o Kenji chamou a voz.\n- Dias 2 a 4: disse que a coisa lá no fundo \"é outra, mais velha que a vila\", presa atrás de uma grade; que o olho dourado acende sozinho perto de quem \"não foi embora direito\" e conecta o coração do Kenji com o deles; o nome ele não conta."
+   "aparicoes": "- Dia 1 de manhã: apareceu no reflexo.\n- Dia 1 à noite: respondeu quando o Kenji chamou a voz.\n- Dias 2 a 4: disse que a coisa lá no fundo \"é outra, mais velha que a vila\", presa atrás de uma grade; que o olho dourado acende sozinho perto de quem \"não foi embora direito\" e conecta o coração do Kenji com o deles; o nome ele não conta.",
+   "importancia": 10
   },
   {
    "nome": "Raidō Namiashi",
@@ -430,7 +447,8 @@
    "ficha": "Nome completo: Raidō Namiashi\nIdade: (não informada)\nClã / família: Namiashi, de Konoha",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Shisui Uchiha",
@@ -441,7 +459,8 @@
    "ficha": "Nome completo: Shisui Uchiha\nIdade: adolescente prodígio (na época da campanha)\nClã / família: Uchiha",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 8
   },
   {
    "nome": "Shizune",
@@ -452,7 +471,8 @@
    "ficha": "Nome completo: Shizune\nIdade: (não informada)\nClã / família: Konoha (sem clã nomeado)",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Tobirama Senju",
@@ -463,7 +483,8 @@
    "ficha": "Nome completo: Tobirama Senju\nIdade: (não informada — figura do passado, era da fundação)\nClã / família: Senju — Segundo Hokage, irmão de Hashirama",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 4
   },
   {
    "nome": "Toneri Ōtsutsuki",
@@ -474,7 +495,8 @@
    "ficha": "Nome completo: Toneri Ōtsutsuki\nIdade: jovem (na era em que Naruto teria 6 anos)\nClã / família: Ōtsutsuki da Lua, descendente da linhagem de Hamura\nRelação com o Aoba: ama o Aoba Yamashiro por um motivo desconhecido, deu um power-up no chakra dele e o transformou, sem o Aoba entender, no seu olho terrestre. Mesmo se Aoba o trair, Toneri nunca o trairia — e daria a vida por ele.",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 7
   },
   {
    "nome": "Tsunade",
@@ -485,7 +507,8 @@
    "ficha": "Nome completo: Tsunade Senju\nIdade: cerca de 44 anos — juventude mantida de fato por medicina ninja avançada, não só jutsu de transformação\nClã / família: Senju — herdeira do clã e proprietária dos seus segredos",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 7
   },
   {
    "nome": "Yamato",
@@ -496,7 +519,8 @@
    "ficha": "Nome completo: Yamato\nIdade: (não informada)\nClã / família: Konoha (sem clã nomeado) — experimento de Orochimaru com células de Hashirama",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 5
   },
   {
    "nome": "Zetsu",
@@ -507,7 +531,8 @@
    "ficha": "Nome completo: Zetsu (Branco e Negro)\nIdade: antigo — um espião mais velho que as vilas\nClã / família: nenhum — planta e sombra",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 7
   },
   {
    "nome": "Minato Namikaze",
@@ -518,7 +543,8 @@
    "ficha": "Nome completo: Minato Namikaze",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 8
   },
   {
    "nome": "Hiruzen Sarutobi",
@@ -529,7 +555,8 @@
    "ficha": "Nome completo: Hiruzen Sarutobi",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 6
   },
   {
    "nome": "Senju Renji",
@@ -540,7 +567,8 @@
    "ficha": "Nome completo: Senju Renji",
    "historia": "Pai do Kenji. Olhos castanhos, traços fortes, calmo.",
    "comportamento": "",
-   "aparicoes": "- Dia 1 de manhã: o Kenji contou a ele e à avó da visão e do velho. Depois da Academia, foi buscar o Kenji: \"Dor que a gente esconde fica maior.\"\n- Dia 2: treino do círculo no quintal. Dia 4: viu o clone falhar (\"Isso é jutsu proibido, Kenji\"); confirmou que o olho vermelho é o Sharingan dos Uchiha, da avó da mãe. Dia 5: recebeu o Kōsuke, agradeceu ao Naruto e falou com a Jun."
+   "aparicoes": "- Dia 1 de manhã: o Kenji contou a ele e à avó da visão e do velho. Depois da Academia, foi buscar o Kenji: \"Dor que a gente esconde fica maior.\"\n- Dia 2: treino do círculo no quintal. Dia 4: viu o clone falhar (\"Isso é jutsu proibido, Kenji\"); confirmou que o olho vermelho é o Sharingan dos Uchiha, da avó da mãe. Dia 5: recebeu o Kōsuke, agradeceu ao Naruto e falou com a Jun.",
+   "importancia": 9
   },
   {
    "nome": "Uzumaki Akari",
@@ -551,7 +579,8 @@
    "ficha": "Nome completo: Uzumaki Akari",
    "historia": "Mãe do Kenji. Olhos verdes, cabelos vermelhos, coque alto.",
    "comportamento": "",
-   "aparicoes": "- Dia 1 à noite: o Kenji contou tudo a ela e à avó, menos a voz."
+   "aparicoes": "- Dia 1 à noite: o Kenji contou tudo a ela e à avó, menos a voz.",
+   "importancia": 8
   },
   {
    "nome": "Senju Ume",
@@ -562,7 +591,8 @@
    "ficha": "Nome completo: Senju Ume",
    "historia": "Avó do Kenji.",
    "comportamento": "",
-   "aparicoes": "- Dia 1 de manhã: viu o olho vermelho do Kenji, que apagou. Ensinou o truque para apagar o olho. À noite o Kenji contou tudo a ela e à mãe, menos a voz. Ela: \"Daqui pra frente, o resto fica só aqui em casa\" e \"Amigo a gente protege. Família a gente divide.\"\n- Dia 2 cedo: \"Hoje foi na hora.\" Viu a folha grudar na cozinha e pediu: \"Não conta pro seu pai que você treina escondido...\"\n- Dia 4: sentiu \"dois Kenji\" no quarto na noite do clone; o Kenji contou a ela do espírito Naruto. Combinado: promessa grande se carrega um dia de cada vez. Dia 5: lámen com porco extra para o Naruto."
+   "aparicoes": "- Dia 1 de manhã: viu o olho vermelho do Kenji, que apagou. Ensinou o truque para apagar o olho. À noite o Kenji contou tudo a ela e à mãe, menos a voz. Ela: \"Daqui pra frente, o resto fica só aqui em casa\" e \"Amigo a gente protege. Família a gente divide.\"\n- Dia 2 cedo: \"Hoje foi na hora.\" Viu a folha grudar na cozinha e pediu: \"Não conta pro seu pai que você treina escondido...\"\n- Dia 4: sentiu \"dois Kenji\" no quarto na noite do clone; o Kenji contou a ela do espírito Naruto. Combinado: promessa grande se carrega um dia de cada vez. Dia 5: lámen com porco extra para o Naruto.",
+   "importancia": 9
   },
   {
    "nome": "Uzumaki Sora",
@@ -573,7 +603,8 @@
    "ficha": "Nome completo: Uzumaki Sora",
    "historia": "Tio do Kenji. Olhos verdes, brinco azul, bandana e colete de jōnin.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 6
   },
   {
    "nome": "Uchiha Jun",
@@ -584,7 +615,8 @@
    "ficha": "Nome completo: Uchiha Jun",
    "historia": "Professora do Kenji na Academia. Formou aos 10 anos, na última turma que ainda pôde se formar cedo: depois veio a regra do Hokage Minato de que ninguém se forma antes dos 11 ou 12.",
    "comportamento": "",
-   "aparicoes": "- Dia 1: recebeu a turma na cerimônia de entrada. Olhou os olhos do Kenji.\n- Dia 2: \"Achou, não achou?\" e \"Primeiro a gente aprende a nadar no raso.\" Dia 3: o papel de natureza deu Vento. Dia 4: deu a folha depois do papel de 1 minuto. Dia 5: viu a folha correndo; o Kenji contou a ela do Sharingan e do espírito Naruto, e ela agradeceu ao Naruto. Aulas com ela às terças e quintas, a partir da semana que vem."
+   "aparicoes": "- Dia 1: recebeu a turma na cerimônia de entrada. Olhou os olhos do Kenji.\n- Dia 2: \"Achou, não achou?\" e \"Primeiro a gente aprende a nadar no raso.\" Dia 3: o papel de natureza deu Vento. Dia 4: deu a folha depois do papel de 1 minuto. Dia 5: viu a folha correndo; o Kenji contou a ela do Sharingan e do espírito Naruto, e ela agradeceu ao Naruto. Aulas com ela às terças e quintas, a partir da semana que vem.",
+   "importancia": 8
   },
   {
    "nome": "Ren Shōryū",
@@ -595,7 +627,8 @@
    "ficha": "Nome completo: Ren Shōryū (小龍 — pequeno dragão). Idade: 6 anos. Clã / família: sem clã conhecido; família comum de Konoha (a definir pelo Victor, se quiser). Ocupação / papel na história: aluno da Academia, na mesma sala do Kenji; pupilo mirim de Might Guy, que o treina fora da escola. Relação com o Kenji: colega de turma — o espelho invertido dele: o Kenji é a criança do chakra infinito que ainda não sabe usar nada; o Shōryū é a criança do corpo perfeito que já sabe exatamente o que faz.",
    "historia": "Personagem criado pelo Victor com a Alice em 2026-12-26: um aluno baseado em Bruce Lee (mais do que no Rock Lee), para ser aluno do Guy. O Guy viu o taijutsu puro do menino e o tomou como pupilo ainda criança. Entra na campanha como colega de sala do Kenji no primeiro dia da Academia. A arte dele adolescente está guardada (ren-shoryu-futuro.webp) para quando ele envelhecer na história.",
    "comportamento": "Calmo, intenso e direto — nada do fogo barulhento do Rock Lee. A frase dele é 'seja água': sem forma fixa, ele se molda ao oponente. Questiona até o Guy, sempre com respeito — e o Guy adora e sofre com isso. No taijutsu, não decora forma: intercepta — lê o ataque e chega antes. Pode usar ninjutsu básico, mas escolhe o corpo: 'o corpo basta'. Assinatura em formação: o Issun-ken, o soco de uma polegada, devastador a centímetros de distância (na idade dele, ainda em forma de treino); nunchaku de madeira como arma de treino.",
-   "aparicoes": "Ainda não apareceu em cena — estreia como colega de sala do Kenji na Academia."
+   "aparicoes": "Ainda não apareceu em cena — estreia como colega de sala do Kenji na Academia.",
+   "importancia": 6
   },
   {
    "nome": "Sarutobi Kaede",
@@ -606,7 +639,8 @@
    "ficha": "Nome completo: Sarutobi Kaede\nIdade: 5 anos\nClã / família: Sarutobi (neta de Hiruzen Sarutobi, o Terceiro Hokage)",
    "historia": "",
    "comportamento": "",
-   "aparicoes": "- Dia 1 de manhã: a avó Ume pediu que o Kenji não contasse do olho nem para a Kaede."
+   "aparicoes": "- Dia 1 de manhã: a avó Ume pediu que o Kenji não contasse do olho nem para a Kaede.",
+   "importancia": 7
   },
   {
    "nome": "Jūgo",
@@ -617,7 +651,8 @@
    "ficha": "Nome completo: Jūgo\nIdade: ~14 anos\nClã / família: Clã Jūgo",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Momochi Zabuza",
@@ -628,7 +663,8 @@
    "ficha": "Nome completo: Momochi Zabuza\nIdade: 24 anos\nClã / família: — (Kirigakure)",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Haku",
@@ -639,7 +675,8 @@
    "ficha": "Nome completo: Haku\nIdade: 13 anos\nClã / família: — (Kirigakure)",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Deidara",
@@ -650,7 +687,8 @@
    "ficha": "Nome completo: Deidara\nIdade: (não informada)\nClã / família: — (Iwagakure)",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Uzumaki Kaen",
@@ -661,7 +699,8 @@
    "ficha": "Nome completo: Uzumaki Kaen\nIdade: 13 anos\nClã / família: Uzumaki",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 6
   },
   {
    "nome": "Jiraiya",
@@ -672,7 +711,8 @@
    "ficha": "Nome completo: Jiraiya\nIdade: ~44 anos\nClã / família: —",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 6
   },
   {
    "nome": "Yamanaka Fū",
@@ -683,7 +723,8 @@
    "ficha": "Nome completo: Yamanaka Fū\nIdade: (não informada)\nClã / família: Yamanaka",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 8
   },
   {
    "nome": "Nagato",
@@ -694,7 +735,8 @@
    "ficha": "Nome completo: Nagato\nIdade: ~25 anos\nClã / família: Uzumaki",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 6
   },
   {
    "nome": "Orochimaru",
@@ -705,7 +747,8 @@
    "ficha": "Nome completo: Orochimaru\nIdade: (não informada)\nClã / família: —",
    "historia": "",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 9
   },
   {
    "nome": "Uzumaki Aoi",
@@ -716,7 +759,8 @@
    "ficha": "Nome completo: Uzumaki Aoi\nIdade: 6 anos\nClã / família: Uzumaki",
    "historia": "Tranças ruivas, nerd de selos e biblioteca.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Hyūga Ayame",
@@ -727,7 +771,8 @@
    "ficha": "Nome completo: Hyūga Ayame\nIdade: 6 anos\nClã / família: Hyūga",
    "historia": "Herdeira expansiva, prefere telhado e mapa.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Hyūga Souta",
@@ -738,7 +783,8 @@
    "ficha": "Nome completo: Hyūga Souta\nIdade: 6 anos\nClã / família: Hyūga (filho do Hizashi)",
    "historia": "Desenha mapas e atalhos.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Inuzuka Saki",
@@ -749,7 +795,8 @@
    "ficha": "Nome completo: Inuzuka Saki\nIdade: 6 anos\nClã / família: Inuzuka",
    "historia": "Calma, cão velho de focinho grisalho.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Uchiha Ren",
@@ -757,10 +804,11 @@
    "papel": "Colega de turma do Kenji — Academia",
    "conhecido": "sim",
    "relacao": "Colega de turma. Almoçou com o grupo no primeiro dia.",
-   "ficha": "Nome completo: Uchiha Ren\nIdade: 6 anos\nClã / família: Uchiha (filho da Mikoto e de um ferreiro)\nChakra: 130 (aprovado em 31/12)",
+   "ficha": "Nome completo: Uchiha Ren\nIdade: 6 anos\nClã / família: Uchiha (filho da jōnin Mikoto e do ferreiro Kajiwara Isao)\nChakra: 130 (aprovado em 31/12)",
    "historia": "Calmo e teimoso.",
    "comportamento": "",
-   "aparicoes": "- Dia 1: almoçou com o grupo do Kenji (o Itsuki puxou a manga dele) e pegou peixe da marmita do Kenji: \"Tá salgado.\" E pegou outro.\n- Dias 3 a 5: do grupo de treino do rio; não deixa misturar chakra de clã. Dia 4: viu o clone (\"Não é ilusão. Ele tem sombra.\"). Dia 5: \"Tá. Isso foi bom.\""
+   "aparicoes": "- Dia 1: almoçou com o grupo do Kenji (o Itsuki puxou a manga dele) e pegou peixe da marmita do Kenji: \"Tá salgado.\" E pegou outro.\n- Dias 3 a 5: do grupo de treino do rio; não deixa misturar chakra de clã. Dia 4: viu o clone (\"Não é ilusão. Ele tem sombra.\"). Dia 5: \"Tá. Isso foi bom.\"",
+   "importancia": 5
   },
   {
    "nome": "Nara Haruki",
@@ -771,7 +819,8 @@
    "ficha": "Nome completo: Nara Haruki\nIdade: 6 anos\nClã / família: Nara",
    "historia": "Ansioso que planeja até o lanche.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Yamanaka Mio",
@@ -782,7 +831,8 @@
    "ficha": "Nome completo: Yamanaka Mio\nIdade: 6 anos\nClã / família: Yamanaka",
    "historia": "Tímida, florista.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 4
   },
   {
    "nome": "Aburame Suzu",
@@ -793,7 +843,8 @@
    "ficha": "Nome completo: Aburame Suzu\nIdade: 6 anos\nClã / família: Aburame",
    "historia": "Fala de abelhas sem parar.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Haruno Nozomi",
@@ -804,7 +855,8 @@
    "ficha": "Nome completo: Haruno Nozomi\nIdade: 6 anos\nClã / família: Haruno",
    "historia": "Engenheira, régua e esquadro.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Haruno Kaito",
@@ -815,7 +867,8 @@
    "ficha": "Nome completo: Haruno Kaito\nIdade: 6 anos\nClã / família: Haruno",
    "historia": "Mensageiro rápido e distraído.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Sarutobi Takeshi",
@@ -826,7 +879,8 @@
    "ficha": "Nome completo: Sarutobi Takeshi\nIdade: 6 anos\nClã / família: Sarutobi (sobrinho do Asuma)",
    "historia": "Poeta de bastão.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Shimura Yuto",
@@ -837,7 +891,8 @@
    "ficha": "Nome completo: Shimura Yuto\nIdade: 6 anos\nClã / família: Shimura (parente distante do Danzō)",
    "historia": "Conserta marionetes.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Hatake Shun",
@@ -848,7 +903,8 @@
    "ficha": "Nome completo: Hatake Shun\nIdade: 6 anos\nClã / família: Hatake (primo distante do Kakashi)",
    "historia": "Treina cães, pontual.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Kurama Emi",
@@ -859,7 +915,8 @@
    "ficha": "Nome completo: Kurama Emi\nIdade: 6 anos\nClã / família: Kurama",
    "historia": "Pinta genjutsu que parece se mover.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Kohaku Renjiro",
@@ -870,7 +927,8 @@
    "ficha": "Nome completo: Kohaku Renjiro\nIdade: 6 anos\nClã / família: Kohaku",
    "historia": "Sinos, supersticioso.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Fūma Sasara",
@@ -881,7 +939,8 @@
    "ficha": "Nome completo: Fūma Sasara\nIdade: 6 anos\nClã / família: Fūma",
    "historia": "Artesã de shuriken, sarcástica.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Akimichi Fumiko",
@@ -892,7 +951,8 @@
    "ficha": "Nome completo: Akimichi Fumiko\nIdade: 6 anos\nClã / família: Akimichi (prima do Taro)",
    "historia": "Bandagem e lanche pra todos.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Yamanaka Riko",
@@ -903,7 +963,8 @@
    "ficha": "Nome completo: Yamanaka Riko\nIdade: 6 anos\nClã / família: Yamanaka",
    "historia": "Imita professores.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Inuzuka Kaoru",
@@ -914,7 +975,8 @@
    "ficha": "Nome completo: Inuzuka Kaoru\nIdade: 6 anos\nClã / família: Inuzuka",
    "historia": "Filhote na mochila.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Aburame Masaru",
@@ -925,7 +987,8 @@
    "ficha": "Nome completo: Aburame Masaru\nIdade: 6 anos\nClã / família: Aburame",
    "historia": "Luvas sempre, evita contato.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Hyūga Tomoe",
@@ -936,7 +999,8 @@
    "ficha": "Nome completo: Hyūga Tomoe\nIdade: 6 anos\nClã / família: Hyūga (irmã da Ayame)",
    "historia": "Jardineira.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Uchiha Itsuki",
@@ -945,9 +1009,10 @@
    "conhecido": "sim",
    "relacao": "Colega de turma. Almoçou com o grupo no primeiro dia.",
    "ficha": "Nome completo: Uchiha Itsuki\nIdade: 6 anos\nClã / família: Uchiha\nChakra: 140 (aprovado em 31/12)",
-   "historia": "Quer ser bombeiro, provável Água.",
+   "historia": "Quer ser bombeiro. No papel de natureza do dia 3, o papel dele deu fogo (a anotação antiga dizia 'provável Água').",
    "comportamento": "",
-   "aparicoes": "- Dia 1: veio correndo almoçar com o grupo do Kenji.\n- Dias 3 a 5: do grupo de treino do rio; papel da palma 5 segundos no dia 4."
+   "aparicoes": "- Dia 1: veio correndo almoçar com o grupo do Kenji.\n- Dias 3 a 5: do grupo de treino do rio; papel da palma 5 segundos no dia 4.",
+   "importancia": 4
   },
   {
    "nome": "Senju Wakana",
@@ -958,7 +1023,8 @@
    "ficha": "Nome completo: Senju Wakana\nIdade: 6 anos\nClã / família: Senju",
    "historia": "Herbalista tímida.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Uzumaki Nana",
@@ -969,7 +1035,8 @@
    "ficha": "Nome completo: Uzumaki Nana\nIdade: 6 anos\nClã / família: Uzumaki",
    "historia": "Nós coloridos de selo, sente chakra de perto.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Mori Tetsuko",
@@ -980,7 +1047,8 @@
    "ficha": "Nome completo: Mori Tetsuko\nIdade: 6 anos\nClã / família: — (sem clã)",
    "historia": "Armas, sem clã.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Takeda Isamu",
@@ -991,7 +1059,8 @@
    "ficha": "Nome completo: Takeda Isamu\nIdade: 6 anos\nClã / família: — (civil)",
    "historia": "Taijutsu no ritmo do tambor, civil.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Okada Daiki",
@@ -1002,7 +1071,8 @@
    "ficha": "Nome completo: Okada Daiki\nIdade: 6 anos\nClã / família: —",
    "historia": "Explica matéria sem humilhar.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Fujita Shota",
@@ -1013,7 +1083,8 @@
    "ficha": "Nome completo: Fujita Shota\nIdade: 6 anos\nClã / família: —",
    "historia": "Ambicioso, anota quem entra e sai.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Arai Soma",
@@ -1024,7 +1095,8 @@
    "ficha": "Nome completo: Arai Soma\nIdade: 6 anos\nClã / família: —",
    "historia": "Órfão acolhido, cozinha do hospital.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Akimichi Genta",
@@ -1035,7 +1107,8 @@
    "ficha": "Nome completo: Akimichi Genta, o 'Taro'\nIdade: 6 anos\nClã / família: Akimichi\nChakra: 250 (aprovado em 31/12)",
    "historia": "Senta ao lado do Kenji. Calmo, generoso, cozinheiro metódico (sonha com uma cantina para ninjas em recuperação), força acima da média. Ranks (caderno): F/D/E/E.",
    "comportamento": "",
-   "aparicoes": "- Dia 1: foi o primeiro a sentar no almoço do grupo (\"Finalmente alguém entende.\").\n- Dias 3 a 5: do grupo de treino do rio; chakra grande (\"panela no fogo\"), papel da palma 2 segundos no dia 4 e 10 no dia 5."
+   "aparicoes": "- Dia 1: foi o primeiro a sentar no almoço do grupo (\"Finalmente alguém entende.\").\n- Dias 3 a 5: do grupo de treino do rio; chakra grande (\"panela no fogo\"), papel da palma 2 segundos no dia 4 e 10 no dia 5.",
+   "importancia": 6
   },
   {
    "nome": "Nara Yui",
@@ -1046,7 +1119,8 @@
    "ficha": "Nome completo: Nara Yui\nIdade: 6 anos\nClã / família: Nara\nChakra: 100 (aprovado em 31/12)",
    "historia": "Senta à frente. Óculos, trança, desenha a sala em planta baixa durante a aula, seletiva e irônica, não gosta de trabalhar sem necessidade. Ranks (caderno): E/E/F/E/E.",
    "comportamento": "",
-   "aparicoes": "- Dia 1: no almoço, ficou desenhando à sombra da árvore, perto do grupo; anotou \"olhos vermelhos hoje cedo?\".\n- Dia 3: no grupo de treino do rio, mas só dia sim, dia não. Dia 4: achou o próprio chakra (\"na sombra da barriga, preguiçoso\")."
+   "aparicoes": "- Dia 1: no almoço, ficou desenhando à sombra da árvore, perto do grupo; anotou \"olhos vermelhos hoje cedo?\".\n- Dia 3: no grupo de treino do rio, mas só dia sim, dia não. Dia 4: achou o próprio chakra (\"na sombra da barriga, preguiçoso\").",
+   "importancia": 6
   },
   {
    "nome": "Asagiri Shiori",
@@ -1057,7 +1131,8 @@
    "ficha": "Nome completo: Asagiri Shiori\nIdade: 6 anos\nClã / família: Asagiri (clã inventado — névoa)",
    "historia": "Clã inventado: Asagiri (névoa).",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Asagiri Ryo",
@@ -1068,7 +1143,8 @@
    "ficha": "Nome completo: Asagiri Ryo\nIdade: 6 anos\nClã / família: Asagiri (clã inventado — névoa)",
    "historia": "Clã inventado: Asagiri (névoa).",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Tsukigane Haru",
@@ -1079,7 +1155,8 @@
    "ficha": "Nome completo: Tsukigane Haru\nIdade: 6 anos\nClã / família: Tsukigane (clã inventado — sinos e eco de metal)",
    "historia": "Clã inventado: Tsukigane (sinos e eco de metal).",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Tsukigane Akira",
@@ -1090,7 +1167,8 @@
    "ficha": "Nome completo: Tsukigane Akira\nIdade: 6 anos\nClã / família: Tsukigane (clã inventado — sinos e eco de metal)",
    "historia": "Clã inventado: Tsukigane (sinos e eco de metal).",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Shirakawa Yuki",
@@ -1101,7 +1179,8 @@
    "ficha": "Nome completo: Shirakawa Yuki\nIdade: 6 anos\nClã / família: Shirakawa (clã inventado — sal)",
    "historia": "Clã inventado: Shirakawa (sal).",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Shirakawa Kenta",
@@ -1112,7 +1191,8 @@
    "ficha": "Nome completo: Shirakawa Kenta\nIdade: 6 anos\nClã / família: Shirakawa (clã inventado — sal)",
    "historia": "Clã inventado: Shirakawa (sal).",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Ishigami Goro",
@@ -1123,7 +1203,8 @@
    "ficha": "Nome completo: Ishigami Goro\nIdade: 6 anos\nClã / família: Ishigami (clã inventado — pedra)",
    "historia": "Clã inventado: Ishigami (pedra).",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Ishigami Momo",
@@ -1134,7 +1215,8 @@
    "ficha": "Nome completo: Ishigami Momo\nIdade: 6 anos\nClã / família: Ishigami (clã inventado — pedra)",
    "historia": "Clã inventado: Ishigami (pedra).",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Himuro Mika",
@@ -1145,7 +1227,8 @@
    "ficha": "Nome completo: Himuro Mika\nIdade: 6 anos\nClã / família: Himuro (clã inventado — sangue quente)",
    "historia": "Clã inventado: Himuro (sangue quente).",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 1
   },
   {
    "nome": "Hidan",
@@ -1156,7 +1239,8 @@
    "ficha": "Nome completo: Hidan",
    "historia": "Jovem cultista instável de Jashin, membro de campo em formação da Akatsuki — ainda não é o imortal completo; é o garoto que o culto está terminando de fazer. Foice de três lâminas, colar de Jashin e o círculo ritual na floresta.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 2
   },
   {
    "nome": "Kakuzu",
@@ -1167,7 +1251,8 @@
    "ficha": "Nome completo: Kakuzu",
    "historia": "O caçador de recompensas costurado: corpo refeito de fios pretos e corações roubados — as máscaras de fogo, vento, relâmpago e água. Conta o dinheiro sobre os contratos de quem vai matar pelo preço certo.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Hoshigaki Kisame",
@@ -1178,7 +1263,8 @@
    "ficha": "Nome completo: Hoshigaki Kisame",
    "historia": "O homem que transforma o campo de batalha no oceano dele: Samehada, cúpula de água e tubarões de chakra. É assim que a Akatsuki caça bijū solta nesta era — mandando o oceano atrás dela.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Konan",
@@ -1189,7 +1275,8 @@
    "ficha": "Nome completo: Konan",
    "historia": "O anjo da Chuva: a rede de papel de Amegakure e a guardiã do segredo do Nagato. Os olhos e as mãos do deus entre as torres — cada folha solta no vento pode ser uma lâmina, uma mensagem ou um olho.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 4
   },
   {
    "nome": "Chinoike Akane",
@@ -1200,7 +1287,8 @@
    "ficha": "Nome completo: Chinoike Akane",
    "historia": "Criação original para a Akatsuki: dona do Ketsuryūgan e do genjutsu de sangue. Sob a lua vermelha dela, vilas inteiras mergulham na névoa vermelha do genjutsu, com as pessoas presas dentro dele.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Hōzuki Suiren",
@@ -1211,7 +1299,8 @@
    "ficha": "Nome completo: Hōzuki Suiren",
    "historia": "Espadachim da Névoa de corpo líquido, a especialista em infiltração da organização: espada de água na mão e o outro braço já se desfazendo em líquido — qualquer poça pode ser a porta de entrada.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Kaguya Ran",
@@ -1222,7 +1311,8 @@
    "ficha": "Nome completo: Kaguya Ran",
    "historia": "Sobrevivente do clã Kaguya: os ossos como lâminas e a dança de guerra do clã — a guerreira corporal da organização. Onde ela passa, o chão fica coberto de ossos.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Yuki Shimo",
@@ -1233,7 +1323,8 @@
    "ficha": "Nome completo: Yuki Shimo",
    "historia": "Renegado da Névoa, do clã Yuki: gelo e assassinato silencioso. Espelhos de gelo e senbon de gelo — os inimigos já aparecem refletidos e presos dentro dos espelhos ao redor dele.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Ōnoki",
@@ -1244,7 +1335,8 @@
    "ficha": "Nome completo: Ōnoki",
    "historia": "O único velho na mesa dos Kage. Com Rōshi e Han mortos e o Son Gokū e o Kokuō soltos, compensa com militarismo, golems de pedra e a Liberação de Poeira aperfeiçoada (cubo, cone e esfera) como dissuasão. Defeito: orgulho — e as costas.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Mei Terumi",
@@ -1255,7 +1347,8 @@
    "ficha": "Nome completo: Mei Terumi",
    "historia": "Mizukage aos ~21 anos, assumindo depois da morte do Yagura, com o Isobu solto e a Névoa Sangrenta ainda no ar. Duas kekkei genkai — Liberação de Lava e de Fervura. Governo de reforma com mão de ferro: fim da matança de crianças na graduação e proteção aos clãs de kekkei genkai.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "A",
@@ -1266,7 +1359,8 @@
    "ficha": "Nome completo: A",
    "historia": "O Raikage no auge — com B e Yugito mortos e o Gyūki e a Matatabi soltos, governa na força, no luto e na vingança contida. Molda o Darui, já com Relâmpago Negro e Liberação de Tempestade. O contraste com o Minato: um sol e um trovão.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 3
   },
   {
    "nome": "Sasori",
@@ -1277,7 +1371,8 @@
    "ficha": "Nome completo: Sasori",
    "historia": "Nesta linha, o Sasori é o Kazekage Eterno — o maior artista de marionetes da história no cargo mais alto da vila. A obra-prima dele é Sunagakure inteira: corpo perfeito que não envelhece, exército de marionetes, a marionete do Terceiro Kazekage, veneno absoluto e a Pakura como braço direito. Defeito: ele não entende mudança.",
    "comportamento": "",
-   "aparicoes": ""
+   "aparicoes": "",
+   "importancia": 5
   },
   {
    "nome": "Tanaka Kōsuke",
@@ -1288,7 +1383,8 @@
    "ficha": "Nome completo: Tanaka Kōsuke\nIdade: uns 20 anos\nClã / família: (não informado)\nChakra: 550 (aprovado em 30/12)",
    "historia": "",
    "comportamento": "Alto, colete verde, bandana na testa, palito de dente.",
-   "aparicoes": "- Dia 4: no campo do rio, viu o Kage Bunshin.\n- Dia 5: tomou chá com a família de manhã; à tarde, treino do clone no rio."
+   "aparicoes": "- Dia 4: no campo do rio, viu o Kage Bunshin.\n- Dia 5: tomou chá com a família de manhã; à tarde, treino do clone no rio.",
+   "importancia": 6
   },
   {
    "nome": "Hamada Goro",
@@ -1299,7 +1395,296 @@
    "ficha": "Nome completo: Hamada Goro\nIdade: (não informada)\nClã / família: civil de Konoha",
    "historia": "",
    "comportamento": "Bigode grosso.",
-   "aparicoes": "- Dia 2: a queda nos sacos e a ajuda depois da aula.\n- Dia 4: riu da folha na testa do Kenji."
+   "aparicoes": "- Dia 2: a queda nos sacos e a ajuda depois da aula.\n- Dia 4: riu da folha na testa do Kenji.",
+   "importancia": 4
+  },
+  {
+   "nome": "Uchiha Kazuki",
+   "foto": "",
+   "papel": "irmão mais velho da Chihiro; genin e aprendiz de ninja médico no hospital",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Uchiha Kazuki\nIdade: 13 anos\nClã / família: Uchiha — filho do Fugaku e da Aya, irmão mais velho da Chihiro\nPosto: genin; aprende medicina ninja no hospital de Konoha",
+   "historia": "O filho mais velho do chefe do clã Uchiha. Em vez da Polícia, foi estudar medicina ninja no hospital, pela regra nova do Hokage de levar um médico em cada equipe de missão B para cima. No distrito Uchiha muita gente torce o nariz para isso.",
+   "comportamento": "Fala baixo, tem mão leve e cheiro de remédio. Ri fácil com criança pequena.",
+   "aparicoes": "- Dia 1: a Chihiro falou dele sem querer (\"Meu irmão mais velho chora assim quando...\") e não terminou a frase.\n- Ainda não apareceu em cena.",
+   "importancia": 6
+  },
+  {
+   "nome": "Kobayashi Fumiko",
+   "foto": "",
+   "papel": "a dona Fumiko, do quintal das couves",
+   "conhecido": "sim",
+   "relacao": "O quintal dela é parte do atalho do seu Goro até a Academia. O combinado é passar sem pisar nas couves.",
+   "ficha": "Nome completo: Kobayashi Fumiko\nIdade: uns 70 anos\nClã / família: civil de Konoha (não é a Akimichi Fumiko da turma)",
+   "historia": "Viúva, mora sozinha numa casinha entre o beco e a casa de chá. A horta é a vida dela.",
+   "comportamento": "",
+   "aparicoes": "- Dia 3: o Kenji passou pelo quintal dela no atalho do seu Goro, sem pisar nas couves, e chegou na hora.",
+   "importancia": 3
+  },
+  {
+   "nome": "Teuchi",
+   "foto": "",
+   "papel": "dono da barraca de lámen Ichiraku",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Teuchi\nIdade: uns 40 anos\nClã / família: civil de Konoha; tem uma filha adolescente que ajuda na barraca",
+   "historia": "A barraca de lámen mais famosa da rua principal: banquinhos altos, cortina com o nome e caldo que ferve desde antes do sol nascer.",
+   "comportamento": "Grita o pedido para a cozinha, conhece cliente pelo jeito de sentar e dá uma tigela por conta para quem chega triste.",
+   "aparicoes": "",
+   "importancia": 3
+  },
+  {
+   "nome": "Ōta Genzō",
+   "foto": "",
+   "papel": "vizinho de cerca da casa Senju; marceneiro aposentado",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Ōta Genzō\nIdade: 68 anos\nClã / família: civil de Konoha",
+   "historia": "Mora do outro lado da cerca da horta. Joga go com a avó Ume no fim da tarde e perde quase sempre.",
+   "comportamento": "Resmunga do barulho e depois pergunta se o menino comeu.",
+   "aparicoes": "",
+   "importancia": 2
+  },
+  {
+   "nome": "Matsuda Sanae",
+   "foto": "",
+   "papel": "dona da casa de chá do atalho",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Matsuda Sanae\nIdade: uns 50 anos\nClã / família: civil de Konoha",
+   "historia": "A casa de chá do muro do atalho do seu Goro. Ninja de folga toma chá ali, e ela escuta tudo sem parecer que escuta.",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 2
+  },
+  {
+   "nome": "Kajiwara Isao",
+   "foto": "",
+   "papel": "ferreiro; pai do Uchiha Ren e marido da Mikoto",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Kajiwara Isao\nIdade: uns 38 anos\nClã / família: civil de fora do clã, casado com a jōnin Uchiha Mikoto; mora no distrito Uchiha",
+   "historia": "Forja kunai e shuriken para a Polícia e para a Academia. Casou com a Mikoto quando o clã esperava outro casamento para ela.",
+   "comportamento": "Braço grosso, avental queimado, fala pouco. Na rua, é mais rígido com as regras do clã do que muito Uchiha.",
+   "aparicoes": "",
+   "importancia": 4
+  },
+  {
+   "nome": "Uchiha Aya",
+   "foto": "",
+   "papel": "mãe da Chihiro; arquivista do Arquivo Central da vila",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Uchiha Aya\nIdade: (não informada)\nClã / família: civil, casada com o Uchiha Fugaku; mãe da Chihiro e do Kazuki",
+   "historia": "Trabalha no Arquivo Central, no prédio do Hokage. Foi um papel achado por ela que provou a inocência de um Uchiha acusado de roubo, e foi assim que conheceu o marido.",
+   "comportamento": "Fala baixo, corrige sem bronca, confere tudo duas vezes e põe bilhete com a data na marmita.",
+   "aparicoes": "",
+   "importancia": 5
+  },
+  {
+   "nome": "Akimichi Mari",
+   "foto": "",
+   "papel": "mãe do Taro; cozinheira do restaurante do clã Akimichi",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Akimichi Mari\nIdade: (não informada)\nClã / família: civil, casada com o Akimichi Chōza; mãe do Taro",
+   "historia": "Cozinha para o restaurante do clã e manda panela toda semana para a cozinha do hospital civil. É ela quem chama o filho de Taro.",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 3
+  },
+  {
+   "nome": "Tachibana Ichirō",
+   "foto": "",
+   "papel": "pai da Yui; arquiteto civil do conselho",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Tachibana Ichirō\nIdade: (não informada)\nClã / família: civil, casado com a Nara Sayuri; pai da Yui",
+   "historia": "Desenha abrigos de evacuação e rotas de fuga da vila, como o abrigo dentro da montanha dos Hokages.",
+   "comportamento": "Distraído, lápis atrás da orelha, usa a mesa da cozinha como prancheta.",
+   "aparicoes": "",
+   "importancia": 4
+  },
+  {
+   "nome": "Hoshino Michiko",
+   "foto": "",
+   "papel": "diretora do Lar dos Órfãos da Guerra",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Hoshino Michiko\nIdade: uns 45 anos\nClã / família: civil de Konoha; ex-enfermeira de campo",
+   "historia": "Cuida do lar novo que o Hokage abriu, com bolsa para as crianças que perderam os pais na última guerra entrarem na Academia.",
+   "comportamento": "Voz de quem já gritou em hospital de campanha e hoje prefere sussurrar. Sabe o nome e o doce preferido de cada criança.",
+   "aparicoes": "",
+   "importancia": 4
+  },
+  {
+   "nome": "Kuroda Jin",
+   "foto": "",
+   "papel": "aluno do 2º ano da Academia; mora no Lar dos Órfãos",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Kuroda Jin\nIdade: 8 anos\nClã / família: órfão da última guerra; vive no Lar dos Órfãos",
+   "historia": "Perdeu os pais na fronteira com a Pedra. Entrou na Academia pela bolsa do lar.",
+   "comportamento": "Briguento no pátio, cala na hora quando alguém fala de Iwa.",
+   "aparicoes": "",
+   "importancia": 3
+  },
+  {
+   "nome": "Sawada Ryūji",
+   "foto": "",
+   "papel": "policial da Polícia mista; faz a ronda da rua da casa Senju",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Sawada Ryūji\nIdade: uns 30 anos\nClã / família: civil de Konoha; um dos primeiros policiais que não são Uchiha",
+   "historia": "Entrou na Polícia pela regra nova do Hokage, que abriu a Polícia para gente de fora do clã. Faz a ronda do bairro perto da floresta.",
+   "comportamento": "Simpático com criança, cumprimenta todo mundo pelo nome. Com os colegas Uchiha, fica sempre um passo atrás.",
+   "aparicoes": "",
+   "importancia": 4
+  },
+  {
+   "nome": "Sugiyama Nobu",
+   "foto": "",
+   "papel": "funcionário do mural de pedidos de ajuda",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Sugiyama Nobu\nIdade: uns 55 anos\nClã / família: civil de Konoha",
+   "historia": "Cuida do mural de pedidos da Torre do Hokage. Aluno da Academia só pega pedido de ajuda com a autorização dos pais carimbada por ele.",
+   "comportamento": "Carimbo na mão, óculos na ponta do nariz. Não aceita autorização sem assinatura de adulto.",
+   "aparicoes": "",
+   "importancia": 3
+  },
+  {
+   "nome": "Uzumaki Hisae",
+   "foto": "",
+   "papel": "avó da Uzumaki Aoi; professora da salinha do selo",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Uzumaki Hisae\nIdade: 64 anos\nClã / família: Uzumaki, uma das poucas Uzumaki adultas de Konoha; avó da Aoi",
+   "historia": "Dá aula na salinha de fūinjutsu que o Hokage abriu para quem tem sangue Uzumaki, junto com quem puder ajudar, como a Akari e o tio Sora.",
+   "comportamento": "Mãos de papel e tinta. Lê caligrafia como quem lê o rosto de alguém.",
+   "aparicoes": "",
+   "importancia": 5
+  },
+  {
+   "nome": "Yoshida Kanbei",
+   "foto": "",
+   "papel": "zelador da Academia",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Yoshida Kanbei\nIdade: 70 anos\nClã / família: civil de Konoha",
+   "historia": "Varre o pátio da Academia há mais de doze anos, inclusive em volta da árvore grande do balanço.",
+   "comportamento": "Assobia enquanto varre. Nunca senta no balanço.",
+   "aparicoes": "",
+   "importancia": 4
+  },
+  {
+   "nome": "Fujiwara Daichi",
+   "foto": "",
+   "papel": "aluno do 4º ano; o valentão do pátio",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Fujiwara Daichi\nIdade: 10 anos\nClã / família: civil de Konoha",
+   "historia": "O maior do pátio. Cobra 'pedágio' de lanche dos alunos novos perto do portão.",
+   "comportamento": "Ri alto, empurra de ombro e nunca briga quando tem professor olhando.",
+   "aparicoes": "",
+   "importancia": 2
+  },
+  {
+   "nome": "Yamanaka Kaede",
+   "foto": "",
+   "papel": "florista; mãe da Yamanaka Mio e esposa do Inoichi",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Yamanaka Kaede\nIdade: uns 33 anos\nClã / família: florista civil, casada com o Yamanaka Inoichi; mãe da Mio (não é a Sarutobi Kaede)",
+   "historia": "A floricultura dos Yamanaka, na rua principal.",
+   "comportamento": "Calma, arruma flor enquanto conversa e sempre põe uma a mais no embrulho de criança.",
+   "aparicoes": "",
+   "importancia": 6
+  },
+  {
+   "nome": "Uchiha Teyaki e Uruchi",
+   "foto": "",
+   "papel": "casal da loja de senbei do distrito Uchiha; avós da professora Jun",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nomes completos: Uchiha Teyaki e Uchiha Uruchi\nIdade: idosos\nClã / família: Uchiha; avós da Jun",
+   "historia": "A loja de senbei do distrito Uchiha. A professora Jun cresceu atrás do balcão e ainda mora no andar de cima.",
+   "comportamento": "A Uruchi conta a todo mundo que a Jun era 'a mais lenta da rua'.",
+   "aparicoes": "",
+   "importancia": 2
+  },
+  {
+   "nome": "Kakashi Hatake",
+   "foto": "mestre/npcs/kakashi-ultimate-v2.webp",
+   "papel": "capitão ANBU; um dos senseis aceitos para as futuras equipes genin",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Hatake Kakashi\nIdade: jovem adulto\nClã / família: Hatake",
+   "historia": "",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 5
+  },
+  {
+   "nome": "Might Guy",
+   "foto": "mestre/npcs/might-guy-ultimate.webp",
+   "papel": "jōnin de taijutsu; sensei aceito e mestre do Ren Shōryū",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Maito Guy\nIdade: jovem adulto\nClã / família: Maito",
+   "historia": "",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 5
+  },
+  {
+   "nome": "Rin Nohara",
+   "foto": "mestre/npcs/rin-ultimate.webp",
+   "papel": "jōnin médica de combate; sensei aceita",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Nohara Rin\nIdade: jovem adulta\nClã / família: Nohara",
+   "historia": "",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 5
+  },
+  {
+   "nome": "Uchiha Mikoto",
+   "foto": "mestre/npcs/mikoto-ultimate.webp",
+   "papel": "jōnin Uchiha; sensei aceita, mãe do Uchiha Ren",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Uchiha Mikoto\nIdade: (não informada)\nClã / família: Uchiha; casada com o ferreiro Kajiwara Isao, mãe do Ren",
+   "historia": "",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 5
+  },
+  {
+   "nome": "Hizashi Hyūga",
+   "foto": "mestre/npcs/hizashi-ultimate.webp",
+   "papel": "jōnin da casa secundária dos Hyūga; sensei aceito, pai do Souta",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Hyūga Hizashi\nIdade: (não informada)\nClã / família: Hyūga (casa secundária); pai do Hyūga Souta",
+   "historia": "",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 3
+  },
+  {
+   "nome": "Yūgao Uzuki",
+   "foto": "mestre/npcs/yugao-ultimate.webp",
+   "papel": "ANBU de kenjutsu; recusou ser sensei",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Uzuki Yūgao\nIdade: jovem adulta\nClã / família: Uzuki",
+   "historia": "",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 2
   }
  ],
  "notaFusao": "Ecos da mesma pessoa, do mesmo universo, se fundem: a versão mais antiga vira a forma padrão, com a memória dela e todas as suas habilidades. Ecos de universos diferentes não se fundem. Exemplo: se um dia existir o eco do Naruto do Exame Chunin, ele sobrepõe o eco do Naruto do início.",
@@ -1682,5 +2067,5 @@
    "txt": "Regras aprovadas em 30/12: marco de treino, salto de tempo novo, refazer o que já acertou (+5), Vontade do Fogo também para rerolar, cura da Kurama. Controle de Chakra subiu de 6 para 7 (0/34); Atletismo 5/30; Taijutsu básico 7/30."
   }
  ],
- "versao": "2026-12-31k"
+ "versao": "2026-12-31l"
 }

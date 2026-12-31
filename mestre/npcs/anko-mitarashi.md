@@ -1,5 +1,7 @@
 # Anko Mitarashi
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 ![Foto da Anko](anko-mitarashi.webp)
 
 ## Ficha

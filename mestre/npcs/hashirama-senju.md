@@ -1,5 +1,7 @@
 # Hashirama Senju
 
+> **Importância na história:** 4/10 (escala no README desta pasta)
+
 ![Foto do Hashirama](hashirama-senju.webp)
 
 ## Ficha

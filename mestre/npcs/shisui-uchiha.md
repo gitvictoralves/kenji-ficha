@@ -1,5 +1,7 @@
 # Shisui Uchiha
 
+> **Importância na história:** 8/10 (escala no README desta pasta)
+
 ![Foto do Shisui](shisui-uchiha.webp)
 
 ## Ficha

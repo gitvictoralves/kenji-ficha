@@ -1,5 +1,7 @@
 # Orochimaru
 
+> **Importância na história:** 9/10 (escala no README desta pasta)
+
 ![Foto do NPC](orochimaru-ultimate.webp)
 
 ## Ficha

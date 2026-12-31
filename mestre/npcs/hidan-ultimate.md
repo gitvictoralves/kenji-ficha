@@ -1,5 +1,7 @@
 # Hidan Ultimate — o jovem cultista
 
+> **Importância na história:** 2/10 (escala no README desta pasta)
+
 > Arte oficial entregue pelo Victor em 2026-12-27 (`hidan-ultimate.webp`), com a descrição dele.
 
 ## Quem é

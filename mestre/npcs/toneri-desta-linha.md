@@ -1,5 +1,7 @@
 # Toneri Ōtsutsuki — desta linha
 
+> **Importância na história:** 5/10 (escala no README desta pasta)
+
 ![Foto do NPC](toneri-desta-linha.webp)
 
 ## Ficha

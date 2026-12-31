@@ -1,5 +1,7 @@
 # Madara Uchiha (atual)
 
+> **Importância na história:** 8/10 (escala no README desta pasta)
+
 ![Foto do Madara atual](madara-atual.webp)
 
 ## Ficha

@@ -1,5 +1,7 @@
 # Yūgao Ultimate — a Dança da Lua Crescente
 
+> **Importância na história:** 2/10 (escala no README desta pasta)
+
 > Arte gerada pela Alice em 2026-12-27 (`yugao-ultimate.webp`), a pedido do Victor — ela era a única dos que recusaram ser sensei sem arte.
 
 ## Quem é

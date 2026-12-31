@@ -1,5 +1,7 @@
 # Ōnoki Ultimate — o Tsuchikage, o único velho na mesa
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 > Definição e arte oficial entregues pelo Victor em 2026-12-27 (`onoki-ultimate.webp`).
 
 ## A Pedra fica com o Ōnoki

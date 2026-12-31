@@ -1,5 +1,7 @@
 # Menma
 
+> **Importância na história:** 10/10 (escala no README desta pasta)
+
 ![Foto do Menma](menma.webp)
 
 ## Ficha

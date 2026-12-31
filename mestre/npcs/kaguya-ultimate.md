@@ -1,5 +1,7 @@
 # Kaguya Ōtsutsuki — Ultimate
 
+> **Importância na história:** 7/10 (escala no README desta pasta)
+
 ![Foto do NPC](kaguya-ultimate.webp)
 
 ## Ficha

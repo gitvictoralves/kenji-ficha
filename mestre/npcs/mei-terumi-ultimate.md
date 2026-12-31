@@ -1,5 +1,7 @@
 # Mei Terumi Ultimate — a Mizukage jovem
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 > Definição e arte oficial entregues pelo Victor em 2026-12-27 (`mei-terumi-ultimate.webp`).
 
 ## Mei Terumi jovem, Mizukage Ultimate, com uns 21 anos

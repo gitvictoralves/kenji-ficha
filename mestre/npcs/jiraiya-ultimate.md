@@ -1,5 +1,7 @@
 # Jiraiya
 
+> **Importância na história:** 6/10 (escala no README desta pasta)
+
 ![Foto do NPC](jiraiya-ultimate.webp)
 
 ## Ficha

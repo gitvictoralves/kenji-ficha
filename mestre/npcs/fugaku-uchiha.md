@@ -1,12 +1,14 @@
 # Fugaku Uchiha
 
+> **Importância na história:** 7/10 (escala no README desta pasta)
+
 ![Foto do Fugaku](fugaku-uchiha.webp)
 
 ## Ficha
 
 - **Nome completo:** Fugaku Uchiha
 - **Idade:** (não informada)
-- **Clã / família:** Uchiha — chefe do clã; casado com Aya, pai da Chihiro
+- **Clã / família:** Uchiha — chefe do clã; casado com Aya, pai do Kazuki (13, aprendiz de médico) e da Chihiro
 - **Ocupação / papel na história:** chefe do clã Uchiha e capitão da Polícia Militar de Konoha
 - **Relação com o Kenji:** (não definida ainda) — se um dia descobrir o segredo do Kenji, entende na hora o tamanho dele: Danzō escondeu uma Kurama completa numa criança Senju enquanto vigiava os Uchiha como se fossem o único perigo de Konoha.
 

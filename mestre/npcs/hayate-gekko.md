@@ -1,5 +1,7 @@
 # Hayate Gekkō
 
+> **Importância na história:** 2/10 (escala no README desta pasta)
+
 ![Foto do Hayate](hayate-gekko.webp)
 
 ## Ficha

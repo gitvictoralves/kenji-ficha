@@ -1,5 +1,7 @@
 # Yuki Shimo — o espelho da Névoa
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 > Criação original do Victor para a Akatsuki Ultimate. Arte oficial entregue por ele em 2026-12-27 (`yuki-shimo.webp`), com a descrição dele.
 
 ## Quem é

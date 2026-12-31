@@ -1,5 +1,7 @@
 # Kaguya Ran — a dança de guerra
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 > Criação original do Victor para a Akatsuki Ultimate. Arte oficial entregue por ele em 2026-12-27 (`kaguya-ran.webp`), com a descrição dele.
 
 ## Quem é

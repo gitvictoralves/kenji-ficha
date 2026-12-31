@@ -1,5 +1,7 @@
 # Might Guy Ultimate — além do Oitavo Portão
 
+> **Importância na história:** 5/10 (escala no README desta pasta)
+
 > Arte gerada pela Alice em 2026-12-27 (`might-guy-ultimate.webp`), a pedido do Victor — ele era um dos senseis sem arte.
 
 ## Quem é

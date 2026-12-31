@@ -1,5 +1,7 @@
 # Ibiki Morino
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 ![Foto do Ibiki](ibiki-morino.webp)
 
 ## Ficha

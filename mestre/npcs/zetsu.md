@@ -1,5 +1,7 @@
 # Zetsu
 
+> **Importância na história:** 7/10 (escala no README desta pasta)
+
 ![Foto do Zetsu](zetsu.webp)
 
 ## Ficha

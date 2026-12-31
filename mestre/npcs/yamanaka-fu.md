@@ -1,5 +1,7 @@
 # Yamanaka Fū
 
+> **Importância na história:** 8/10 (escala no README desta pasta)
+
 ![Foto do NPC](yamanaka-fu.webp)
 
 ## Ficha

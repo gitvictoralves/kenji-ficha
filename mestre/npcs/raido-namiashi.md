@@ -1,5 +1,7 @@
 # Raidō Namiashi
 
+> **Importância na história:** 2/10 (escala no README desta pasta)
+
 ![Foto do Raidō](raido-namiashi.webp)
 
 ## Ficha

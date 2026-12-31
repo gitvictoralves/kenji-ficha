@@ -1,5 +1,7 @@
 # Tsunade
 
+> **Importância na história:** 7/10 (escala no README desta pasta)
+
 ![Foto da Tsunade](tsunade.webp)
 
 ## Ficha

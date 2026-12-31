@@ -1,5 +1,7 @@
 # Yamato
 
+> **Importância na história:** 5/10 (escala no README desta pasta)
+
 ![Foto do Yamato](yamato.webp)
 
 ## Ficha

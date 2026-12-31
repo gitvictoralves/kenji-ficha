@@ -1,5 +1,7 @@
 # Hizashi Ultimate — o Punho Suave da casa secundária
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 > Arte gerada pela Alice em 2026-12-27 (`hizashi-ultimate.webp`), a pedido do Victor — ele era um dos senseis sem arte.
 
 ## Quem é

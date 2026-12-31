@@ -1,5 +1,7 @@
 # Genma Shiranui
 
+> **Importância na história:** 2/10 (escala no README desta pasta)
+
 ![Foto do Genma](genma-shiranui.webp)
 
 ## Ficha

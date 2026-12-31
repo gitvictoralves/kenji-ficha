@@ -1,5 +1,7 @@
 # Kotetsu Hagane e Izumo Kamizuki
 
+> **Importância na história:** 2/10 (escala no README desta pasta)
+
 ![Foto da dupla do portão](kotetsu-e-izumo.webp)
 
 ## Ficha

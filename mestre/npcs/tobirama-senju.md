@@ -1,5 +1,7 @@
 # Tobirama Senju
 
+> **Importância na história:** 4/10 (escala no README desta pasta)
+
 ![Foto do Tobirama](tobirama-senju.webp)
 
 ## Ficha

@@ -1,5 +1,7 @@
 # Deidara
 
+> **Importância na história:** 3/10 (escala no README desta pasta)
+
 ![Foto do NPC](deidara-ultimate.webp)
 
 ## Ficha
