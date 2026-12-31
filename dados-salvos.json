@@ -144,9 +144,9 @@
   "nota": "As personas são ecos das pessoas, não envelhecem.",
   "persona": "Menma",
   "efeitosPorPersona": {
-   "geral": "Acesso ao chakra completo da persona + buff de +10% dos atributos da persona somados aos dele (nível 1). Sincronização: 1 vez por dia, até 1 hora ou até o chakra da Sincronização acabar (acaba também se o Kenji morrer); trocar de persona custa 0; preço: a influência do eco.",
+   "geral": "Acesso ao chakra completo da persona + buff de +10% dos atributos da persona somados aos dele (nível 1). Sincronização: 1 vez por dia, até 1 hora ou até o chakra da Sincronização acabar (acaba também se o Kenji morrer); trocar de persona custa 0; preço: a influência do eco. Todo eco segue o mesmo molde (signature, técnicas da Sincronização e ultimate) e paga a sua própria Trilha de Influência (0 a 10, +1 por cena sincronizado).",
    "menma": "Além da regra geral, o manto da Kurama Negra como defesa viva e a presença de ódio (intimidação); preço: a influência do eco sobre ele.",
-   "naruto": "Só a regra geral (nada além foi definido)."
+   "naruto": "Só a regra geral; preço: a influência do eco (Trilha de Influência dele, como a de qualquer eco)."
   },
   "niveis": [
    {
@@ -191,7 +191,8 @@
     "rank": "S+",
     "custoBruto": 1152,
     "nota": "Pago do chakra da Sincronização."
-   }
+   },
+   "trilha": 0
   },
   {
    "id": "naruto",
@@ -227,7 +228,8 @@
     "custoBruto": 72,
     "foto": "img/tajuu-kage-bunshin.webp",
     "nota": "Execução 72 (bruto) + a mesma divisão, sem teto de controle e sem piso de fatia (fatia até 1). Quando um clone de Tajuu se desfaz, volta só a memória — a fatia de chakra se perde."
-   }
+   },
+   "trilha": 0
   }
  ],
  "npcs": [
@@ -1680,5 +1682,5 @@
    "txt": "Regras aprovadas em 30/12: marco de treino, salto de tempo novo, refazer o que já acertou (+5), Vontade do Fogo também para rerolar, cura da Kurama. Controle de Chakra subiu de 6 para 7 (0/34); Atletismo 5/30; Taijutsu básico 7/30."
   }
  ],
- "versao": "2026-12-31g"
+ "versao": "2026-12-31h"
 }

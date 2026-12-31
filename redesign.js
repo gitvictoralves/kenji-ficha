@@ -34,6 +34,7 @@
     return n >= 1000 ? String(Math.floor(n / 1000)) + "." + String(n % 1000).padStart(3, "0") : String(n);
   }
   function dados() {
+    try { if (window.__fichaS) { var s0 = window.__fichaS(); if (s0 && s0.personas) return s0; } } catch (e) {}
     try { if (typeof S !== "undefined" && S && S.personas) return S; } catch (e) {} try { if (typeof DEF !== "undefined" && DEF && DEF.personas) return DEF; } catch (e) {} try { if (window.__SEED) return window.__SEED; } catch (e) {}
     try { if (typeof DEF !== "undefined" && DEF) return DEF; } catch (e) {}
     return null;
@@ -138,9 +139,16 @@
         "<div><h3>" + esc(p.nome || "") + "</h3>" +
         '<span class="rd-status">' + esc(p.status || (p.desbloqueada ? "Persona atual" : "Bloqueada")) + "</span>" +
         '<div class="rd-chakra">Chakra da persona<b>' + esc(p.chakra || "") + ' <small>chakra</small></b></div>' +
+        (p.desbloqueada ? '<div class="rd-trilha" data-id="' + esc(p.id) + '">Trilha de Influência <b><span class="rd-tn">' + (Number(p.trilha) || 0) + '</span>/10</b> <button type="button" data-dv="-1" aria-label="Baixar a Trilha de Influência de ' + esc(p.nome || "") + '">−</button><button type="button" data-dv="1" aria-label="Subir a Trilha de Influência de ' + esc(p.nome || "") + '">+</button></div>' : "") +
         "</div></header>" +
         '<div class="rd-habs">' + habs + "</div>" + carga;
       root.appendChild(art);
+    });
+    root.addEventListener("click", function (ev) {
+      var b = ev.target.closest ? ev.target.closest(".rd-trilha button") : null;
+      if (!b || !window.__fichaTrilha) return;
+      var box = b.parentNode, v = window.__fichaTrilha(box.getAttribute("data-id"), Number(b.getAttribute("data-dv")));
+      if (v != null) box.querySelector(".rd-tn").textContent = v;
     });
     var caixa = document.getElementById("l-personas");
     if (caixa && caixa.parentNode) caixa.parentNode.insertBefore(root, caixa);

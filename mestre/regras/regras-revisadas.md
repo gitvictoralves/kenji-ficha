@@ -492,3 +492,12 @@ Pedido: fechar a pendência "como treino vira número na ficha". Treino de verda
 - Proficiência ganha desde a regra: Controle 1 (o atributo sobe a cada 5).
 - O truque da avó Ume continua sem perícia, fora do progresso.
 - Na ficha (kenji-ficha, versao 2026-12-31): a página sobe a proficiência sozinha quando o progresso chega no alvo e sobe o atributo a cada 5 ganhos, até o teto. Quando a base da perícia tem dois atributos, ela não escolhe: avisa que falta escolher.
+
+## 16. Ecos do Ketsugan: molde e preço (aprovado pelo Victor em 31/12/2026: "Grava assim")
+
+Pedido do Victor: "a mesma questão dos jutsu do Menma é de todo e outro qualquer eco".
+
+- Todo eco segue o mesmo molde: uma signature, as técnicas da Sincronização e uma ultimate.
+- Todo eco paga o mesmo preço: a Trilha de Influência própria dele, de 0 a 10, que sobe 1 a cada cena em Sincronização com ele. Faixas: 1–3 só presença; 4–6 impulsos (teste de Calma/Vontade sob provocação); 7–9 o eco pode exigir uma ação por sessão; 10 ele assume por uma cena e a trilha volta a 5. Reduz com tempo sem ele e com cenas de vínculo.
+- Específico do Menma (fica só nele): +1 extra na trilha ao usar a Bijūdama, e a Bijūdama desgasta o selo (−5 de integridade por uso, recupera +1 por semana sem Sincronização com ele, até 90).
+- Na ficha: cada eco desbloqueado mostra a sua trilha no cartão da aba Personas, com − e +. Naruto do início começa em 0. O Menma também ficou em 0: a ficha não tinha número para ele, e o Kenji ainda não usou a Sincronização em jogo.
