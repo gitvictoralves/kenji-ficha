@@ -87,6 +87,7 @@ A nota fica no topo de cada página, no índice abaixo, nas tabelas de `mestre/v
 - [Tanaka Kōsuke](tanaka-kosuke.md) · **6/10** — chūnin do campo do rio; supervisiona o clone.
 - [Uchiha Kazuki](uchiha-kazuki.md) · **6/10** — irmão mais velho da Chihiro; genin aprendiz de médico (criação da mestra em 31/12).
 - [Yamanaka Kaede](yamanaka-kaede.md) · **6/10** — florista, mãe da Mio; irmã do Fū sem saber.
+- Rostos dos clãs de Konoha (chefes, anciãos e pais da turma) com nota abaixo de 6: [`mestre/vilas/clas-de-konoha.md`](../vilas/clas-de-konoha.md).
 - Gente do dia a dia de Konoha com nota abaixo de 6 (vizinhos, comércio, pais da turma, Academia, reformas do Minato): [`mestre/vilas/konoha.md`](../vilas/konoha.md).
 - Colegas de turma sem página (Uchiha Ren 5, Uchiha Itsuki 4 e os outros 1 a 3): a nota de cada um está em [`mestre/turma/importancia-da-turma.md`](../turma/importancia-da-turma.md) e no cartão da ficha.
 

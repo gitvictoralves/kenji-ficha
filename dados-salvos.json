@@ -1685,6 +1685,150 @@
    "comportamento": "",
    "aparicoes": "",
    "importancia": 2
+  },
+  {
+   "nome": "Uchiha Hōsen",
+   "foto": "",
+   "papel": "ancião do conselho do clã Uchiha",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Uchiha Hōsen\nIdade: idoso\nClã / família: Uchiha; ex-capitão da Polícia antes do Fugaku",
+   "historia": "Um dos anciãos que mandam no distrito Uchiha. Reclama das turmas mistas e da Polícia com gente de fora do clã.",
+   "comportamento": "Bengala que bate no chão quando discorda. Chama o Hokage só de \"o Quarto\".",
+   "aparicoes": "",
+   "importancia": 5
+  },
+  {
+   "nome": "Uchiha Raita",
+   "foto": "",
+   "papel": "aluno do último ano da Academia; primo da Chihiro",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Uchiha Raita\nIdade: 11 anos\nClã / família: Uchiha — filho do falecido Uchiha Masato, irmão do Fugaku; primo da Chihiro e do Kazuki",
+   "historia": "O pai morreu na Terceira Guerra. Quer entrar na Polícia como ele.",
+   "comportamento": "Katon forte para a idade, orgulhoso, ri dos pequenos. Já chamou a Chihiro de \"Uchiha sem fogo\".",
+   "aparicoes": "",
+   "importancia": 4
+  },
+  {
+   "nome": "Hyūga Kaname",
+   "foto": "",
+   "papel": "ancião da casa principal dos Hyūga",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Hyūga Kaname\nIdade: idoso\nClã / família: Hyūga (casa principal)",
+   "historia": "Cuida do treino de Byakugan das crianças do clã.",
+   "comportamento": "Olhos sempre meio fechados. Diz \"eu vi\" em vez de \"eu acho\".",
+   "aparicoes": "",
+   "importancia": 4
+  },
+  {
+   "nome": "Nara Shikaku",
+   "foto": "",
+   "papel": "chefe do clã Nara",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Nara Shikaku\nIdade: (não informada)\nClã / família: Nara — chefe do clã; pai do Nara Haruki, tio da Nara Yui",
+   "historia": "Estrategista da vila. Joga shōgi de verdade com a sobrinha Yui.",
+   "comportamento": "Parece preguiçoso, tem uma cicatriz no rosto e não perde nada.",
+   "aparicoes": "",
+   "importancia": 4
+  },
+  {
+   "nome": "Akimichi Chōza",
+   "foto": "",
+   "papel": "chefe do clã Akimichi",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Akimichi Chōza\nIdade: (não informada)\nClã / família: Akimichi — chefe do clã; pai do Taro, marido da Mari",
+   "historia": "Dono do riso mais alto do restaurante do clã e do ensopado gigante que o Taro comentou no dia 5.",
+   "comportamento": "Grande e gentil. Diz ao filho para não ter vergonha do corpo.",
+   "aparicoes": "",
+   "importancia": 4
+  },
+  {
+   "nome": "Yamanaka Inoichi",
+   "foto": "",
+   "papel": "chefe do clã Yamanaka; Divisão de Inteligência",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Yamanaka Inoichi\nIdade: (não informada)\nClã / família: Yamanaka — chefe do clã; marido da Kaede florista, pai da Mio",
+   "historia": "Trabalha na Divisão de Inteligência de Konoha, com técnicas de mente.",
+   "comportamento": "Calmo, ouve mais do que fala, toca o ombro de quem está nervoso.",
+   "aparicoes": "",
+   "importancia": 5
+  },
+  {
+   "nome": "Aburame Shibi",
+   "foto": "",
+   "papel": "chefe do clã Aburame",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Aburame Shibi\nIdade: (não informada)\nClã / família: Aburame — chefe do clã",
+   "historia": "Os Aburame carregam insetos no corpo desde o nascimento.",
+   "comportamento": "Óculos escuros, gola alta, frases completas e sem pressa.",
+   "aparicoes": "",
+   "importancia": 3
+  },
+  {
+   "nome": "Inuzuka Tsume",
+   "foto": "",
+   "papel": "chefe do clã Inuzuka",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Inuzuka Tsume\nIdade: (não informada)\nClã / família: Inuzuka — chefe do clã",
+   "historia": "Cuida do canil do clã; todo Inuzuka cresce com um cão parceiro.",
+   "comportamento": "Barulhenta, marcas vermelhas no rosto, ri mostrando os caninos.",
+   "aparicoes": "",
+   "importancia": 4
+  },
+  {
+   "nome": "Nara Sayuri",
+   "foto": "",
+   "papel": "mãe da Yui; cuida da floresta dos cervos",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Nara Sayuri\nIdade: (não informada)\nClã / família: Nara — irmã mais nova do Shikaku; casada com o arquiteto Tachibana Ichirō, mãe da Yui",
+   "historia": "Cuida da floresta dos cervos e do livro de remédios do clã.",
+   "comportamento": "Fala pouco e mede distância com o olho.",
+   "aparicoes": "",
+   "importancia": 2
+  },
+  {
+   "nome": "Nara Tomoe",
+   "foto": "",
+   "papel": "mãe do Nara Haruki",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Nara Tomoe\nIdade: (não informada)\nClã / família: Nara — esposa do Shikaku, mãe do Haruki (não é a Hyūga Tomoe da turma)",
+   "historia": "Quer o filho na equipe Ino-Shika-Chō, como manda a tradição.",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 2
+  },
+  {
+   "nome": "Aburame Kikyō",
+   "foto": "",
+   "papel": "apicultora do clã Aburame; mãe da Suzu",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Aburame Kikyō\nIdade: (não informada)\nClã / família: Aburame — mãe da Aburame Suzu",
+   "historia": "Cuida das colmeias do clã. É de quem a Suzu herdou a mania de falar de abelhas.",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 2
+  },
+  {
+   "nome": "Inuzuka Gen",
+   "foto": "",
+   "papel": "veterinário dos cães do clã Inuzuka; pai do Kaoru",
+   "conhecido": "",
+   "relacao": "",
+   "ficha": "Nome completo: Inuzuka Gen\nIdade: (não informada)\nClã / família: Inuzuka — pai do Inuzuka Kaoru",
+   "historia": "Cuida dos cães do canil do clã, inclusive do filhote que o Kaoru leva na mochila.",
+   "comportamento": "",
+   "aparicoes": "",
+   "importancia": 2
   }
  ],
  "notaFusao": "Ecos da mesma pessoa, do mesmo universo, se fundem: a versão mais antiga vira a forma padrão, com a memória dela e todas as suas habilidades. Ecos de universos diferentes não se fundem. Exemplo: se um dia existir o eco do Naruto do Exame Chunin, ele sobrepõe o eco do Naruto do início.",
@@ -2067,5 +2211,5 @@
    "txt": "Regras aprovadas em 30/12: marco de treino, salto de tempo novo, refazer o que já acertou (+5), Vontade do Fogo também para rerolar, cura da Kurama. Controle de Chakra subiu de 6 para 7 (0/34); Atletismo 5/30; Taijutsu básico 7/30."
   }
  ],
- "versao": "2026-12-31l"
+ "versao": "2026-12-31m"
 }
