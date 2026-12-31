@@ -131,7 +131,7 @@ Simulação: 20 mil duelos de Academia para cada caso, só taijutsu (o Kenji nã
 
 - **P1. Duelo de treino até metade da Vida.** Duelo da Academia termina quando um lado cai a metade da Vida, se rende ou sai do círculo; a Jun interrompe. A regra de Vida 0 fica para perigo de verdade. Fiel ao mundo (professor para a luta, ninguém apanha até desmaiar na aula) e cabe dentro das 12 rodadas da REG-128.
 - **P2. Finta (1 PA, sem Fôlego).** Usa o PA que sobra depois do ataque. Chance = 50 + Destreza − Percepção do alvo (+10 se o alvo tem a fraqueza "cai em finta", como o Rival). Sucesso: +10 no ataque da rodada. Falha: −10 na sua defesa até o seu próximo turno. Na simulação ela não muda a média de vitória: é aposta de verdade, e a fraqueza do inimigo passa a valer número.
-- **P3. Vontade do Fogo (aprovada em 25/12/2026, desenho do Victor).** É um ponto, como a inspiração do D&D. O mestre dá quando o Kenji age como ele é: protege alguém, cumpre uma promessa, não desiste. Guarda no máximo 1. Quando ele cairia a 0 de Vida, gasta o ponto e fica de pé com 1 de Vida, sem teste de sobrevivência. **Atualizado em 30/12/2026 (Victor, aprovado):** o ponto serve para UMA de duas coisas: levantar a 0 de Vida, ou rerolar um d100 em qualquer momento (fica o segundo resultado). Como o ponto volta depois de gasto: a definir. O Kenji gastou o dele no dia 5 (reroll do Kage Bunshin): 0/1. Como só entra a 0 de Vida, não mexe no duelo de treino (que acaba na metade).
+- **P3. Vontade do Fogo (aprovada em 25/12/2026, desenho do Victor).** É um ponto, como a inspiração do D&D. O mestre dá quando o Kenji age como ele é: protege alguém, cumpre uma promessa, não desiste. Guarda no máximo 1. Quando ele cairia a 0 de Vida, gasta o ponto e fica de pé com 1 de Vida, sem teste de sobrevivência. **Atualizado em 30/12/2026 (Victor, aprovado):** o ponto serve para UMA de duas coisas: levantar a 0 de Vida, ou rerolar um d100 em qualquer momento (fica o segundo resultado). **Como o ponto volta (decidido em 31/12, ver §17):** 1 ponto (máximo 1) quando o Kenji protege alguém ou cumpre uma promessa importante em cena sem pedir nada em troca; se isso não acontecer, volta sozinho no começo de cada mês de jogo (decidido em 31/12). O Kenji gastou o dele no dia 5 (reroll do Kage Bunshin): 0/1. Como só entra a 0 de Vida, não mexe no duelo de treino (que acaba na metade).
 - **P4. Falha que move (testes fora de luta, não simulado).** Falhou por até 10: você pode conseguir mesmo assim pagando um custo à sua escolha (10 de Fôlego, −5 no próximo teste por cansaço, ou uma complicação que o mestre propõe). Falha por mais que isso é falha mesmo.
 - **Kunai de treino:** fica de fora até a regra de dano de arma ser aprovada (pendente acima).
 - **Pouco ninjutsu é o normal:** a página já trava técnica que o Kenji não sabe; nada a mudar.
@@ -490,7 +490,7 @@ Pedido: fechar a pendência "como treino vira número na ficha". Treino de verda
 - Atletismo (proficiência 5): **5/30** (2 do dia 1 + 3 do dia 2, sucesso limpo carregando os sacos do seu Goro).
 - Taijutsu básico (proficiência 5): **7/30** (dia 2: 3, dia 3: 2, dia 5: 2).
 - Proficiência ganha desde a regra: Controle 1 (o atributo sobe a cada 5).
-- O truque da avó Ume continua sem perícia, fora do progresso.
+- O truque da avó Ume é teste de Controle de Chakra, fora do progresso (decidido em 31/12, §17).
 - Na ficha (kenji-ficha, versao 2026-12-31): a página sobe a proficiência sozinha quando o progresso chega no alvo e sobe o atributo a cada 5 ganhos, até o teto. Quando a base da perícia tem dois atributos, ela não escolhe: avisa que falta escolher.
 
 ## 16. Ecos do Ketsugan: molde e preço (aprovado pelo Victor em 31/12/2026: "Grava assim")
@@ -501,3 +501,15 @@ Pedido do Victor: "a mesma questão dos jutsu do Menma é de todo e outro qualqu
 - Todo eco paga o mesmo preço: a Trilha de Influência própria dele, de 0 a 10, que sobe 1 a cada cena em Sincronização com ele. Faixas: 1–3 só presença; 4–6 impulsos (teste de Calma/Vontade sob provocação); 7–9 o eco pode exigir uma ação por sessão; 10 ele assume por uma cena e a trilha volta a 5. Reduz com tempo sem ele e com cenas de vínculo.
 - Específico do Menma (fica só nele): +1 extra na trilha ao usar a Bijūdama, e a Bijūdama desgasta o selo (−5 de integridade por uso, recupera +1 por semana sem Sincronização com ele, até 90).
 - Na ficha: cada eco desbloqueado mostra a sua trilha no cartão da aba Personas, com − e +. Naruto do início começa em 0. O Menma também ficou em 0: a ficha não tinha número para ele, e o Kenji ainda não usou a Sincronização em jogo.
+
+## 17. Decisões da mestra sobre as pendências do jogo (decidido pela mestra em 31/12/2026, a pedido do Victor: "Defina por mim essas decisões")
+
+1. **Fôlego do olho aceso fora de luta.**
+   - **Sharingan:** segue a Sharingan v3 (manutenção por minuto fora de luta). Para o Kenji: acender custa 5 de chakra; aceso, 2 de chakra e **5 de Fôlego por minuto** (3 do sangue diluído + 2 do despertar recente). Quando a mestra disser que o despertar recente passou, fica 3 de Fôlego por minuto.
+   - **Reflexo:** olho que acende e apaga num instante (emoção, ou o truque da avó apaga na hora) custa **5 de Fôlego de uma vez**, sem chakra.
+   - **Ketsugan fora de luta** (aceso sozinho perto de um eco, ou durante a conexão do coração): **10 de Fôlego por minuto**, sem chakra da Kurama. Em luta continua valendo a Parte B da Sharingan v3 (chakra da Kurama, sem Fôlego).
+   - **Volta:** como o resto do Fôlego (a ficha enche com o descanso; uma noite de sono sempre devolve inteiro). Fôlego zerado com o olho aceso: apaga e −10 em testes mentais na cena (regra que já existia).
+2. **Vontade do Fogo, como volta.** Volta 1 ponto (máximo 1) quando o Kenji protege alguém ou cumpre uma promessa importante em cena sem pedir nada em troca; se isso não acontecer, volta sozinho no começo de cada mês de jogo.
+3. **Persona atual: Naruto do início.** É com quem o Kenji fala desde o dia 3. O Menma continua desbloqueado e fala quando a mestra quiser; trocar continua custando 0.
+4. **Chakra da turma:** Taro (Akimichi Genta) 250, Itsuki 140, Ren 130, Chihiro 110, Yui 100. O Kōsuke tem 550 (aprovado em 30/12). O Kenji tem 300.
+5. **Truque da avó Ume (apagar o olho):** teste de Controle de Chakra, mas fica fora do progresso, porque é sobre o olho (os olhos ficam de fora, §15.3).

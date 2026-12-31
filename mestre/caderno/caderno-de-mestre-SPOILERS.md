@@ -463,3 +463,5 @@ Todas na pasta "kenji-rpg-campanha-organizada" do Box. Quando houver arte antiga
 **08-cenas-e-referencias (segredo):** 04 Kenji adulto no futuro alternativo, 20 Danzō e Orochimaru, 22 os três Sannin na guerra, 47 Minato contra Menma, 48 Hiruzen contra Orochimaru, 51 Shisui com o poder do Toneri, 56 Madara com o poder do Toneri mata Hashirama. (A arte 52, Hashirama e Tobirama juntos, aparece no texto do Toneri mas não está em nenhuma subpasta.)
 
 **00-copia-integral:** cópia de tudo acima (artes 01 a 46 e os textos), guardada intacta.
+
+**Decidido pela mestra em 31/12/2026 (Victor: "Defina por mim essas decisões"; detalhes nas regras, §17):** Sharingan aceso fora de luta gasta 5 de Fôlego por minuto (reflexo: 5 de uma vez); Ketsugan aceso fora de luta, 10 por minuto. A Vontade do Fogo volta quando o Kenji protege alguém ou cumpre uma promessa importante sem pedir nada em troca, ou no começo de cada mês de jogo. Persona atual: Naruto do início (o Menma fala quando a mestra quiser). Chakra da turma: Taro 250, Itsuki 140, Ren 130, Chihiro 110, Yui 100. Truque da avó Ume: Controle de Chakra, fora do progresso.

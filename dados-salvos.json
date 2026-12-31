@@ -6,7 +6,7 @@
  "estado": {
   "ganchos": "- A Chihiro saiu calada no fim do dia 5, sem perguntar nada. Ela ainda quer o nome do professor secreto.\n- Aulas com a professora Jun às terças e quintas depois da aula, a partir da semana que vem: Sharingan e controle (parede, depois árvore).\n- Treino do clone só com o Kōsuke do lado, no campo do rio, quase toda tarde.\n- O trabalho de sábado com o seu Goro: falta pedir à avó Ume.\n- A coisa lá no fundo, atrás de uma grade, que acorda com o nome Madara. O Menma diz para não ir atrás dela ainda.\n- O olho dourado: o Menma não conta o nome nem de onde vem.\n- Os livros da família da mãe ficam na estante da sala.\n- O velho da visão: o rosto sumiu da memória; ficaram o sorriso e as raízes.\n- Acender o olho vermelho de propósito ainda não deu certo.\n- O que a família e a vila acham das marcas nas bochechas.\n- Olhos azuis sem explicação na família (pai castanhos, mãe verdes).",
   "onde": "Dia 5 (6 de abril), fim da tarde, no campo de treino do rio, com o chūnin Kōsuke olhando. Um clone de sombra ainda está de pé (o chakra está dividido: 132 com o Kenji e 132 no clone). O Kenji acabou de pisar fora do círculo lutando contra o clone.",
-  "pendencias": "- Fórmula geral de perícia e tabela de dificuldade.\n- Folha na testa: dificuldade 19/29 ou 20/30.\n- Custo de manutenção das técnicas sustentadas.\n- Quanto Fôlego o olho aceso gasta fora de luta.\n- Como a Vontade do Fogo volta depois de gasta.\n- Tabela de preços e mesada.\n- Números de cansaço e de margem.\n- Ações da Cabaça além do Escudo.\n- Natureza secundária.\n- Pacote de auditoria nota 7,0 (testado, não aplicado).",
+  "pendencias": "- Fórmula geral de perícia e tabela de dificuldade.\n- Folha na testa: dificuldade 19/29 ou 20/30.\n- Custo de manutenção das técnicas sustentadas.\n- Tabela de preços e mesada.\n- Números de cansaço e de margem.\n- Ações da Cabaça além do Escudo.\n- Natureza secundária.\n- Pacote de auditoria nota 7,0 (testado, não aplicado).",
   "hoje": {
    "ano": 1,
    "m": 4,
@@ -142,7 +142,7 @@
   "nivel": 1,
   "nome": "Ketsugan do Eco Futuro",
   "nota": "As personas são ecos das pessoas, não envelhecem.",
-  "persona": "Menma",
+  "persona": "Naruto Uzumaki (início)",
   "efeitosPorPersona": {
    "geral": "Acesso ao chakra completo da persona + buff de +10% dos atributos da persona somados aos dele (nível 1). Sincronização: 1 vez por dia, até 1 hora ou até o chakra da Sincronização acabar (acaba também se o Kenji morrer); trocar de persona custa 0; preço: a influência do eco. Todo eco segue o mesmo molde (signature, técnicas da Sincronização e ultimate) e paga a sua própria Trilha de Influência (0 a 10, +1 por cena sincronizado).",
    "menma": "Além da regra geral, o manto da Kurama Negra como defesa viva e a presença de ódio (intimidação); preço: a influência do eco sobre ele.",
@@ -173,7 +173,7 @@
    "foto": "img/sincronizacao-menma.webp",
    "nome": "Menma",
    "chakra": "7.300",
-   "status": "Persona atual",
+   "status": "Desbloqueado. Fala quando a mestra quiser; trocar custa 0",
    "desbloqueada": true,
    "signature": {
     "nome": "Dai Rasenringu"
@@ -205,7 +205,7 @@
    ],
    "nome": "Naruto Uzumaki (início)",
    "chakra": "1.270",
-   "status": "Desbloqueada no dia 3, no balanço da Academia. Eco de antes da bandana de genin",
+   "status": "Persona atual (desde o dia 3). Desbloqueada no dia 3, no balanço da Academia. Eco de antes da bandana de genin",
    "desbloqueada": true,
    "signature": {
     "nome": "Kage Bunshin no Jutsu",
@@ -272,7 +272,7 @@
    "papel": "estudante da Academia, na turma da professora Uchiha Jun, junto com o Kenji. É a menina que pergunta: coleciona contradições e confia mais num papel conferido do que numa pessoa falando.",
    "conhecido": "sim",
    "relacao": "colega de turma. Para ela, o Kenji não é um rival: ele é \"a outra versão\" da fundação da vila, e a avó dele, Ume, é a fonte primária mais valiosa que existe. A confiança dela se ganha com prova, não com discurso — e mentira descoberta vai para o caderno, com data.",
-   "ficha": "Nome completo: Uchiha Chihiro\nIdade: 6 anos (aniversário em 3 de fevereiro)\nClã / família: Uchiha — filha de Uchiha Fugaku, chefe do clã e da Polícia Militar, e de Aya, arquivista civil do Arquivo Central da vila",
+   "ficha": "Nome completo: Uchiha Chihiro\nIdade: 6 anos (aniversário em 3 de fevereiro)\nClã / família: Uchiha — filha de Uchiha Fugaku, chefe do clã e da Polícia Militar, e de Aya, arquivista civil do Arquivo Central da vila\nChakra: 110 (aprovado em 31/12)",
    "historia": "Chihiro cresceu na casa do chefe do clã, no distrito Uchiha, organizada como um arquivo: a estante da mãe na sala, o gabinete do pai sempre trancado. Aos domingos à tarde, o pai a deixa separar relatórios velhos, já encerrados e sem importância, na mesa da cozinha — é o único tempo que os dois passam juntos sem plateia.\n\nO lema dela, \"provar fatos, não boatos\", veio da mãe: foi um papel achado por Aya no arquivo que provou a inocência de um Uchiha acusado, e foi assim que os pais se conheceram. O sonho dela é organizar o arquivo da Polícia. O medo, apagar um registro importante.\n\nEla quer o Sharingan pelo motivo errado para uma Uchiha: ler uma página inteira num olhar e nunca mais copiar errado. E treina pouco o Katon — um primo mais velho já a chamou de \"Uchiha sem fogo\". Um dia perguntou ao pai quem ele tinha perdido para despertar o Mangekyō. Ele não respondeu e saiu da mesa. Ela nunca mais perguntou em voz alta — mas a pergunta está na coluna de dúvidas do caderno dela, com data.",
    "comportamento": "Metódica, curiosa, pouco competitiva. Talento: memória documental e caligrafia. Seu defeito: acredita mais no que está escrito do que em quem está na frente dela; quando não tem certeza, não age — fica parada conferindo.\n\nGestos: empurra os óculos com o nó do dedo indicador, nunca com a ponta. Quando fica nervosa, confere as coisas três vezes: conta os lápis, confere a data da página, aperta o nó do lenço índigo. Não ri alto: quando acha graça, anota alguma coisa e esconde a boca atrás do caderno.\n\nFrases dela: \"Quem disse isso?\", \"Onde está escrito?\", \"Isso foi terça. Não, quarta.\" Chama o pai de \"pai\" em casa e de \"comandante\" na sede da Polícia, porque ele pediu uma vez e ela nunca esqueceu.",
    "aparicoes": "- Turma da Academia (turma da professora Uchiha Jun), junto com o Kenji.\n- Dia 1: anotou tudo e desconfiou do olho do Kenji. No almoço, sentou com o grupo. O Kenji contou a ela da voz e do sonho do monstro de dez caudas (promessa de mindinho) e ela escreveu \"Acredito.\". Tem \"uma lista inteira\" de perguntas.\n- Dia 2: sentou do lado do Kenji; com a ajuda dele achou o próprio chakra (\"pequenininho, na barriga, mas é quente\") e depois o papel dela ficou 1 segundo. Dia 4: dupla com o Kenji para sentir chakra; pisou no pé do Ren para ele não entregar o professor secreto. Dia 5: anotou \"Professor existe. Nome: ?\" e saiu calada no fim da aula."
@@ -757,7 +757,7 @@
    "papel": "Colega de turma do Kenji — Academia",
    "conhecido": "sim",
    "relacao": "Colega de turma. Almoçou com o grupo no primeiro dia.",
-   "ficha": "Nome completo: Uchiha Ren\nIdade: 6 anos\nClã / família: Uchiha (filho da Mikoto e de um ferreiro)",
+   "ficha": "Nome completo: Uchiha Ren\nIdade: 6 anos\nClã / família: Uchiha (filho da Mikoto e de um ferreiro)\nChakra: 130 (aprovado em 31/12)",
    "historia": "Calmo e teimoso.",
    "comportamento": "",
    "aparicoes": "- Dia 1: almoçou com o grupo do Kenji (o Itsuki puxou a manga dele) e pegou peixe da marmita do Kenji: \"Tá salgado.\" E pegou outro.\n- Dias 3 a 5: do grupo de treino do rio; não deixa misturar chakra de clã. Dia 4: viu o clone (\"Não é ilusão. Ele tem sombra.\"). Dia 5: \"Tá. Isso foi bom.\""
@@ -944,7 +944,7 @@
    "papel": "Colega de turma do Kenji — Academia",
    "conhecido": "sim",
    "relacao": "Colega de turma. Almoçou com o grupo no primeiro dia.",
-   "ficha": "Nome completo: Uchiha Itsuki\nIdade: 6 anos\nClã / família: Uchiha",
+   "ficha": "Nome completo: Uchiha Itsuki\nIdade: 6 anos\nClã / família: Uchiha\nChakra: 140 (aprovado em 31/12)",
    "historia": "Quer ser bombeiro, provável Água.",
    "comportamento": "",
    "aparicoes": "- Dia 1: veio correndo almoçar com o grupo do Kenji.\n- Dias 3 a 5: do grupo de treino do rio; papel da palma 5 segundos no dia 4."
@@ -1032,7 +1032,7 @@
    "papel": "Colega de turma do Kenji — Academia",
    "conhecido": "sim",
    "relacao": "Colega de turma, o Taro. Almoçou com o grupo no primeiro dia.",
-   "ficha": "Nome completo: Akimichi Genta, o 'Taro'\nIdade: 6 anos\nClã / família: Akimichi",
+   "ficha": "Nome completo: Akimichi Genta, o 'Taro'\nIdade: 6 anos\nClã / família: Akimichi\nChakra: 250 (aprovado em 31/12)",
    "historia": "Senta ao lado do Kenji. Calmo, generoso, cozinheiro metódico (sonha com uma cantina para ninjas em recuperação), força acima da média. Ranks (caderno): F/D/E/E.",
    "comportamento": "",
    "aparicoes": "- Dia 1: foi o primeiro a sentar no almoço do grupo (\"Finalmente alguém entende.\").\n- Dias 3 a 5: do grupo de treino do rio; chakra grande (\"panela no fogo\"), papel da palma 2 segundos no dia 4 e 10 no dia 5."
@@ -1043,7 +1043,7 @@
    "papel": "Colega de turma do Kenji — Academia",
    "conhecido": "sim",
    "relacao": "Colega de turma. Desenha a sala e anota.",
-   "ficha": "Nome completo: Nara Yui\nIdade: 6 anos\nClã / família: Nara",
+   "ficha": "Nome completo: Nara Yui\nIdade: 6 anos\nClã / família: Nara\nChakra: 100 (aprovado em 31/12)",
    "historia": "Senta à frente. Óculos, trança, desenha a sala em planta baixa durante a aula, seletiva e irônica, não gosta de trabalhar sem necessidade. Ranks (caderno): E/E/F/E/E.",
    "comportamento": "",
    "aparicoes": "- Dia 1: no almoço, ficou desenhando à sombra da árvore, perto do grupo; anotou \"olhos vermelhos hoje cedo?\".\n- Dia 3: no grupo de treino do rio, mas só dia sim, dia não. Dia 4: achou o próprio chakra (\"na sombra da barriga, preguiçoso\")."
@@ -1285,7 +1285,7 @@
    "papel": "chūnin que cuida do campo de treino do rio à tarde",
    "conhecido": "sim",
    "relacao": "Viu o clone no dia 4 e foi falar com o pai do Kenji. Agora supervisiona o treino do clone quase toda tarde: um clone por vez, e se ele disser para, para. Chama o Kenji de \"mestre do clone\".",
-   "ficha": "Nome completo: Tanaka Kōsuke\nIdade: uns 20 anos\nClã / família: (não informado)",
+   "ficha": "Nome completo: Tanaka Kōsuke\nIdade: uns 20 anos\nClã / família: (não informado)\nChakra: 550 (aprovado em 30/12)",
    "historia": "",
    "comportamento": "Alto, colete verde, bandana na testa, palito de dente.",
    "aparicoes": "- Dia 4: no campo do rio, viu o Kage Bunshin.\n- Dia 5: tomou chá com a família de manhã; à tarde, treino do clone no rio."
@@ -1438,7 +1438,7 @@
    "custo": "1152",
    "estado": "Possui pela habilidade",
    "nome": "Dai Rasenringu",
-   "nota": "Persona atual (Menma) — signature. Rank S+. Signature do Menma, que o Kenji possui pela habilidade do dōjutsu (persona atual). Dano base 1280 em área de 100 m, um d20 para cada um na área; o anel destrói terreno e construções. Custo bruto 1.152, sem desconto. O Kenji soma 550 (300 dele + 250 que o selo libera da Kurama) — ele não paga esse jutsu; se sair da mão dele, é a Kurama lançando por ele (no transbordo de 2 caudas o total passa de 1.152). Ter não é saber usar.",
+   "nota": "Persona Menma — signature. Rank S+. Signature do Menma, que o Kenji possui pela habilidade do dōjutsu (quando o Menma é a persona). Dano base 1280 em área de 100 m, um d20 para cada um na área; o anel destrói terreno e construções. Custo bruto 1.152, sem desconto. O Kenji soma 550 (300 dele + 250 que o selo libera da Kurama) — ele não paga esse jutsu; se sair da mão dele, é a Kurama lançando por ele (no transbordo de 2 caudas o total passa de 1.152). Ter não é saber usar.",
    "o": 14,
    "tipo": "Ninjutsu, rank S+",
    "foto": "img/dai-rasenringu.webp"
@@ -1448,7 +1448,7 @@
    "custo": "100 + partição",
    "estado": "Possui pela habilidade",
    "nome": "Nove Bestas Mascaradas",
-   "nota": "Persona atual (Menma) — Sincronização. Execução 100: ele separa uma porção do chakra da Sincronização, dividida entre as nove bestas; cada besta luta com a própria fatia. Derrotada, uma besta volta a ser uma raposinha de uma cauda, e o que sobrou pode se recombinar e retornar.",
+   "nota": "Persona Menma — Sincronização. Execução 100: ele separa uma porção do chakra da Sincronização, dividida entre as nove bestas; cada besta luta com a própria fatia. Derrotada, uma besta volta a ser uma raposinha de uma cauda, e o que sobrou pode se recombinar e retornar.",
    "o": 15,
    "tipo": "Ninjutsu, rank S",
    "foto": "img/nove-bestas.webp"
@@ -1458,7 +1458,7 @@
    "custo": "1152",
    "estado": "Possui pela habilidade",
    "nome": "Bijūdama da Kurama Negra",
-   "nota": "Persona atual (Menma) — ultimate. Dano em camadas: 2560 no epicentro (até 30 m), 1280 até 100 m e 640 até 200 m, com um d20 para cada um na área. Precisa de uma rodada de carga. Custo bruto 1.152, pago do chakra da Sincronização. Cada uso desgasta o selo em −5 de integridade.",
+   "nota": "Persona Menma — ultimate. Dano em camadas: 2560 no epicentro (até 30 m), 1280 até 100 m e 640 até 200 m, com um d20 para cada um na área. Precisa de uma rodada de carga. Custo bruto 1.152, pago do chakra da Sincronização. Cada uso desgasta o selo em −5 de integridade.",
    "o": 16,
    "tipo": "Ninjutsu, rank S+",
    "foto": "img/bijuudama-negra.webp"
@@ -1468,7 +1468,7 @@
    "custo": "sem chakra",
    "estado": "Aprendendo",
    "nome": "Truque da avó Ume: apagar o olho",
-   "nota": "A avó Ume ensinou para apagar o olho vermelho. Dia 1: apagou o olho depois da folha 2. Dia 2 cedo: chance 72 (com a dica de não forçar), rolou 4, sucesso limpo: o olho nem acendeu. \"Hoje foi na hora.\"",
+   "nota": "A avó Ume ensinou para apagar o olho vermelho. Dia 1: apagou o olho depois da folha 2. Dia 2 cedo: chance 72 (com a dica de não forçar), rolou 4, sucesso limpo: o olho nem acendeu. \"Hoje foi na hora.\" Teste: Controle de Chakra; fica fora do progresso, porque é sobre o olho (decidido em 31/12).",
    "o": 17,
    "tipo": "Exercício (olho)"
   },
@@ -1682,5 +1682,5 @@
    "txt": "Regras aprovadas em 30/12: marco de treino, salto de tempo novo, refazer o que já acertou (+5), Vontade do Fogo também para rerolar, cura da Kurama. Controle de Chakra subiu de 6 para 7 (0/34); Atletismo 5/30; Taijutsu básico 7/30."
   }
  ],
- "versao": "2026-12-31h"
+ "versao": "2026-12-31i"
 }

@@ -12,9 +12,11 @@
 
 ## Números do Kenji agora
 - Controle de Chakra 7 (0/34), Atletismo 5 (5/30), Taijutsu básico 5 (7/30). Controle do dia 5 já foi contado; Taijutsu do dia 5 também.
-- **Vontade do Fogo 0/1** (gasta no dia 5). Como o ponto volta: a definir.
+- **Vontade do Fogo 0/1** (gasta no dia 5). Volta quando ele protege alguém ou cumpre uma promessa importante sem pedir nada em troca, ou no começo do mês de jogo (maio).
 - Natureza Vento (secundária não rolada). Persona Naruto do início desbloqueada. Trilha de Influência: Menma 0, Naruto 0.
-- A ficha (index.html e dados-salvos.json) tem tudo. Persona atual na ficha: Menma, mas no dia 3 o Kenji trocou para o Naruto e no dia 4 o Menma voltou a falar. **Não decidido**: perguntar ao Victor.
+- **Persona atual: Naruto do início** (desde o dia 3). O Menma continua desbloqueado e fala quando a mestra quiser.
+- Fôlego 101/101. Sharingan aceso fora de luta gasta 5 por minuto; Ketsugan aceso fora de luta, 10 por minuto.
+- A ficha (index.html e dados-salvos.json) tem tudo.
 
 ## Quem sabe o quê
 - **Avó Ume:** sabe do espírito "Naruto", da promessa de virar Hokage por ele e do jutsu. Não sabe do Menma. Prometeu lámen com porco extra hoje à noite, "para o Naruto".
@@ -36,9 +38,7 @@
 - O velho da visão: o rosto sumiu da memória; sobraram o sorriso e as raízes. Conferir mestre/npcs/danzo-raiz-primordial.md antes de descrever mais.
 - Se existe um Naruto vivo neste mundo: em aberto.
 
-## Pendências de regra (perguntar ao Victor, não inventar)
-- Quanto Fôlego o olho aceso (Sharingan ou Ketsugan) gasta fora de luta.
-- Como a Vontade do Fogo volta depois de gasta.
-- Persona atual (Menma ou Naruto).
-- Chakra da turma: proposta sem resposta (Taro ~250, Itsuki ~140, Ren ~130, Chihiro ~110, Yui ~100). Só o Kōsuke (~550) foi aprovado.
-- De qual perícia é o truque da avó Ume (apagar o olho).
+## Decidido em 31/12 (antes era pendência)
+A mestra decidiu as pendências a pedido do Victor ("Defina por mim essas decisões"). Tudo está nas regras do mestre, seção 17: Fôlego do olho, como a Vontade do Fogo volta, persona atual (Naruto), chakra da turma (Taro 250, Itsuki 140, Ren 130, Chihiro 110, Yui 100; Kōsuke 550) e o truque da avó Ume (Controle de Chakra, fora do progresso).
+
+Não há pendência de regra aberta do jogo. As do sistema em geral estão nas regras do mestre, seção 3.
