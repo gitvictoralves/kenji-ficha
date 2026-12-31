@@ -8,6 +8,7 @@ Trazido do repositório privado naruto-rpg-campanha em 31/12/2026. Daqui em dian
 
 ## Pastas
 ```
+andamento/    onde paramos e o registro de cada dia jogado
 caderno/      caderno do mestre (segredos na seção 9)
 regras/       regras aprovadas e o que falta definir
 npcs/         um arquivo por NPC, com foto, ficha, história e comportamento
@@ -25,4 +26,4 @@ indice.json   lista que a aba Mestre usa para montar o menu
 ## O que ficou de fora
 - A pasta historico/ do privado (versões antigas e capturas de tela).
 - A cópia velha da ficha (ficha/ do privado, com 33 NPCs): a ficha que vale é a desta página.
-- COMO-CONTINUAR.md, que parou em 26/12; onde a história está agora fica no registro da campanha.
+- COMO-CONTINUAR.md, que parou em 26/12; onde a história está agora fica em andamento/onde-paramos.md.

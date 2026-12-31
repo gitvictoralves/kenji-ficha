@@ -11,6 +11,35 @@
    ]
   },
   {
+   "grupo": "Andamento da campanha",
+   "itens": [
+    {
+     "arq": "andamento/onde-paramos.md",
+     "titulo": "Onde paramos (leia primeiro)"
+    },
+    {
+     "arq": "andamento/dia-01.md",
+     "titulo": "Dia 1 — 2 de abril"
+    },
+    {
+     "arq": "andamento/dia-02.md",
+     "titulo": "Dia 2 — 3 de abril"
+    },
+    {
+     "arq": "andamento/dia-03.md",
+     "titulo": "Dia 3 — 4 de abril"
+    },
+    {
+     "arq": "andamento/dia-04.md",
+     "titulo": "Dia 4 — 5 de abril"
+    },
+    {
+     "arq": "andamento/dia-05.md",
+     "titulo": "Dia 5 — 6 de abril"
+    }
+   ]
+  },
+  {
    "grupo": "Caderno do mestre",
    "itens": [
     {
