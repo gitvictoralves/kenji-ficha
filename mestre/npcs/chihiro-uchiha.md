@@ -6,7 +6,7 @@
 
 - **Nome completo:** Uchiha Chihiro
 - **Idade:** 6 anos (aniversário em 3 de fevereiro)
-- **Clã / família:** Uchiha — filha única de Uchiha Fugaku, chefe do clã e da Polícia Militar, e de Aya, arquivista civil do Arquivo Central da vila **[A CONFERIR com o Victor, 31/12: em 28/12 ele liberou um irmão mais velho que ela quase citou em cena, e a ficha pública diz "filha"; este arquivo e o caderno ainda dizem "filha única".]**
+- **Clã / família:** Uchiha — filha de Uchiha Fugaku, chefe do clã e da Polícia Militar, e de Aya, arquivista civil do Arquivo Central da vila; tem um irmão mais velho (liberado pelo Victor em 28/12; nome a definir)
 - **Ocupação / papel na história:** estudante da Academia, na turma da professora Uchiha Jun, junto com o Kenji. É a menina que pergunta: coleciona contradições e confia mais num papel conferido do que numa pessoa falando.
 - **Relação com o Kenji:** colega de turma. Para ela, o Kenji não é um rival: ele é "a outra versão" da fundação da vila, e a avó dele, Ume, é a fonte primária mais valiosa que existe. A confiança dela se ganha com prova, não com discurso — e mentira descoberta vai para o caderno, com data.
 

@@ -189,7 +189,7 @@ Pedido do Victor: terminar o sistema da Kurama usando só o que tem base no mang
 | Peça do beta | Base oficial | Proposta |
 |---|---|---|
 | Reserva calma 250 que transborda sem ele saber | Naruto usa o chakra da raposa sem saber na luta com o Haku (mangá, arco da Terra das Ondas) | Fica como está (já na ficha) |
-| Regeneração (1%/h acordado, 3%/h dormindo, +1 Vida/rodada vazando) | Jinchūriki da Kurama sara rápido (mangá, várias lutas do Naruto; página Version 1 cita a forma inicial) | Fica; entra na ficha como botão de descanso e +1/rodada no manto. **Ver 6.5: regra de cura aprovada em 30/12/2026; os números de 1%/h e 3%/h precisam ser acertados com ela.** |
+| Cura (fora de luta: Vida em dobro e machucado leve some em horas; em luta: só quando o chakra dela vaza, gatilho 3+, com o risco do vazamento, +1 Vida/rodada vazando) | Jinchūriki da Kurama sara rápido (mangá, várias lutas do Naruto; página Version 1 cita a forma inicial) | Trocada em 31/12 pela cura de 6.5 (Victor: "Troca pela nova"), no lugar da regeneração antiga de 1%/h acordado e 3%/h dormindo; na ficha: descanso em dobro e +1/rodada no manto |
 | Sentir emoção negativa (instinto aos 6, teste 50 + Empatia − 30/45) | A Kurama sente ódio e malícia; Naruto ganha isso com o chakra dela (mangá, arco da guerra) | Fica |
 | Gatilho 0-5 e teste de calma | O manto vem com raiva crescente e selo fraco (página Version 1) | Fica (já na ficha) |
 | Relação −5 a +5, mudando só por marco de história | Kurama começa hostil e vira parceira só depois de laço real (mangá cap. 616-617 e arco da guerra) | Fica, começa em −2 (pendência sua) |
@@ -223,7 +223,7 @@ Feito em 26/12: integridade 90 (reserva acessível 250); medidor de gatilho de 0
 - Fora de luta: o Kenji recupera Vida em dobro, e machucado leve some em horas.
 - Em luta: ela não cura sozinha. Só cura quando o chakra dela vaza (gatilho 3 ou mais), com o risco do vazamento.
 - Na ficha pública: o "1 dia de descanso" dá o dobro da Vida, com o texto da regra na aba Kurama.
-- A conferir com o Victor: a linha de regeneração da tabela 6.1 (1%/h acordado, 3%/h dormindo) é anterior a esta regra.
+- Substitui a regeneração antiga da tabela 6.1 (1%/h acordado, 3%/h dormindo): Victor, 31/12/2026, "Troca pela nova".
 
 ## 7. Clãs e kekkei genkai só com base oficial (proposta da Helena, aprovada pelo Victor em 26/12/2026: "Pode colocar")
 
