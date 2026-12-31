@@ -12,6 +12,7 @@ andamento/    onde paramos e o registro de cada dia jogado
 caderno/      caderno do mestre (segredos na seção 9)
 regras/       regras aprovadas e o que falta definir
 npcs/         um arquivo por NPC, com foto, ficha, história e comportamento
+vilas/        gente do mundo em camadas (Konoha do dia a dia, clãs), com nota de importância
 propostas/    histórias aprofundadas da Chihiro, Jun, Fū, Taro e Yui
 cenas/        prólogo (Minato e Hiruzen leem as matrículas)
 dojutsu/      Ketsugan do Eco Futuro e Sharingan v3
