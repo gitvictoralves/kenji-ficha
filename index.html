@@ -440,7 +440,7 @@ nav a{padding:10px 12px}
 
 /* NPCs */.npc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.npc-tab{padding:8px 14px;border-radius:999px;border:1px solid #d4a017}.npc-tab{background:transparent;color:inherit;font:inherit;cursor:pointer}.npc-tab[aria-selected="true"]{background:#d4a017;color:#1c1a12;font-weight:700}#l-npcs{display:grid;gap:14px}@media(min-width:768px){#l-npcs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1100px){#l-npcs{grid-template-columns:repeat(3,minmax(0,1fr))}}.npc-card{background:rgba(255,255,255,.04);border:1px solid rgba(212,160,23,.35)}.npc-card{border-radius:14px;overflow:hidden;cursor:pointer}.npc-foto{width:100%;height:180px;object-fit:cover;display:block}.npc-inicial{height:180px;display:flex;align-items:center;justify-content:center}.npc-inicial{font-size:64px;font-weight:700;color:#d4a017}.npc-inicial{background:linear-gradient(135deg,rgba(212,160,23,.25),rgba(139,92,246,.25))}.npc-corpo{padding:12px 14px 14px}.npc-nome{font-size:1.15rem;font-weight:700;margin:0 0 2px}.npc-papel{margin:0;color:#cbbd9a}.npc-rel{margin:8px 0 0;color:#d4a017;font-weight:600}.npc-detalhe-foto{width:100%;max-height:340px;object-fit:cover;display:block}.npc-detalhe-foto{border-radius:14px 14px 0 0}.npc-voltar{margin:0 0 12px}.npc-sec h3{color:#d4a017;margin:18px 0 6px}.npc-sec p{white-space:pre-line;margin:0 0 8px}.npc-ficha div{padding:4px 0;border-bottom:1px solid rgba(255,255,255,.08)}</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
-<link rel="stylesheet" href="redesign.css"></head>
+<link rel="stylesheet" href="redesign.css?v=2026-12-31h"></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <symbol id="ic-scroll" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="16" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="3" y="2.5" width="18" height="3.5" rx="1.75" fill="currentColor"/><rect x="3" y="18" width="18" height="3.5" rx="1.75" fill="currentColor"/><path d="M8.5 10h7M8.5 13.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
@@ -1446,5 +1446,5 @@ $("m-abrir").addEventListener("click",function(){if(dlg.showModal)dlg.showModal(
 $("m-nao").addEventListener("click",function(){dlg.close()});
 $("m-sim").addEventListener("click",function(){dlg.close();mostrar()});
 $("m-fechar").addEventListener("click",esconder);
-})();</script><script src="redesign.js" defer></script></body>
+})();</script><script src="redesign.js?v=2026-12-31h" defer></script></body>
 </html>
