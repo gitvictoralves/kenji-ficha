@@ -1,0 +1,384 @@
+{
+ "atualizado": "2026-12-31",
+ "grupos": [
+  {
+   "grupo": "Comece aqui",
+   "itens": [
+    {
+     "arq": "LEIAME.md",
+     "titulo": "Área do mestre (SPOILERS)"
+    }
+   ]
+  },
+  {
+   "grupo": "Caderno do mestre",
+   "itens": [
+    {
+     "arq": "caderno/caderno-de-mestre-SPOILERS.md",
+     "titulo": "Caderno de mestre — Naruto RPG Ultimate (campanha do Victor)"
+    }
+   ]
+  },
+  {
+   "grupo": "Regras",
+   "itens": [
+    {
+     "arq": "regras/regras-revisadas.md",
+     "titulo": "Regras revisadas e o que a ficha já faz sozinha"
+    }
+   ]
+  },
+  {
+   "grupo": "Propostas (histórias aprofundadas)",
+   "itens": [
+    {
+     "arq": "propostas/chihiro-uchiha-proposta-2026-12-26.md",
+     "titulo": "Uchiha Chihiro — história aprofundada (PROPOSTA para o Victor aprovar)"
+    },
+    {
+     "arq": "propostas/fu-yamanaka-proposta-2026-12-26.md",
+     "titulo": "Yamanaka Fū — história aprofundada (PROPOSTA para o Victor aprovar)"
+    },
+    {
+     "arq": "propostas/jun-uchiha-proposta-2026-12-26.md",
+     "titulo": "Uchiha Jun — história aprofundada (PROPOSTA para o Victor aprovar)"
+    },
+    {
+     "arq": "propostas/taro-akimichi-proposta-2026-12-27.md",
+     "titulo": "Akimichi Genta, \"Taro\" — história aprofundada (PROPOSTA para o Victor aprovar)"
+    },
+    {
+     "arq": "propostas/yui-nara-proposta-2026-12-27.md",
+     "titulo": "Nara Yui — história aprofundada (PROPOSTA para o Victor aprovar)"
+    }
+   ]
+  },
+  {
+   "grupo": "Cenas",
+   "itens": [
+    {
+     "arq": "cenas/README.md",
+     "titulo": "Cenas escritas (só para a mestre)"
+    },
+    {
+     "arq": "cenas/prologo-matriculas.md",
+     "titulo": "Prólogo — Minato e Hiruzen leem as matrículas"
+    }
+   ]
+  },
+  {
+   "grupo": "NPCs",
+   "itens": [
+    {
+     "arq": "npcs/README.md",
+     "titulo": "NPCs — Campanha Naruto Ultimate (Senju Kenji)"
+    },
+    {
+     "arq": "npcs/akatsuki-ultimate.md",
+     "titulo": "Akatsuki — registro da organização"
+    },
+    {
+     "arq": "npcs/anko-mitarashi.md",
+     "titulo": "Anko Mitarashi"
+    },
+    {
+     "arq": "npcs/aoba-yamashiro.md",
+     "titulo": "Aoba Yamashiro"
+    },
+    {
+     "arq": "npcs/asuma-sarutobi.md",
+     "titulo": "Asuma Sarutobi"
+    },
+    {
+     "arq": "npcs/bandidos-modelos.md",
+     "titulo": "Bandidos — modelos reutilizáveis"
+    },
+    {
+     "arq": "npcs/chihiro-uchiha.md",
+     "titulo": "Uchiha Chihiro"
+    },
+    {
+     "arq": "npcs/chinoike-akane.md",
+     "titulo": "Chinoike Akane — a lua vermelha"
+    },
+    {
+     "arq": "npcs/danzo-raiz-primordial.md",
+     "titulo": "Danzō Shimura — Modo Raiz Primordial"
+    },
+    {
+     "arq": "npcs/danzo-shimura.md",
+     "titulo": "Danzō Shimura"
+    },
+    {
+     "arq": "npcs/deidara-ultimate.md",
+     "titulo": "Deidara"
+    },
+    {
+     "arq": "npcs/ebisu.md",
+     "titulo": "Ebisu"
+    },
+    {
+     "arq": "npcs/fugaku-uchiha.md",
+     "titulo": "Fugaku Uchiha"
+    },
+    {
+     "arq": "npcs/genma-shiranui.md",
+     "titulo": "Genma Shiranui"
+    },
+    {
+     "arq": "npcs/haku-ultimate.md",
+     "titulo": "Haku"
+    },
+    {
+     "arq": "npcs/hashirama-senju.md",
+     "titulo": "Hashirama Senju"
+    },
+    {
+     "arq": "npcs/hayate-gekko.md",
+     "titulo": "Hayate Gekkō"
+    },
+    {
+     "arq": "npcs/hiashi-hyuga.md",
+     "titulo": "Hiashi Hyūga"
+    },
+    {
+     "arq": "npcs/hidan-ultimate.md",
+     "titulo": "Hidan Ultimate — o jovem cultista"
+    },
+    {
+     "arq": "npcs/hizashi-ultimate.md",
+     "titulo": "Hizashi Ultimate — o Punho Suave da casa secundária"
+    },
+    {
+     "arq": "npcs/hozuki-suiren.md",
+     "titulo": "Hōzuki Suiren — a lâmina de água"
+    },
+    {
+     "arq": "npcs/ibiki-morino.md",
+     "titulo": "Ibiki Morino"
+    },
+    {
+     "arq": "npcs/jiraiya-ultimate.md",
+     "titulo": "Jiraiya"
+    },
+    {
+     "arq": "npcs/jugo-ultimate.md",
+     "titulo": "Jūgo"
+    },
+    {
+     "arq": "npcs/kaguya-ran.md",
+     "titulo": "Kaguya Ran — a dança de guerra"
+    },
+    {
+     "arq": "npcs/kaguya-ultimate.md",
+     "titulo": "Kaguya Ōtsutsuki — Ultimate"
+    },
+    {
+     "arq": "npcs/kakashi-ultimate.md",
+     "titulo": "Kakashi Ultimate — leitura, cópia, assassinato"
+    },
+    {
+     "arq": "npcs/kakuzu-ultimate.md",
+     "titulo": "Kakuzu Ultimate"
+    },
+    {
+     "arq": "npcs/kisame-ultimate.md",
+     "titulo": "Kisame Ultimate"
+    },
+    {
+     "arq": "npcs/konan-ultimate.md",
+     "titulo": "Konan Ultimate — o anjo da Chuva"
+    },
+    {
+     "arq": "npcs/kotetsu-e-izumo.md",
+     "titulo": "Kotetsu Hagane e Izumo Kamizuki"
+    },
+    {
+     "arq": "npcs/kurenai-yuhi.md",
+     "titulo": "Kurenai Yūhi"
+    },
+    {
+     "arq": "npcs/madara-atual.md",
+     "titulo": "Madara Uchiha (atual)"
+    },
+    {
+     "arq": "npcs/madara-uchiha.md",
+     "titulo": "Madara Uchiha"
+    },
+    {
+     "arq": "npcs/mei-terumi-ultimate.md",
+     "titulo": "Mei Terumi Ultimate — a Mizukage jovem"
+    },
+    {
+     "arq": "npcs/menma.md",
+     "titulo": "Menma"
+    },
+    {
+     "arq": "npcs/might-guy-ultimate.md",
+     "titulo": "Might Guy Ultimate — além do Oitavo Portão"
+    },
+    {
+     "arq": "npcs/mikoto-ultimate.md",
+     "titulo": "Mikoto Ultimate — a mãe do Ren"
+    },
+    {
+     "arq": "npcs/nagato-ultimate.md",
+     "titulo": "Nagato"
+    },
+    {
+     "arq": "npcs/onoki-ultimate.md",
+     "titulo": "Ōnoki Ultimate — o Tsuchikage, o único velho na mesa"
+    },
+    {
+     "arq": "npcs/orochimaru-ultimate.md",
+     "titulo": "Orochimaru"
+    },
+    {
+     "arq": "npcs/raido-namiashi.md",
+     "titulo": "Raidō Namiashi"
+    },
+    {
+     "arq": "npcs/raikage-a-ultimate.md",
+     "titulo": "A Ultimate — o Raikage no auge"
+    },
+    {
+     "arq": "npcs/ren-shoryu.md",
+     "titulo": "Ren Shōryū"
+    },
+    {
+     "arq": "npcs/rin-ultimate.md",
+     "titulo": "Rin Ultimate — a médica que viveu"
+    },
+    {
+     "arq": "npcs/sarutobi-kaede.md",
+     "titulo": "Sarutobi Kaede"
+    },
+    {
+     "arq": "npcs/sasori-kazekage-ultimate.md",
+     "titulo": "Sasori — o Kazekage Eterno"
+    },
+    {
+     "arq": "npcs/shisui-uchiha.md",
+     "titulo": "Shisui Uchiha"
+    },
+    {
+     "arq": "npcs/shizune.md",
+     "titulo": "Shizune"
+    },
+    {
+     "arq": "npcs/tobirama-senju.md",
+     "titulo": "Tobirama Senju"
+    },
+    {
+     "arq": "npcs/toneri-desta-linha.md",
+     "titulo": "Toneri Ōtsutsuki — desta linha"
+    },
+    {
+     "arq": "npcs/toneri-otsutsuki.md",
+     "titulo": "Toneri Ōtsutsuki"
+    },
+    {
+     "arq": "npcs/tsunade.md",
+     "titulo": "Tsunade"
+    },
+    {
+     "arq": "npcs/uzumaki-kaen.md",
+     "titulo": "Uzumaki Kaen"
+    },
+    {
+     "arq": "npcs/yamanaka-fu.md",
+     "titulo": "Yamanaka Fū"
+    },
+    {
+     "arq": "npcs/yamato.md",
+     "titulo": "Yamato"
+    },
+    {
+     "arq": "npcs/yugao-ultimate.md",
+     "titulo": "Yūgao Ultimate — a Dança da Lua Crescente"
+    },
+    {
+     "arq": "npcs/yuki-shimo.md",
+     "titulo": "Yuki Shimo — o espelho da Névoa"
+    },
+    {
+     "arq": "npcs/zabuza-ultimate.md",
+     "titulo": "Momochi Zabuza"
+    },
+    {
+     "arq": "npcs/zetsu.md",
+     "titulo": "Zetsu"
+    },
+    {
+     "arq": "npcs/modelo-npc.md",
+     "titulo": "Nome do NPC"
+    }
+   ]
+  },
+  {
+   "grupo": "Dōjutsu",
+   "itens": [
+    {
+     "arq": "dojutsu/README.md",
+     "titulo": "O dōjutsu do Kenji"
+    },
+    {
+     "arq": "dojutsu/ketsugan-do-eco-futuro.md",
+     "titulo": "Ketsugan do Eco Futuro — o dōjutsu do Kenji"
+    },
+    {
+     "arq": "dojutsu/sharingan-v3.md",
+     "titulo": "Sharingan v3 — escala d100"
+    }
+   ]
+  },
+  {
+   "grupo": "Jutsus",
+   "itens": [
+    {
+     "arq": "jutsus/README.md",
+     "titulo": "Jutsus do Kenji"
+    },
+    {
+     "arq": "jutsus/dai-rasenringu.md",
+     "titulo": "Dai Rasenringu (Grande Anel Espiral)"
+    }
+   ]
+  },
+  {
+   "grupo": "Turma",
+   "itens": [
+    {
+     "arq": "turma/equipes-senseis.md",
+     "titulo": "Equipes e senseis — turma dos 43"
+    }
+   ]
+  },
+  {
+   "grupo": "Artes",
+   "itens": [
+    {
+     "arq": "artes/prompts/pedido-de-imagem-kenji.md",
+     "titulo": "Pedido de imagem: Senju Kenji (para colar numa ferramenta de imagem)"
+    }
+   ]
+  },
+  {
+   "grupo": "Para uma nova IA",
+   "itens": [
+    {
+     "arq": "para-ia/PROMPT-NOVA-IA.md",
+     "titulo": "Prompt para passar a campanha a uma nova IA"
+    },
+    {
+     "arq": "para-ia/skills/mestre-naruto-ultimate/SKILL.md",
+     "titulo": "Skill: mestre-naruto-ultimate"
+    },
+    {
+     "arq": "para-ia/skills/narracao-naruto/SKILL.md",
+     "titulo": "Skill: narracao-naruto"
+    }
+   ]
+  }
+ ]
+}

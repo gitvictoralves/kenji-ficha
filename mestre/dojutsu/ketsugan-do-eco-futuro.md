@@ -1,0 +1,72 @@
+# Ketsugan do Eco Futuro — o dōjutsu do Kenji
+
+![O Ketsugan do Eco Futuro desperto](ketsugan-eco-futuro.webp)
+
+_Os olhos dourados do Kenji com o dōjutsu desperto (arte feita pela Alice a partir dos retratos oficiais dele, 2026-12-26)._
+
+## O que é
+
+O **Ketsugan do Eco Futuro** é o dōjutsu do Senju Kenji. É uma criação desta campanha — não existe no cânone de Naruto. O nome e a base estão registrados nas regras (§6.3) e no caderno do mestre (§9).
+
+Segundo a proposta registrada no caderno: é sangue Ōtsutsuki diluído, que reage a chakra de escala divina e mostra **ecos incompletos de futuros catastróficos** ligados às Dez Caudas e aos Ōtsutsuki, com custo físico alto. Não é profecia fixa nem leitura de combate.
+
+**Estado disso:** é proposta, não regra fechada — nas regras consta que ainda não foi montada mecânica para ele.
+
+## Aparência desperta
+
+Quando acorda pelo chakra da Kurama: **olhos dourados brilhantes, com pupila vertical** (registrado no caderno, §9).
+
+## A habilidade de cópia
+
+Pelo dōjutsu, o Kenji **copia as habilidades de quem o acompanha** e ganha a signature dessa "persona" enquanto ela estiver o acompanhando (definido pelo Victor em 2026-12-26).
+
+- **Persona atual:** Menma
+- **Signature que ele possui por isso:** [Dai Rasenringu](../jutsus/dai-rasenringu.md) — ver a área de jutsus dele.
+
+Ter a signature não é saber usá-la.
+
+**O que as personas são:** elas **não são as pessoas de verdade** — são **ecos** delas, gravados nos locais de conexão. Um eco **não envelhece nem muda**: é sempre a versão daquele momento. O eco do Naruto do início é para sempre o menino do balanço, nunca o Naruto adulto (afirmado pelo Victor em 2026-12-26).
+
+## Desbloquear novas personas — locais de conexão
+
+Novas personas não se desbloqueiam em qualquer lugar. Cada persona tem **locais de conexão**: lugares ligados ao coração e à história dela. Quando o Kenji **se aproxima** de um desses lugares, o **Ketsugan acende sozinho**, sem ele precisar se concentrar: é o aviso para o Kenji perceber que ali existe **a possibilidade de uma conexão** (correção do Victor em 2026-12-27). O Ketsugan o direciona para mais perto daquela persona e o **linka ao coração dela**: é assim que a persona é desbloqueada e passa a poder acompanhá-lo (definido pelo Victor em 2026-12-26).
+
+**Conectar o coração (Victor, 2026-12-27):** depois que o Ketsugan acende, o Kenji precisa **conectar o coração dele com o do eco**. Com alguns ecos isso é **automático**, porque o Kenji já tem uma conexão ou um coração próximo daquela pessoa. Com outros é **mais difícil**, porque o coração do Kenji não é parecido com o daquele eco; nesse caso ele pode fazer **testes para entender melhor a pessoa**. Como esses testes funcionam e quanto valem ainda não foi definido: decidir em cena.
+
+**Primeiro local registrado:**
+
+- **Naruto Uzumaki (início)** — o Naruto antes de sair como genin para a missão com o Kakashi, mas já tendo conseguido o Kage Bunshin no Jutsu. O local de conexão dele é **o balanço da Academia**: aquele em que o Naruto ficava triste, olhando os familiares e as crianças. É ao chegar perto desse lugar que o Ketsugan acende e o Kenji pode se linkar ao coração dele.
+
+  **Kit desse eco para o Kenji** (escolhido pelo Victor em 2026-12-26):
+  - Acompanhando (signature): **Kage Bunshin no Jutsu**.
+  - Em Sincronização: o **truque da Fūma Shuriken falsa** — um clone transformado na shuriken gigante que é arremessada, com a shuriken de verdade escondida na sombra dela (a técnica é o Kage Shuriken no Jutsu); e o **Sexy no Jutsu**.
+  - Ultimate: **Tajuu Kage Bunshin no Jutsu** (a versão em massa, a da noite do pergaminho contra o Mizuki).
+
+## A conexão não é fácil
+
+Um local pode guardar **mais de uma persona**, e nem toda conexão é simples. Além de ter um coração próximo, **certas personas impõem requisitos próprios** para o link se formar — definidos caso a caso. Quanto maior a persona, maior a dificuldade: o Kenji de hoje teria muita dificuldade com as mais pesadas (definido pelo Victor em 2026-12-26).
+
+- **Vale do Fim** — guarda a conexão com **Hashirama e Madara da batalha deles**: duas personas de peso máximo no mesmo lugar, e das mais difíceis para o Kenji atual.
+
+## Substituição de persona
+
+A persona que acompanha o Kenji **pode ser substituída** por outra já desbloqueada. Ao trocar, o link com a anterior se desfaz: **ela não pode mais falar com o Kenji**. Quem acompanha, fala com ele e empresta a signature é só a persona atual — se o Naruto do início entrar, o Menma sai e não fala mais com ele (definido pelo Victor em 2026-12-26).
+
+## Registro na ficha
+
+O dōjutsu **está registrado na ficha oficial do Kenji** desde 2026-12-26: a ficha ganhou uma seção "Dōjutsu" própria (nome, foto, nível 1, acesso somente com o chakra da Kurama, aparência desperta, habilidades e persona atual), e os jutsus das personas entraram na lista de jutsus dele com foto. Em cena, porém, os olhos dele seguem constando azuis para o mundo — inclusive como gancho aberto, "azuis sem explicação na família" (o pai tem olhos castanhos, a mãe, verdes).
+
+## Segredos
+
+Os segredos do mestre sobre o Ketsugan ficam no caderno do mestre (§9); esta página só reúne o que já está estabelecido.
+
+## Níveis e habilidades
+
+O Ketsugan tem **níveis**. No momento, o Kenji **só consegue acessá-lo com o chakra da Kurama** — e está no **nível 1** (definido pelo Victor em 2026-12-26).
+
+- **Nível 1 — Percepção de futuro:** ele percebe o futuro imediato a ponto de **prever os movimentos dos adversários**.
+- **Modo Sincronização:** o Kenji e a persona ativa **se juntam em um só**, recebendo **buffs que dependem de qual persona é** (definidos por persona, caso a caso). Em Sincronização, ele tem **acesso ao chakra completo da persona** e um **buff de atributos calculado sobre os atributos dela: no nível 1 do dōjutsu, +10% dos atributos da persona somados aos dele** (definido pelo Victor em 2026-12-26). Em Sincronização, ele também tem **acesso a mais jutsus da persona** — não só a signature — **incluindo a "ultimate" dela** (definido pelo Victor em 2026-12-26). Ex.: sincronizado com o Naruto do início, ele acessa também o **Sexy no Jutsu** e o truque da Fūma Shuriken falsa; a ultimate desse eco é o **Tajuu Kage Bunshin no Jutsu**.
+
+- **Regras da Sincronização** (definidas pelo Victor em 2026-12-27): trocar de persona **não custa nada**. A Sincronização, o contato de fato com o chakra da persona, pode ser usada **1 vez por dia** e, no início, dura **até 1 hora**. Ela acaba quando o **chakra da Sincronização zera** (o da persona, não o do Kenji), quando **passa 1 hora** ou se o **Kenji morrer**. O preço é a **influência do eco** sobre ele (no Menma, a Trilha de Influência de 0 a 10 que está na ficha).
+
+Níveis acima do 1 ainda não foram definidos.
