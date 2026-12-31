@@ -8,27 +8,29 @@ Status: **aprovada** = Victor aprovou; **em teste** = usada em cena, não fechad
 
 ## 1. Implementado na página (automático)
 
+**Tabela única de fórmulas** (pedido do Victor em 31/12/2026: "SIM, FAÇA"). Aqui fica só a fórmula, nunca o número do dia: o valor de hoje do Kenji é o que a ficha mostra, porque ela calcula sozinha a partir dos atributos e das proficiências. Os outros arquivos do mestre apontam para esta tabela em vez de repetir números.
+
 | Regra | Fórmula | Status | Onde na página |
 |---|---|---|---|
-| Vida máxima | 80 + 2 × Vigor + Estamina (Kenji 157) | aprovada | Ficha, barra Vida |
-| Chakra máximo (reserva própria) | Tabela por faixa do atributo de Chakra — Kenji: faixa D (26) → 300 | aprovada | Ficha, barra Chakra |
-| Fôlego máximo (REG-129) | 30 + 2 × Estamina + Agilidade (Kenji 101) | aprovada | Ficha, barra Fôlego |
+| Vida máxima | 80 + 2 × Vigor + Estamina | aprovada | Ficha, barra Vida |
+| Chakra máximo (reserva própria) | Tabela por faixa do atributo de Chakra (logo abaixo desta tabela) | aprovada | Ficha, barra Chakra |
+| Fôlego máximo (REG-129) | 30 + 2 × Estamina + Agilidade | aprovada | Ficha, barra Fôlego |
 | Rank de referência | F 1–9, E 10–19, D 20–34, C 35–49, B 50–64, A 65–79, S 80–92, S+ 93–100 | em discussão (faixas) | Carimbo de cada atributo |
 | Teto genético | (3 × Genética + 100) ÷ 4 | em discussão | Marca laranja na barra do atributo |
-| Ninjutsu, Genjutsu, Taijutsu, Velocidade | Fórmulas v3 (Nin 20,9; Gen 20,8; Tai 19,6; Vel 19,4) | em discussão | Derivados, com chave para voltar ao manual |
-| Desvio | (2 × Velocidade + Percepção) ÷ 3 (18,6) | em discussão | Derivados e Combate |
-| Bloqueio | (2 × Taijutsu + Vigor + Força) ÷ 4 (21,05) | em discussão | Derivados e Combate |
-| Pontos de Ação (REG-126) | 3 + piso(Velocidade ÷ 20), mínimo 3 (3) | aprovada | Derivados e Combate |
-| Iniciativa | Velocidade + Percepção ÷ 2 (27,9) | em discussão | Derivados |
-| Velocidade em km/h | 10 + Velocidade² ÷ 80 (14,7) com comparação | em teste | Ficha, cartão de velocidade |
-| Perícia | atributo base + proficiência; Liderança/Intimidação +10 pelo grupo | em teste | Tabela de perícias |
+| Ninjutsu, Genjutsu, Taijutsu, Velocidade | Fórmulas v3 (médias ponderadas dos atributos) | em discussão | Derivados, com chave para voltar ao manual |
+| Desvio | (2 × Velocidade + Percepção) ÷ 3 | em discussão | Derivados e Combate |
+| Bloqueio | (2 × Taijutsu + Vigor + Força) ÷ 4 | em discussão | Derivados e Combate |
+| Pontos de Ação (REG-126) | 3 + piso(Velocidade ÷ 20), mínimo 3 | aprovada | Derivados e Combate |
+| Iniciativa | Velocidade + Percepção ÷ 2 | em discussão | Derivados |
+| Velocidade em km/h | 10 + Velocidade² ÷ 80, com comparação | em teste | Ficha, cartão de velocidade |
+| Perícia | atributo base + proficiência (base de dois atributos = média deles); Liderança/Intimidação +10 pelo grupo | em teste | Tabela de perícias |
 | Teste geral d100 | 50 + Valor − Dificuldade, entre 5 e 95 | em teste | Dados, com seletor de atributo/perícia |
 | Dificuldades e modificadores | 10/20/30/40/50; ajuda +10, calma +5, pressa −10, olhos fechados −10, foco −5 | em discussão | Dados, botões |
 | Margem | sucesso por 30+ limpo; falha por 30+ complicação leve | em discussão | Resultado do teste |
 | Acerto | 50 + Precisão − Desvio/Bloqueio do alvo, entre 5 e 95 | aprovada | Combate, Atacar |
-| Precisão (REG-128) | derivado do tipo + proficiência até +15 (corpo a corpo 24,6) | aprovada | Combate |
+| Precisão (REG-128) | derivado do tipo + proficiência até +15 | aprovada | Combate |
 | Dano | base × d20 ÷ 10, para baixo, mínimo 1; d20 = 20 dobra (REG-125) | aprovada | Combate e Dados |
-| Dano corporal | 10 + Força ÷ 2 + Taijutsu ÷ 4 (24,9); soco fraco metade | aprovada | Combate |
+| Dano corporal | 10 + Força ÷ 2 + Taijutsu ÷ 4; soco fraco metade | aprovada | Combate |
 | Ninjutsu de dano E (REG-122) | 10 + Ninjutsu ÷ 2, bruto 18 | aprovada | Combate (trava até haver técnica de dano marcada Sabe) |
 | Custo efetivo de chakra (REG-130) | **ABOLIDA** — não existe custo efetivo nem desconto; todo jutsu custa o custo bruto. | abolida | Combate, tabela de custos e cartões de jutsu |
 | Segundo ataque (REG-131) | −10 de Precisão e custo × 1,5 | aprovada | Combate, contado sozinho por rodada |
@@ -38,17 +40,25 @@ Status: **aprovada** = Victor aprovou; **em teste** = usada em cena, não fechad
 | Kawarimi (REG-121) | bruto 14 + 10 por uso na luta, + 7 Fôlego; chance 50 + Vel − Precisão do atacante | aprovada | Combate (travado: Kenji não sabe) |
 | Ilusão que prende (REG-133) | bruto 15, 27, 39, 51 por uso, manter 5 | aprovada | Combate (travado) |
 | Escudo da Cabaça (REG-123) | absorve 15 + Ninjutsu ÷ 2; custa 8 + 3/rodada; +4 por reativação | aprovada | Combate, ação Escudo |
-| Vida 0 (REG-124) | teste de Vigor 50 + Vigor − 40 (35; 45 com tratamento) | aprovada | Combate, lembrete |
+| Vida 0 (REG-124) | teste de Vigor 50 + Vigor − 40 (+10 com tratamento) | aprovada | Combate, lembrete |
 | Relógio anti-empate (REG-128) | depois de 12 rodadas, aviso de cansaço e saída | aprovada | Combate, contador de rodadas |
 | Descanso | Chakra por hora de sono = máximo ÷ 10; Vida por dia = Vigor ÷ 2 + Estamina ÷ 4 | em discussão | Combate, Descanso fora de luta |
 | Dinheiro | gastar/receber com saldo e registro no Diário | fato | Cofre |
 | **Chakra da Kurama (REG-148, Opção B)** | base 5.000; em repouso o selo libera 5% = 250 acessíveis (ver seção do selo) | aprovada | Aba Kurama e barra no topo |
 | Transbordo | entra sozinho quando o chakra próprio acaba ou fica abaixo de 25%; paga ninjutsu e Kawarimi, não genjutsu | beta | Combate desconta da Kurama sozinho |
 | Faixas por cena | até 39 sem sinal; 40–91 calor e fome; 92+ teste de calma | beta | Aba Kurama, gasto da cena |
-| Calma | 50 + Controle + Relação × 2 − (15 + Gatilho × 10) | beta | Aba Kurama |
+| Calma | 50 + Controle + Relação × 2 − (15 + Gatilho × 10), entre 5 e 95 | beta | Aba Kurama |
+| Teste de direção | 50 + Controle + Relação × 2 − dificuldade do estágio (vazamento 10, 1 cauda 20) − 10 por rodada além das seguras, entre 5 e 95 | beta | Aba Kurama |
+| Controle de Chakra | Sabedoria + proficiência de Controle de Chakra (é o "Controle" de todas as fórmulas) | aprovada | Perícias |
+| Clones do Bunshin | máximo 1 + piso(Controle ÷ 15) | aprovada | Combate, Bunshin |
+| Clones do Kage Bunshin (signature do eco do Naruto) | teto de clones simultâneos = piso(Controle ÷ 4); fatia mínima 18 de chakra | aprovada | Personas, Kage Bunshin |
+| Nawanuke | chance 50 + Destreza + Controle ÷ 2 − aperto | aprovada | Combate |
+| Escudo da Cabaça (absorção) | 15 + Ninjutsu ÷ 2 por ativação | aprovada | Combate |
+| Precisão de arremesso | (2 × Destreza + Percepção) ÷ 3 + proficiência | aprovada | Combate |
+| Precisão de lâmina na mão | (Taijutsu + Destreza) ÷ 2 + proficiência | aprovada | Combate |
 | Reposição da Kurama | +3 por rodada calmo; +28 por hora descansando; +56 por hora dormindo | beta | Aba Kurama |
 
-Observação: o "Controle de Chakra" das fórmulas é o **valor da perícia** (hoje Sabedoria 16 + proficiência 7 = 23; era 22 com proficiência 6). (Os exemplos da antiga REG-130 — ninjutsu E pagando 13; Kawarimi 1º uso pagando 10 — não valem mais: a REG-130 foi abolida e todo jutsu custa o bruto.)
+Observação: o "Controle de Chakra" das fórmulas é o **valor da perícia** (Sabedoria + proficiência; o valor de hoje está na ficha). (Os exemplos da antiga REG-130 — ninjutsu E pagando 13; Kawarimi 1º uso pagando 10 — não valem mais: a REG-130 foi abolida e todo jutsu custa o bruto.)
 
 ### Reserva própria de chakra por faixa do atributo de Chakra
 
@@ -63,11 +73,11 @@ Observação: o "Controle de Chakra" das fórmulas é o **valor da perícia** (h
 | S (80–92) | ~1.800 |
 | S+ (93–100) | ~2.300 |
 
-Todo jutsu custa o custo bruto, sem desconto (REG-130 abolida). O Kenji está na faixa D (atributo de Chakra 26) — reserva própria 300.
+Todo jutsu custa o custo bruto, sem desconto (REG-130 abolida). A reserva própria do Kenji sai desta tabela pela faixa do atributo de Chakra dele; o valor de hoje está na ficha.
 
 ## 2. Inconsistências encontradas
 
-1. **Desconto de chakra — ABOLIDO (REG-130 abolida em 2026-12-27; não existe mais custo efetivo nem desconto). Decidido pela Helena a pedido do Victor (2026-12-25): vale Controle de Chakra = valor da perícia (era 22 naquela data; hoje 23), como na REG-130, com arredondamento para cima.** O pacote antigo da ficha usava 6. Simulei 20 mil lutas de Academia para cada valor (Kenji já sabendo ninjutsu E e Kawarimi, contra o Aluno Mais Velho Valentão e o Rival de Treino): a chance de vitória quase não muda (49,9% contra 48,5% no Valentão), mas com 22 o Kenji solta 5 jutsus por luta em vez de 3,8, e com a Kurama ligada ele puxa em média 42 do chakra dela em vez de 73, ficando quase sempre na faixa amarela em vez de beirar o teste de calma. Resultado: mais lances de técnica sem desequilibrar, e o segredo da Kurama continua sutil. A página já usava 22; nada mudou nela.
+1. **Desconto de chakra — ABOLIDO (REG-130 abolida em 2026-12-27; não existe mais custo efetivo nem desconto). Decidido pela Helena a pedido do Victor (2026-12-25): vale Controle de Chakra = valor da perícia (era 22 naquela data), como na REG-130, com arredondamento para cima.** O pacote antigo da ficha usava 6. Simulei 20 mil lutas de Academia para cada valor (Kenji já sabendo ninjutsu E e Kawarimi, contra o Aluno Mais Velho Valentão e o Rival de Treino): a chance de vitória quase não muda (49,9% contra 48,5% no Valentão), mas com 22 o Kenji solta 5 jutsus por luta em vez de 3,8, e com a Kurama ligada ele puxa em média 42 do chakra dela em vez de 73, ficando quase sempre na faixa amarela em vez de beirar o teste de calma. Resultado: mais lances de técnica sem desequilibrar, e o segredo da Kurama continua sutil. A página já usava 22; nada mudou nela.
 2. **Bloqueio.** A ficha registrava 21; a fórmula dá 21,05. A página mostra 21,1.
 3. **Kawarimi.** REG-105 (custo 8) e a escada 8 → 16 → 24 da REG-121 foram substituídas pela regra vigente da REG-121 (bruto 14 + 10 por uso na luta, + 7 de Fôlego, sem desconto). A página usa só a regra nova.
 4. **Genjutsu.** REG-127 está revogada; a página usa só a REG-133.
@@ -84,7 +94,7 @@ Todo jutsu custa o custo bruto, sem desconto (REG-130 abolida). O Kenji está na
 - [ ] Aprovar as faixas de rank F a S+.
 - [ ] Aprovar piso e teto genético.
 - [ ] Fórmula geral de perícia, tabela de dificuldade e modificadores.
-- [x] Base das perícias com dois atributos e das que estavam "A definir" (Victor pediu à Helena, 27/12): com dois atributos, a base é a média dos dois. Persuasão = Carisma + Empatia; Culinária = Sabedoria + Destreza; Taijutsu básico = Força + Agilidade; Atletismo = Força + Estamina; Fūinjutsu básico = Inteligência + Destreza; Sobrevivência = Sabedoria + Percepção; Leitura e escrita = Inteligência. Kenji: 25,5 / 20,5 / 23,5 / 28,5 / 18 / 19,5 / 21. Já na ficha.
+- [x] Base das perícias com dois atributos e das que estavam "A definir" (Victor pediu à Helena, 27/12): com dois atributos, a base é a média dos dois. Persuasão = Carisma + Empatia; Culinária = Sabedoria + Destreza; Taijutsu básico = Força + Agilidade; Atletismo = Força + Estamina; Fūinjutsu básico = Inteligência + Destreza; Sobrevivência = Sabedoria + Percepção; Leitura e escrita = Inteligência. O valor de cada perícia é base + proficiência, e a ficha calcula sozinha.
 - [ ] Folha na testa: dificuldade 19/29 ou 20/30.
 - [ ] Custo de manutenção das técnicas sustentadas (Henge, Kakuremino, árvore, água) e unidade de tempo.
 - [ ] Tabela de preços (REG-112) e mesada de 300 ryō.
@@ -204,7 +214,7 @@ Pedido do Victor: terminar o sistema da Kurama usando só o que tem base no mang
 2. **Olhos:** no cânone ficam vermelhos de fenda. Para o Kenji vale a sua decisão: olhos dourados quando ele acessa a Kurama. Isso é criação sua, não do cânone, e fica no segredo de mestre.
 3. **Visual do manto:** o beta falava em orelhas de raposa; a sua arte do Kenji é sem orelhas. Vale a arte.
 4. **Golpe dentro do manto:** a simulação mostrou que, pagando 8 de Fôlego por rodada mais 9 por soco forte, a 1 cauda fazia o Kenji perder mais (vitória contra o Valentão caía de 47% para 32%). Proposta: dentro do manto o ataque é garra de chakra, paga pelo manto, sem Fôlego. Com isso a 1 cauda vira emergência que ajuda pouco (47% para 51%) e cobra no risco, no segredo e na exaustão depois. Base: no cânone o manto é que dá força e alcance, não o fôlego da criança.
-5. **Aos 6 anos continua igual:** nada voluntário; vazamento só com gatilho 3+; 1 cauda só em emergência (teste de direção 48% hoje); 2 caudas só como colapso; 3+ não acontece.
+5. **Aos 6 anos continua igual:** nada voluntário; vazamento só com gatilho 3+; 1 cauda só em emergência (teste de direção pela fórmula da §1; o valor de hoje está na aba Kurama da ficha); 2 caudas só como colapso; 3+ não acontece.
 
 ### 6.3 O que continua sendo só seu (sem base oficial para decidir por você)
 
@@ -292,7 +302,7 @@ Leitura: especial de clã muda a vitória em 6 a 8 pontos, sem decidir a luta so
 
 ### 7.7 O que entrou na ficha (26/12)
 
-- Ficha, Resumo, cartão Linhagem: Reserva transbordante — reserva própria pela tabela por faixa do atributo de Chakra (faixa D → Chakra máximo 300); vitalidade Uzumaki e corpo do Ashura somados no descanso de 1 dia (Vigor ÷ 2 + Estamina ÷ 4 + Vigor ÷ 6 + (Vigor + Estamina) ÷ 12 = 27,8); cansaço mais tarde se comeu e dormiu bem (−3 abaixo de 25% e −7 abaixo de 10% de Fôlego; o "10%" é a leitura da Helena para "um estágio mais tarde"); Mil habilidades como texto.
+- Ficha, Resumo, cartão Linhagem: Reserva transbordante — reserva própria pela tabela por faixa do atributo de Chakra (tabela da §1); vitalidade Uzumaki e corpo do Ashura somados no descanso de 1 dia (Vigor ÷ 2 + Estamina ÷ 4 + Vigor ÷ 6 + (Vigor + Estamina) ÷ 12 = 27,8); cansaço mais tarde se comeu e dormiu bem (−3 abaixo de 25% e −7 abaixo de 10% de Fôlego; o "10%" é a leitura da Helena para "um estágio mais tarde"); Mil habilidades como texto.
 - Combate: campo Clã do oponente com o efeito oficial de cada clã; Hyūga com Byakugan corta a finta em −25 sozinho. Bônus de defesa do Sharingan por tomoe: Sharingan v3 (aprovado em 27/12), Desvio +5/+10/+15.
 - Cofre, Mundo e ganchos: lista dos clãs de Konoha só com o que é oficial.
 - Continuam decisão do Victor: clãs inventados da turma e dois dōjutsu no mesmo corpo.
@@ -333,8 +343,8 @@ Pedido do Victor: "Monta as armas", só com o que é oficial. As armas abaixo ap
 ### 9.1 Perícia de armas e Precisão
 
 - **Perícia nova: Armas ninja** (arremesso e lâminas), base Destreza. A proficiência soma na Precisão de arma até +15, como o Taijutsu básico. O Kenji começa com 0; a Academia treina mira nas semanas 2 e 3.
-- **Precisão de arremesso** = (2 × Destreza + Percepção) ÷ 3 + proficiência. Kenji hoje: 17.
-- **Precisão de lâmina na mão** = (Taijutsu + Destreza) ÷ 2 + proficiência. Kenji hoje: 18,3 (o soco dele é 24,6, porque já tem Taijutsu básico 5).
+- **Precisão de arremesso** = (2 × Destreza + Percepção) ÷ 3 + proficiência (valor de hoje na ficha).
+- **Precisão de lâmina na mão** = (Taijutsu + Destreza) ÷ 2 + proficiência (valor de hoje na ficha; o soco dele sai maior porque já tem proficiência em Taijutsu básico).
 - **Alcance do arremesso:** até 5 m sem penalidade; 6 a 15 m, −10; 16 a 25 m, −20 e só com proficiência 10 ou mais.
 - **Pontos de ação:** arremesso ou golpe de arma custa 2 (regra já registrada). Pegar arma da bolsa ou do chão, 1.
 
@@ -342,12 +352,12 @@ Pedido do Victor: "Monta as armas", só com o que é oficial. As armas abaixo ap
 
 | Arma | Base oficial | Precisão | Dano base | Fôlego | Efeito | Preço (campanha) |
 |---|---|---|---|---|---|---|
-| Kunai na mão | Mangá e anime, arma padrão de todo ninja | lâmina | Dano corporal + 4 (Kenji 28,9) | 9 | d20 15+: sangramento 2 por rodada, 3 rodadas | 100 |
+| Kunai na mão | Mangá e anime, arma padrão de todo ninja | lâmina | Dano corporal + 4 | 9 | d20 15+: sangramento 2 por rodada, 3 rodadas | 100 |
 | Kunai, golpe leve | idem | lâmina | Dano corporal ÷ 2 + 4 | 0 | sem sangramento | — |
-| Kunai arremessada | idem | arremesso | 8 + Destreza ÷ 4 (12,25) | 2 | fica no alvo; recuperar custa 1 PA | — |
-| Shuriken | Mangá e anime; treino de alvo na Academia | arremesso | 5 + Destreza ÷ 5 (8,4) | 2 | dois na mesma ação, o segundo com −10; três ou mais só com proficiência 10 | 150 o jogo de 5 |
-| Fūma shuriken | Mangá, Sasuke na Terra das Ondas | arremesso | 14 + (Força + Destreza) ÷ 4 (23,25) | 6 | Força abaixo de 25: −15 | 1.200 |
-| Senbon | Mangá, Haku e Genma | arremesso | 3 + Destreza ÷ 10 (4,7) | 1 | até três de uma vez; pode levar veneno ou remédio; acerto em ponto vital (d20 18+ e proficiência 10+) trava um braço ou perna por 1 rodada | 80 os 10 |
+| Kunai arremessada | idem | arremesso | 8 + Destreza ÷ 4 | 2 | fica no alvo; recuperar custa 1 PA | — |
+| Shuriken | Mangá e anime; treino de alvo na Academia | arremesso | 5 + Destreza ÷ 5 | 2 | dois na mesma ação, o segundo com −10; três ou mais só com proficiência 10 | 150 o jogo de 5 |
+| Fūma shuriken | Mangá, Sasuke na Terra das Ondas | arremesso | 14 + (Força + Destreza) ÷ 4 | 6 | Força abaixo de 25: −15 | 1.200 |
+| Senbon | Mangá, Haku e Genma | arremesso | 3 + Destreza ÷ 10 | 1 | até três de uma vez; pode levar veneno ou remédio; acerto em ponto vital (d20 18+ e proficiência 10+) trava um braço ou perna por 1 rodada | 80 os 10 |
 | Makibishi | Aparece pouco: Kakashi na novelização do prólogo e nos jogos | — | 3 | — | 1 PA espalha num quadrado de 2 m; quem passa correndo testa 50 + Percepção − 25 ou pisa: 3 de dano e anda só metade; andando devagar não pisa | 100 o saquinho |
 | Papel-bomba | Mangá e anime, por toda parte | arremesso (preso na kunai) | 20 em 3 m, rola d20 para cada um | 2 | prender na kunai, 1 PA; sair do raio: 50 + Velocidade − 30; acerta aliado também | 400, só para ninja registrado |
 | Fio de aço | Mangá, Sasuke contra o Orochimaru na Floresta da Morte | Destreza + proficiência | — | 2 | prender: 50 + Destreza + proficiência − Agilidade do alvo; preso tem −10 e não anda até se soltar (2 PA, 50 + Força − Destreza de quem prendeu); armadilha fora de luta | 120 os 10 m |
@@ -531,7 +541,7 @@ Na ficha, a aba Personas mostra "Na cabeça: x/3", deixa trocar a persona atual 
    - **Volta:** como o resto do Fôlego (a ficha enche com o descanso; uma noite de sono sempre devolve inteiro). Fôlego zerado com o olho aceso: apaga e −10 em testes mentais na cena (regra que já existia).
 2. **Vontade do Fogo, como volta.** Volta 1 ponto (máximo 1) quando o Kenji protege alguém ou cumpre uma promessa importante em cena sem pedir nada em troca; se isso não acontecer, volta sozinho no começo de cada mês de jogo.
 3. **Persona atual: Naruto do início.** É com quem o Kenji fala desde o dia 3. O Menma continua desbloqueado e fala quando a mestra quiser; trocar continua custando 0. (Desde 31/12, os dois estão entre os 3 ecos na cabeça, §16.1.)
-4. **Chakra da turma:** Taro (Akimichi Genta) 250, Itsuki 140, Ren 130, Chihiro 110, Yui 100. O Kōsuke tem 550 (aprovado em 30/12). O Kenji tem 300.
+4. **Chakra da turma:** Taro (Akimichi Genta) 250, Itsuki 140, Ren 130, Chihiro 110, Yui 100. O Kōsuke tem 550 (aprovado em 30/12). O do Kenji não é número fixo: sai da tabela por faixa da §1.
 5. **Truque da avó Ume (apagar o olho):** teste de Controle de Chakra, mas fica fora do progresso, porque é sobre o olho (os olhos ficam de fora, §15.3).
 
 ## 18. Konoha sob o Minato (aprovado pelo Victor em 31/12/2026: "Sim, pode aplicar tudo isso após o novo design da ficha ser feito")

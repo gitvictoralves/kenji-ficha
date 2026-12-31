@@ -212,7 +212,7 @@
         "rank": "B",
         "custoBruto": 36,
         "foto": "img/kage-bunshin.webp",
-        "nota": "Execução 36 (bruto) + divisão igual do chakra atual entre o usuário e os clones. Teto de controle: clones simultâneos ≤ piso(Controle de Chakra ÷ 4) — no eco do Naruto, Controle 23, máximo 5 clones. Piso de fatia 18: a divisão não cria clone com menos de 18 de chakra. Quando o clone se desfaz, a fatia que sobrou volta para o usuário, junto com a memória do clone."
+        "nota": "Execução 36 (bruto) + divisão igual do chakra atual entre o usuário e os clones. Teto de controle: clones simultâneos ≤ piso(Controle de Chakra ÷ 4). Piso de fatia 18: a divisão não cria clone com menos de 18 de chakra. Quando o clone se desfaz, a fatia que sobrou volta para o usuário, junto com a memória do clone."
       },
       "sincronizacao": [
         {
@@ -2211,5 +2211,5 @@
       "txt": "Regras aprovadas em 30/12: marco de treino, salto de tempo novo, refazer o que já acertou (+5), Vontade do Fogo também para rerolar, cura da Kurama. Controle de Chakra subiu de 6 para 7 (0/34); Atletismo 5/30; Taijutsu básico 7/30."
     }
   ],
-  "versao": "2026-12-31v"
+  "versao": "2026-12-31w"
 }

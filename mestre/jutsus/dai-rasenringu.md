@@ -19,5 +19,5 @@ O dōjutsu do Kenji copia as habilidades de quem o acompanha: ele ganha a signat
 ## Números no sistema da campanha (rank S+, definidos pelo Victor em 2026-12-26)
 
 - **Rank:** S+ — escala de jinchūriki; nem o Minato base tem um jutsu tão destrutivo sem a Kurama.
-- **Custo bruto:** 1.152. O Kenji soma 550 de chakra no total sozinho (300 dele + 250 da reserva acessível da Kurama): **ele não paga esse jutsu — o jutsu é pago via Sincronização; se um dia sair da mão dele, é a Kurama lançando por ele.**
+- **Custo bruto:** 1.152. Sozinho, o Kenji soma bem menos (o chakra próprio pela tabela por faixa mais a reserva acessível da Kurama; regras §1 e §13, valores de hoje na ficha; em 31/12 eram 300 + 250 = 550): **ele não paga esse jutsu — o jutsu é pago via Sincronização; se um dia sair da mão dele, é a Kurama lançando por ele.**
 - **Dano:** base ~1280, em **área de 100 m**, com um d20 rolado para cada um dentro da área (dano = base × d20 ÷ 10). O anel destrói terreno e construções por onde passa.

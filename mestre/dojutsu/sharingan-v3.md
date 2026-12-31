@@ -112,7 +112,7 @@ Sem dano ocular e sem sobrecarga (definição do Victor). O preço é a cabeça 
 
 ## Exemplo com os números de hoje
 
-Kenji (Desvio 18,6) contra o Aluno Mais Velho Valentão: com Sharingan 1 tomoe aceso, a chance do Valentão acertar cai 5 pontos. Com o fundido, cai 10, e o Kenji ainda ganha a preempção. O custo do fundido é 4 de Fôlego por rodada (o +3 do sangue diluído não entra, porque no fundido o olho é pago pela Kurama). Com 101 de Fôlego e soco forte a 9, isso acaba em poucas rodadas. Fica forte, mas curto.
+Exemplo com os números do Kenji em 31/12 (Desvio 18,6; o de hoje está na ficha) contra o Aluno Mais Velho Valentão: com Sharingan 1 tomoe aceso, a chance do Valentão acertar cai 5 pontos. Com o fundido, cai 10, e o Kenji ainda ganha a preempção. O custo do fundido é 4 de Fôlego por rodada (o +3 do sangue diluído não entra, porque no fundido o olho é pago pela Kurama). Com 101 de Fôlego e soco forte a 9, isso acaba em poucas rodadas. Fica forte, mas curto.
 
 ## Pontos que continuam abertos (a v3 foi aprovada inteira; estes são detalhes para o Victor ajustar se quiser)
 
