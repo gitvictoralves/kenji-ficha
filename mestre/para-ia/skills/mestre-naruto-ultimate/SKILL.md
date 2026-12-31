@@ -99,7 +99,7 @@ Resumo no caderno, seção 4. Detalhes, base oficial e simulações em `regras-r
 6. Repetir só com algo novo: tempo, ajuda, método, descanso.
 
 **Combate (aprovado, REG-121 a 133, com os ajustes de 25 e 26/12):**
-- Acerto 50 + Precisão − Desvio ou Bloqueio; dano 1d20 × base ÷ 10; 20 é crítico de **200%**. Pontos de Ação, custo de chakra com desconto do Controle (**Controle 22**), Fôlego, Kawarimi como reação. Vida 0 é inconsciência, nunca morte automática de estudante.
+- Acerto 50 + Precisão − Desvio ou Bloqueio; dano 1d20 × base ÷ 10; 20 é crítico de **200%**. Pontos de Ação, custo de chakra bruto, sem desconto (REG-130 abolida; **Controle de Chakra 23**), Fôlego, Kawarimi como reação. Vida 0 é inconsciência, nunca morte automática de estudante.
 - **Duelo de treino acaba na metade da Vida**, na rendição ou fora do círculo; a Jun para. Vale taijutsu e ninjutsu de Academia; **armas ficam fora do duelo**.
 - **Finta:** 1 PA, 50 + Destreza − Percepção do alvo.
 - **Vontade (aprovada 26/12):** todo personagem tem uma, máximo 1 ponto. Você dá o ponto quando a pessoa age como a vila dela valoriza (o Kenji: proteger alguém, cumprir promessa, não desistir). A 0 de Vida, gasta e levanta com 1. Nome e bônus mudam pela vila ou organização de agora (Konoha: Vontade do Fogo). Tabela em `regras-revisadas.md`, parte 5. A linha de organizações secretas é só do mestre.

@@ -48,7 +48,7 @@ Status: **aprovada** = Victor aprovou; **em teste** = usada em cena, não fechad
 | Calma | 50 + Controle + Relação × 2 − (15 + Gatilho × 10) | beta | Aba Kurama |
 | Reposição da Kurama | +3 por rodada calmo; +28 por hora descansando; +56 por hora dormindo | beta | Aba Kurama |
 
-Observação: o "Controle de Chakra" das fórmulas é o **valor da perícia** (Sabedoria 16 + proficiência 6 = 22). (Os exemplos da antiga REG-130 — ninjutsu E pagando 13; Kawarimi 1º uso pagando 10 — não valem mais: a REG-130 foi abolida e todo jutsu custa o bruto.)
+Observação: o "Controle de Chakra" das fórmulas é o **valor da perícia** (hoje Sabedoria 16 + proficiência 7 = 23; era 22 com proficiência 6). (Os exemplos da antiga REG-130 — ninjutsu E pagando 13; Kawarimi 1º uso pagando 10 — não valem mais: a REG-130 foi abolida e todo jutsu custa o bruto.)
 
 ### Reserva própria de chakra por faixa do atributo de Chakra
 
@@ -67,7 +67,7 @@ Todo jutsu custa o custo bruto, sem desconto (REG-130 abolida). O Kenji está na
 
 ## 2. Inconsistências encontradas
 
-1. **Desconto de chakra — ABOLIDO (REG-130 abolida em 2026-12-27; não existe mais custo efetivo nem desconto). Decidido pela Helena a pedido do Victor (2026-12-25): vale Controle de Chakra = valor da perícia (22 hoje), como na REG-130, com arredondamento para cima.** O pacote antigo da ficha usava 6. Simulei 20 mil lutas de Academia para cada valor (Kenji já sabendo ninjutsu E e Kawarimi, contra o Aluno Mais Velho Valentão e o Rival de Treino): a chance de vitória quase não muda (49,9% contra 48,5% no Valentão), mas com 22 o Kenji solta 5 jutsus por luta em vez de 3,8, e com a Kurama ligada ele puxa em média 42 do chakra dela em vez de 73, ficando quase sempre na faixa amarela em vez de beirar o teste de calma. Resultado: mais lances de técnica sem desequilibrar, e o segredo da Kurama continua sutil. A página já usava 22; nada mudou nela.
+1. **Desconto de chakra — ABOLIDO (REG-130 abolida em 2026-12-27; não existe mais custo efetivo nem desconto). Decidido pela Helena a pedido do Victor (2026-12-25): vale Controle de Chakra = valor da perícia (era 22 naquela data; hoje 23), como na REG-130, com arredondamento para cima.** O pacote antigo da ficha usava 6. Simulei 20 mil lutas de Academia para cada valor (Kenji já sabendo ninjutsu E e Kawarimi, contra o Aluno Mais Velho Valentão e o Rival de Treino): a chance de vitória quase não muda (49,9% contra 48,5% no Valentão), mas com 22 o Kenji solta 5 jutsus por luta em vez de 3,8, e com a Kurama ligada ele puxa em média 42 do chakra dela em vez de 73, ficando quase sempre na faixa amarela em vez de beirar o teste de calma. Resultado: mais lances de técnica sem desequilibrar, e o segredo da Kurama continua sutil. A página já usava 22; nada mudou nela.
 2. **Bloqueio.** A ficha registrava 21; a fórmula dá 21,05. A página mostra 21,1.
 3. **Kawarimi.** REG-105 (custo 8) e a escada 8 → 16 → 24 da REG-121 foram substituídas pela regra vigente da REG-121 (bruto 14 + 10 por uso na luta, + 7 de Fôlego, sem desconto). A página usa só a regra nova.
 4. **Genjutsu.** REG-127 está revogada; a página usa só a REG-133.
