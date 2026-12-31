@@ -63,6 +63,7 @@ Status das regras: **aprovada** = Victor aprovou; **em teste** = já usada em ce
 - **Relações de Konoha:** com a Areia, comércio frio; com a Névoa, respeito cauteloso; com a Nuvem, rivalidade armada; com a Pedra, desconfiança antiga; com a Chuva, silêncio. Todas caçam as bijūs soltas: quem achar uma primeiro muda o equilíbrio.
 - Konoha vive em "paz armada": nenhuma vila tem jinchūriki para ameaçar as outras, todo mundo suspeita de todo mundo, fūinjutsu e barreiras viraram prioridade de Estado (por isso o trabalho da Akari importa).
 - O que uma criança de 6 anos sabe: que jinchūrikis morreram há anos e que monstros enormes sumiram; adultos têm medo de não saber onde eles estão. Nada mais.
+- **Konoha sob o Minato (aprovado pelo Victor em 31/12/2026; regras do mestre, §18):** dez reformas que a vila vive hoje. Academia sem atalho (ninguém se forma antes dos 11 ou 12); unidade das bijū que só responde ao Minato, com o Jiraiya de fonte; clãs se misturando (turmas mistas, sensei de outro clã, bolsas); marcas de Hiraishin escondidas na vila; missões de vínculo com outras vilas; ninja médico em equipe de missão B para cima e optativa de primeiros socorros; lar dos órfãos da guerra; Polícia mista, com o Fugaku ainda capitão; mural com "pedido de ajuda" para aluno da Academia (autorização dos pais, moedinhas, não é missão nem sobe posto; Missão D continua só de genin); escola do selo para quem tem sangue Uzumaki, onde a Akari e o tio Sora podem dar aula. Nenhum rank novo.
 
 (premissa-da-campanha.md; historia-minato-ate-kenji.md, parte A; [nova pasta] README-CAMPANHA.md, 01-canon-e-regras/00 a 04)
 
@@ -406,6 +407,18 @@ Cena completa em `mestre/cenas/prologo-matriculas.md`. **Só para a mestre** (Vi
 
 ### Verdade da Noite das Nove Quedas (PROPOSTA da Muse, não aprovada)
 "Protocolo do Silêncio": as próprias vilas combinaram matar seus jinchūrikis na mesma noite para desarmar a guerra, planejando capturar as bijūs depois. Falhou: as bijūs não reapareceram onde se esperava. Kushina morreu num ritual de separação (a morte foi confirmada pelo Victor em 27/12; o ritual continua proposta). Kage e conselhos sabem; Minato soube tarde e guarda arquivo selado. Usar só como pano de fundo possível até o Victor aprovar. **[nova pasta]** O destino exato da Kushina e o "crime original" por trás da transferência da Kurama estão entre as decisões abertas dele; o selamento no Kenji já é do Danzō com o Orochimaru.
+
+### Reformas do Minato: ganchos (aprovado pelo Victor em 31/12/2026; as reformas estão na seção 3 e nas regras, §18)
+- **Academia sem atalho:** o conselho, com o Danzō no meio, acha desperdício segurar talento. Um dia alguém vai propor uma exceção para o Kenji. (Liga com o "avaliador de aptidão" do Fū, programa novo do conselho.)
+- **Unidade das bijū:** quanto mais o selo do Kenji enfraquecer, mais perto ele chega do radar deles (regras, §13: abaixo de 50 de integridade a Mordaça quebra e a assinatura da Kurama vaza). Ninguém ali sabe que a resposta mora em Konoha.
+- **Clãs se misturando:** a amizade do Kenji com a Chihiro vira um teste pequeno dessa política; o Ren é a voz do clã dentro do grupo.
+- **Hiraishin da vila:** se alguém um dia apagar ou mudar uma dessas marcas, é sinal de traidor por dentro.
+- **Missões de vínculo:** abrem porta para o Kenji conhecer cedo gente da Areia, da Névoa e das outras vilas.
+- **Ninja médico:** o Kenji já passou chakra para a mão da Chihiro e do Taro, e a Jun disse que isso é coisa de médico. Alguém vai notar.
+- **Lar dos órfãos:** rostos novos para a turma e a vila; alguns guardam raiva de outra vila. (O Som também recolhe órfãos: ver "Konoha e o Som".)
+- **Polícia mista:** o Fugaku fica no meio dessa briga, e a Chihiro sente em casa.
+- **Mural:** os pedidos de ajuda deixam o Kenji conhecer gente da vila antes de ser genin.
+- **Escola do selo:** é o lugar mais perigoso para o Kenji, porque quem entende de selo pode sentir o dele. A camada de ocultação explica por que a Akari nunca viu (ver "O selo do Kenji"), mas um aluno ou professor que toque nele pode perceber.
 
 ### Outros segredos guardados
 - Genes de kekkei genkai de todos os alunos e do Kenji (correntes Uzumaki ou Mokuton Senju são só possibilidades), números exatos de NPC (inclusive os da Jun), ranking secreto de interesse da turma, equipes futuras. (A história da Jun foi aprovada em 26/12, ver acima.)

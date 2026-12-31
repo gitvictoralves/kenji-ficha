@@ -29,7 +29,7 @@
 - **Menma:** só o Kenji ouve. Disse que a coisa no fundo "é outra, mais velha que a vila", e que existe "coisa mais velha no seu sangue" (pista de Ashura e Indra, sem nomes).
 
 ## Ganchos abertos
-- Trabalho de sábado com o seu Goro (moedinhas e 1 saco de arroz por mês): **falta pedir à avó Ume**.
+- Trabalho de sábado com o seu Goro (moedinhas e 1 saco de arroz por mês): **falta pedir à avó Ume**. É um "pedido de ajuda" (regras, §18, item 9): precisa da autorização dela e não conta como missão.
 - Lámen com porco extra hoje à noite.
 - Aulas da Jun terça e quinta (começam na semana que vem).
 - A Chihiro quer o nome do professor secreto.

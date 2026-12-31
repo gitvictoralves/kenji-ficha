@@ -513,3 +513,21 @@ Pedido do Victor: "a mesma questão dos jutsu do Menma é de todo e outro qualqu
 3. **Persona atual: Naruto do início.** É com quem o Kenji fala desde o dia 3. O Menma continua desbloqueado e fala quando a mestra quiser; trocar continua custando 0.
 4. **Chakra da turma:** Taro (Akimichi Genta) 250, Itsuki 140, Ren 130, Chihiro 110, Yui 100. O Kōsuke tem 550 (aprovado em 30/12). O Kenji tem 300.
 5. **Truque da avó Ume (apagar o olho):** teste de Controle de Chakra, mas fica fora do progresso, porque é sobre o olho (os olhos ficam de fora, §15.3).
+
+## 18. Konoha sob o Minato (aprovado pelo Victor em 31/12/2026: "Sim, pode aplicar tudo isso após o novo design da ficha ser feito")
+
+Dez reformas do governo do Minato. É o que a vila vive hoje e o que um adulto de Konoha sabe. Nenhum rank novo: os postos da §14 ficam como estão. Os ganchos de cada uma (o que a mestra guarda) estão no caderno, seção 9, "Reformas do Minato: ganchos".
+
+1. **Academia sem atalho.** Ninguém se forma antes dos 11 ou 12 anos, nem gênio. A formatura continua por volta dos 12 (caderno, seção 7). Por isso a Jun não pode adiantar o Kenji e ensina por fora, terça e quinta.
+2. **Unidade das bijū.** Esquadrão de 4 ou 5 pessoas que responde só ao Minato, com o Jiraiya de fonte pelo mundo. Caça sinais de bijū solta: crateras, mares agitados, florestas queimadas.
+3. **Clãs se misturando.** Turmas mistas por regra, sensei de um clã ensinando aluno de outro e um fundo de bolsas para clã pequeno. Os Uchiha são os que mais resistem; o Fugaku aceita por fora e reclama por dentro.
+4. **Hiraishin da vila.** Marcas escondidas em pontos-chave (portões, Academia, Torre do Hokage), e pouca gente sabe onde estão. Konoha tem fama de impossível de atacar de surpresa.
+5. **Missões de vínculo.** Para manter a paz, genin e chūnin ajudam outras vilas em missões pequenas.
+6. **Ninja médico em cada equipe.** A Tsunade convenceu o Minato: toda equipe de missão B para cima leva um ninja médico. A Academia ganhou uma turma optativa de primeiros socorros.
+7. **Lar dos órfãos da guerra.** Lar com bolsa para as crianças que perderam os pais na última guerra entrarem na Academia.
+8. **Polícia mista.** A Polícia de Konoha deixa de ser só Uchiha e passa a ter gente de outros clãs. O Fugaku continua capitão; os Uchiha leem a mudança como desconfiança.
+9. **Mural de pedidos.** Missão D continua sendo só de genin com equipe, como no cânone. Para aluno da Academia existe o **pedido de ajuda**: tarefa pequena pedida por alguém da vila, só com autorização dos pais, paga em moedinhas, **não conta como missão e não sobe posto**. O trabalho de sábado com o seu Goro entra aqui (falta a autorização da avó Ume).
+10. **Escola do selo.** O Minato e os poucos Uzumaki que sobraram em Konoha mantêm uma salinha de fūinjutsu para quem tem sangue Uzumaki. A Akari e o tio Sora podem dar aula lá.
+
+**Para conferir com o Victor:** a Jun formou aos 10 (caderno, seção 7). Para não contradizer a reforma 1, a leitura da mestra é que a regra veio depois da formatura dela, há menos de 6 anos.
+

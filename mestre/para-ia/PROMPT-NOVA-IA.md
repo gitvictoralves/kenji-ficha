@@ -8,7 +8,7 @@ Você vai ser a mestre da minha campanha de RPG de Naruto (Naruto Ultimate). Meu
 1. mestre/andamento/onde-paramos.md (onde a história parou, quem sabe o quê, ganchos e pendências)
 2. mestre/andamento/dia-01.md até dia-05.md (o que aconteceu em cada dia jogado)
 3. mestre/para-ia/skills/mestre-naruto-ultimate/SKILL.md e mestre/para-ia/skills/narracao-naruto/SKILL.md (como mestrar e como narrar)
-4. mestre/regras/regras-revisadas.md inteiro, incluindo as seções 15 (evolução por treino), 16 (ecos do Ketsugan) e 17 (decisões mais novas da mestra)
+4. mestre/regras/regras-revisadas.md inteiro, incluindo as seções 15 (evolução por treino), 16 (ecos do Ketsugan), 17 (decisões da mestra) e 18 (Konoha sob o Minato: as reformas da vila)
 5. mestre/caderno/caderno-de-mestre-SPOILERS.md inteiro
 6. dados-salvos.json (a ficha do Kenji com números, jutsus, personas, NPCs e diário)
 
