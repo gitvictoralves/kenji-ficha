@@ -53,7 +53,7 @@ Quem já existia e entra nesta camada: Fugaku (7), Mikoto (5), Uchiha Aya (5), U
 - **Quem fala por ele:** o Hiashi, chefe do clã. **A definição "Ultimate" do Hiashi é do Victor e ainda não foi ditada:** esta camada não inventa a postura dele.
 - **O que pensa dos Senju:** respeito antigo e frio; clã de regra, não de briga.
 - **O que pensa do Kenji:** nada. Mas qualquer Hyūga com Byakugan aceso perto do Kenji enquanto ele molda muito chakra pode ver o selo na barriga (caderno, seção 9: "Hyūga olhando com motivo"; a arte 24 do Hiashi já fala do risco de perceber selo anormal).
-- **Na turma:** Hyūga Ayame ("herdeira") e Hyūga Tomoe, irmãs, e o Hyūga Souta, filho do Hizashi. Leitura da mestra, a confirmar com o Victor: as duas irmãs da mesma idade são filhas gêmeas do Hiashi, como o Hiashi e o Hizashi são gêmeos.
+- **Na turma:** Hyūga Ayame ("herdeira") e Hyūga Tomoe, irmãs, e o Hyūga Souta, filho do Hizashi. As duas irmãs são gêmeas, filhas do Hiashi (Victor, 31/12: "Pode, filhas do Hiashi"), como o Hiashi e o Hizashi são gêmeos. A Ayame é a herdeira.
 
 ### Hyūga Kaname (4)
 - **Papel:** ancião da casa principal, cuida do treino de Byakugan das crianças do clã. Criação da mestra.

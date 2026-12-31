@@ -8,7 +8,7 @@
 
 - **Nome completo:** Hiashi Hyūga
 - **Idade:** (não informada)
-- **Clã / família:** Hyūga — líder do clã
+- **Clã / família:** Hyūga — líder do clã; pai das gêmeas Hyūga Ayame (herdeira) e Hyūga Tomoe, da turma do Kenji (Victor, 31/12: "Pode, filhas do Hiashi"); irmão gêmeo do Hizashi
 - **Ocupação / papel na história:** líder do clã Hyūga
 - **Relação com o Kenji:** (aguardando a definição do Victor)
 
