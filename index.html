@@ -842,8 +842,8 @@ function trilha(id,dv){if(window.__fichaTrilha(id,dv)!=null)drawPersonas()}
 const pNorm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\s+/g," ").trim();
 const pAtual=p=>{const c=pNorm(S.dojutsu&&S.dojutsu.persona);return !!c&&(c===pNorm(p.nome)||c===pNorm(p.id))};
 const pTab={};
-function usarPersona(p){if(!p.desbloqueada||pAtual(p))return;S.dojutsu.persona=p.nome;saveDoc("dojutsu");refresh();toast("Persona atual: "+p.nome+". Trocar custa 0; a anterior não fala com o Kenji enquanto isso.")}
-function pStatus(p){let t=String(p.status||"");if(!pAtual(p))t=t.replace(/^\s*Persona atual[^.;]*[.;]?\s*/i,"");return t}
+function usarPersona(p){if(!p.desbloqueada||pAtual(p))return;S.dojutsu.persona=p.nome;saveDoc("dojutsu");refresh();const lp=$("l-personas");if(lp&&lp.getBoundingClientRect().top<0)lp.scrollIntoView({behavior:"smooth",block:"start"});toast("Persona atual: "+p.nome+". Trocar custa 0; a anterior não fala com o Kenji enquanto isso.")}
+function pStatus(p){return String(p.status||"").replace(/^\s*Persona atual[^.;]*[.;]?\s*/i,"")}
 function pTrilha(p){const t=clamp(num(p.trilha),0,10);return h("div",{class:"trilha"},"Trilha",h("b",{},t+"/10"),h("span",{class:"dots","aria-hidden":"true"},...Array.from({length:10},(_,i)=>h("i",{class:i<t?"on":""}))),
  h("button",{type:"button","aria-label":"Baixar a Trilha de Influência de "+p.nome,on:{click:()=>trilha(p.id,-1)}},"−"),h("button",{type:"button","aria-label":"Subir a Trilha de Influência de "+p.nome,on:{click:()=>trilha(p.id,1)}},"+"))}
 function pGrupos(p){const g=[];if(p.signature)g.push(["sig","Signature",[habEl("Signature",p.signature)]]);const sc=(p.sincronizacao||[]).map(x=>habEl("Sincronização",x));if(sc.length)g.push(["sinc","Sincronização",sc]);if(p.ultimate)g.push(["ult","Ultimate",[habEl("Ultimate",p.ultimate)]]);
