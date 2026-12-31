@@ -4,7 +4,7 @@
 > Criado pela mestra em 31/12/2026. Técnicas a definir com o Victor.
 
 ## Quem é e o momento gravado
-Uzumaki Mito, esposa do Hashirama e primeira jinchūriki da Nove Caudas. Nesta linha o Madara, com o poder do Toneri, matou o Hashirama no Vale do Fim (direção atual, caderno §8 e §9, **ainda sem confirmação do Victor**), e foram a Mito e os Uzumaki que selaram a raposa. **Se o Victor confirmar essa direção**, o eco guarda esse minuto: a Mito ajoelhada ao lado do marido morto, abrindo o próprio selo para prender a fera em si, para que ninguém mais morresse naquele dia. **Se não confirmar**, o momento gravado muda junto (por exemplo, a Mito selando a raposa depois da batalha com o Hashirama vivo, como no cânone), e o resto desta página continua valendo.
+Uzumaki Mito, esposa do Hashirama e primeira jinchūriki da Nove Caudas. Nesta linha o Madara, com o poder do Toneri, matou o Hashirama no Vale do Fim (**confirmado**: Victor, 31/12/2026: "sobre o Obito, sim morreu e o Madara matou o Hashirama"; caderno §8 e §9), e foram a Mito e os Uzumaki que selaram a raposa. O eco guarda esse minuto: a Mito ajoelhada ao lado do marido morto, abrindo o próprio selo para prender a fera em si, para que ninguém mais morresse naquele dia.
 
 ## Local de conexão
 - **O Vale do Fim.** É o terceiro eco do lugar, junto com o Hashirama e o Madara adultos da batalha (ketsugan-do-eco-futuro.md).

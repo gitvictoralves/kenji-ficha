@@ -5,11 +5,11 @@
 
 ## Quem é e o momento gravado
 Uchiha Obito com 13 anos, do time do Minato, esmagado pelas pedras na Ponte de Kannabi. Dá o olho esquerdo ao Kakashi e pede que ele cuide da Rin. No cânone ele sobrevive e vira o pior dos caminhos; **nesta linha o Obito morreu de verdade** (caderno §3), e o eco é esse menino de antes, que queria ser Hokage e chegava atrasado porque ajudava velhinha a atravessar a rua.
-- Onde ele morreu nesta linha não está escrito. Esta página assume Kannabi, como no cânone: **confirmar com o Victor**.
+- **Confirmado:** nesta linha o Obito morreu em Kannabi, debaixo das pedras, e não foi salvo por ninguém (Victor, 31/12/2026: "sobre o Obito, sim morreu e o Madara matou o Hashirama").
 
 ## Local de conexão
 - **A Ponte de Kannabi, no País da Grama**, onde está gravado. É longe e é fronteira.
-- **A Pedra Memorial de Konoha**, com o nome dele: ali o olho dourado **acende fraco** e o Kenji sente o eco, ouve um pedaço da voz, mas não conecta. É onde ele pode começar a entender o Obito antes da viagem. (Regra da mestra criada aqui, para o Victor aprovar ou trocar.)
+- **A Pedra Memorial de Konoha**, com o nome dele: ali o olho dourado **acende fraco** e o Kenji sente o eco, ouve um pedaço da voz, mas não conecta. É onde ele pode começar a entender o Obito antes da viagem. (Regra da mestra.)
 
 ## Conexão do coração
 **Automática** em Kannabi. Ser visto, querer ser Hokage, proteger os amigos: o Kenji prometeu virar Hokage pelo Naruto (dia 3).

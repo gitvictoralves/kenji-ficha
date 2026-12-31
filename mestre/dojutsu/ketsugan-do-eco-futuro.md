@@ -59,17 +59,17 @@ A pedido do Victor ("Pode criar novos Ecos pro Kenji se conectar, não necessari
 - Curva das pedras chatas do rio, rio acima do campo do rio: Hashirama menino (peso 3) e, na outra margem, Madara menino (peso 5).
 - Abrigo de evacuação dentro do Monte dos Hokages: Kotori, a menina que não dormiu (peso 4, futuro da visão).
 - Trilha da floresta pelo portão norte: Kushina menina (peso 4).
-- Pedra Memorial: o olho só acende fraco pelo Obito; a conexão é em Kannabi (regra da mestra, a confirmar com o Victor).
+- Pedra Memorial: o olho só acende fraco pelo Obito; a conexão é em Kannabi (regra da mestra).
 - Pátio da família secundária, no complexo Hyūga: Neji menino (peso 5).
 - Píer do lago, na beira do distrito Uchiha, ao pôr do sol: Sasuke Uchiha (início), pedido do Victor em 31/12 (peso 4).
 - Casa do Fugaku, no distrito Uchiha: Uchiha Itachi da linha do Naruto, 13 anos, no minuto logo depois da noite do massacre do clã, antes de o Sasuke entrar; irmão do eco do Sasuke do início (peso 8).
 - Topo do Monte dos Hokages, na cabeça do Quarto: Minato do mundo do Menma (peso 9).
 
 **Fora de Konoha**
-- Ponte de Kannabi, País da Grama: Uchiha Obito (peso 5). Onde ele morreu nesta linha está a confirmar com o Victor.
+- Ponte de Kannabi, País da Grama: Uchiha Obito (peso 5). Foi ali que ele morreu nesta linha (confirmado pelo Victor em 31/12).
 - Pracinha de Sunagakure: Gaara menino (peso 6).
 - Vale da emboscada, fora de Amegakure: Yahiko (peso 6).
-- Vale do Fim: Hashirama e Madara da batalha (peso 10) e Uzumaki Mito (peso 8; o momento dela depende da morte do Hashirama pelo Madara ali, ainda a confirmar com o Victor).
+- Vale do Fim: Hashirama e Madara da batalha (peso 10) e Uzumaki Mito (peso 8; o momento dela é logo depois de o Madara matar o Hashirama ali, confirmado pelo Victor em 31/12).
 - A Lua: Ōtsutsuki Hamura (peso 10).
 
 ## Substituição de persona e os 3 ecos na cabeça

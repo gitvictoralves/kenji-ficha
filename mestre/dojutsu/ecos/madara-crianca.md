@@ -22,6 +22,7 @@ Que amor e medo podem ser a mesma coisa, e que quem busca força sozinho também
 ## Segredo da mestra
 - **A coisa atrás da grade acorda com o nome Madara** (já jogado, onde-paramos.md). Perto desse eco a Kurama se agita forte: risco de gatilho. A medida fica para a cena.
 - **Fusão:** o Madara adulto do Vale do Fim é da mesma linha. Se o Kenji tiver os dois, o menino vira a forma padrão.
+- Nesta linha foi esse Madara, já adulto e com o poder do Toneri, que matou o Hashirama no Vale do Fim (Victor, 31/12/2026: "sobre o Obito, sim morreu e o Madara matou o Hashirama"). O menino do rio ainda nem imagina.
 - O Madara de verdade está vivo, velho e escondido (npcs/madara-atual.md). O eco não é ele, mas um Sharingan do clã perto desse rio pode chamar atenção.
 
 ## Gancho de cena

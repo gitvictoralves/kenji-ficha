@@ -36,12 +36,12 @@ A dificuldade sugerida usa os nomes da tabela de testes da ficha (Fácil 10, Com
 | [Sasuke Uchiha (início), o píer ao pôr do sol](sasuke-inicio.md) | do Naruto | píer do lago, na beira do distrito Uchiha, ao pôr do sol | 4 | teste Difícil (Comum com o Naruto do início na cabeça); pedido do Victor em 31/12 |
 | [Kushina menina, os fios vermelhos](kushina-crianca.md) | passado desta Konoha | trilha da floresta pelo portão norte | 4 | teste Difícil |
 | [Madara menino, a outra margem](madara-crianca.md) | passado desta Konoha | a mesma curva do rio, margem de lá | 5 | teste Difícil; só com o Hashirama menino como persona atual |
-| [Uchiha Obito, debaixo das pedras](obito.md) | passado desta Konoha | Ponte de Kannabi (País da Grama), **a confirmar com o Victor** (onde o Obito morreu nesta linha não está escrito); na Pedra Memorial o olho só acende fraco (**regra da mestra, a confirmar com o Victor**) | 5 | automática em Kannabi |
+| [Uchiha Obito, debaixo das pedras](obito.md) | passado desta Konoha | Ponte de Kannabi (País da Grama), onde ele morreu nesta linha (confirmado pelo Victor em 31/12); na Pedra Memorial o olho só acende fraco (regra da mestra) | 5 | automática em Kannabi |
 | [Neji menino, o pássaro na gaiola](neji-crianca.md) | do Naruto | pátio da família secundária, no complexo Hyūga | 5 | teste Difícil; precisa de convite |
 | [Gaara menino, a bola na areia](gaara-crianca.md) | do Naruto | pracinha de Sunagakure | 6 | teste Difícil; precisa ter falado com a coisa atrás da grade |
 | [Yahiko, o último passo](yahiko.md) | deste mundo | vale da emboscada, fora de Amegakure | 6 | automática; lugar perigoso |
 | [Uchiha Itachi (linha do Naruto, 13 anos), o minuto depois do massacre, antes de o Sasuke entrar; irmão do eco do Sasuke do início](itachi.md) | do Naruto | casa do Fugaku no distrito Uchiha (a casa da Chihiro) | 8 | teste Muito difícil; Sharingan aceso e um segredo guardado |
-| [Uzumaki Mito, o selo no Vale](mito.md) | passado desta Konoha | Vale do Fim (terceiro eco do lugar); o momento gravado depende de o Madara ter matado o Hashirama ali, **direção ainda a confirmar com o Victor** | 8 | teste Muito difícil; precisa saber o nome da coisa atrás da grade |
+| [Uzumaki Mito, o selo no Vale](mito.md) | passado desta Konoha | Vale do Fim (terceiro eco do lugar); o momento gravado é logo depois de o Madara matar o Hashirama ali (confirmado pelo Victor em 31/12) | 8 | teste Muito difícil; precisa saber o nome da coisa atrás da grade |
 | [Minato do mundo do Menma](minato-do-menma.md) | do Menma | topo do Monte dos Hokages, na cabeça do Quarto | 9 | teste Além; precisa ter conhecido o Minato daqui, sem o Menma como persona atual |
 | [Ōtsutsuki Hamura, o irmão que ficou](hamura.md) | passado antigo (Ōtsutsuki) | a Lua | 10 | a definir |
 
@@ -50,12 +50,12 @@ A dificuldade sugerida usa os nomes da tabela de testes da ficha (Fácil 10, Com
 - Rio: curva das pedras chatas, rio acima do campo do rio (Hashirama e Madara meninos).
 - Monte dos Hokages: abrigo de evacuação lá dentro (Kotori); topo, na cabeça do Quarto (Minato do Menma).
 - Trilha do portão norte (Kushina).
-- Pedra Memorial (Obito, só o sinal fraco; regra da mestra, a confirmar com o Victor).
+- Pedra Memorial (Obito, só o sinal fraco; regra da mestra).
 - Complexo Hyūga, casa da família secundária (Neji).
 - Distrito Uchiha: casa do Fugaku (Itachi da linha do Naruto, 13 anos, logo depois do massacre); píer do lago, ao pôr do sol (Sasuke do início).
 
 ## Fora de Konoha
-Ponte de Kannabi, País da Grama (Obito, a confirmar com o Victor) · Sunagakure (Gaara) · vale da emboscada na Chuva (Yahiko) · Vale do Fim (Hashirama e Madara adultos, Mito) · a Lua (Hamura).
+Ponte de Kannabi, País da Grama (Obito) · Sunagakure (Gaara) · vale da emboscada na Chuva (Yahiko) · Vale do Fim (Hashirama e Madara adultos, Mito) · a Lua (Hamura).
 
 ## O que fica fora desta lista de propósito
 - **O Kenji do futuro**, o da visão, não virou eco. Se um dia ele for um eco, isso é do Victor.
