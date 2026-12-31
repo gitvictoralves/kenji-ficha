@@ -529,5 +529,5 @@ Dez reformas do governo do Minato. É o que a vila vive hoje e o que um adulto d
 9. **Mural de pedidos.** Missão D continua sendo só de genin com equipe, como no cânone. Para aluno da Academia existe o **pedido de ajuda**: tarefa pequena pedida por alguém da vila, só com autorização dos pais, paga em moedinhas, **não conta como missão e não sobe posto**. O trabalho de sábado com o seu Goro entra aqui (falta a autorização da avó Ume).
 10. **Escola do selo.** O Minato e os poucos Uzumaki que sobraram em Konoha mantêm uma salinha de fūinjutsu para quem tem sangue Uzumaki. A Akari e o tio Sora podem dar aula lá.
 
-**Para conferir com o Victor:** a Jun formou aos 10 (caderno, seção 7). Para não contradizer a reforma 1, a leitura da mestra é que a regra veio depois da formatura dela, há menos de 6 anos.
+**A Jun e a reforma 1** (Victor, 31/12/2026: "Fica assim"): a regra da Academia sem atalho veio depois da formatura da Jun. Ela formou aos 10 (caderno, seção 7) e é da última turma que ainda pôde se formar cedo, o que também ajuda a entender por que ela entende bem o Kenji.
 
