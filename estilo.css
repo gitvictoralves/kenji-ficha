@@ -415,6 +415,20 @@ th{font-size:12.5px;color:var(--mut);font-weight:500}
 .psil{aspect-ratio:4/5;border-radius:8px;display:grid;place-items:center;font-family:var(--disp);font-size:20px;color:var(--mut);background:radial-gradient(60% 45% at 50% 32%,#2b3350 0 55%,transparent 56%),radial-gradient(90% 60% at 50% 110%,#2b3350 0 60%,transparent 61%),var(--night)}
 .pista h4{margin:0 0 4px;font-size:16px}.pista p{margin:0;font-size:14px}
 .pnone{color:var(--mut);font-size:14.5px;margin:0 0 8px}
+/* 3 ecos na cabeça e ecos não conectados (31/12) */
+.pcab{margin:0 0 14px}
+.pcab-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.pcab-top .plab{margin:0;font-size:14px}.pcab-top .plab b{color:var(--gold);font-family:var(--disp);font-weight:400;font-size:18px}
+.pdesc{min-height:40px;padding:6px 14px;font-size:14px;border-radius:999px}
+.pdesc[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--night)}
+.pvaga{display:flex;align-items:center;justify-content:center;min-width:120px;padding:6px 14px;border-style:dashed;color:var(--mut);font-weight:700;font-size:13.5px;cursor:default}
+.pnote{font-size:13px;color:var(--mut);margin:8px 0 0}
+.ptag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;margin-bottom:6px;border:1px solid var(--line2);color:var(--mut)}
+.ptag.on{border-color:var(--gold);color:var(--gold)}
+.persona.guardado{opacity:.78}
+.ppeso{display:flex;align-items:center;gap:6px;margin-top:4px!important}
+.ppeso b{font-family:var(--disp);font-weight:400}
+.ppeso .dots{display:flex;gap:2px}.ppeso .dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.ppeso .dots i.on{background:var(--hanko,#dd4a3d)}
 @media(max-width:600px){.patual header{grid-template-columns:110px minmax(0,1fr)}.patual h3{font-size:21px}.pmini header{grid-template-columns:76px minmax(0,1fr)}}
 
 /* NPCs */

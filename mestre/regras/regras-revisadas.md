@@ -509,6 +509,19 @@ Pedido do Victor: "a mesma questão dos jutsu do Menma é de todo e outro qualqu
 - Específico do Menma (fica só nele): +1 extra na trilha ao usar a Bijūdama, e a Bijūdama desgasta o selo (−5 de integridade por uso, recupera +1 por semana sem Sincronização com ele, até 90).
 - Na ficha: cada eco desbloqueado mostra a sua trilha no cartão da aba Personas, com − e +. Naruto do início começa em 0. O Menma também ficou em 0: a ficha não tinha número para ele, e o Kenji ainda não usou a Sincronização em jogo.
 
+### 16.1 Só 3 ecos na cabeça (Victor, 31/12/2026)
+
+Pedido do Victor (31/12/2026): "colocar uma regra de só 3 Ecos na cabeça por momento. Esses 3 podem ser trocados a cada descanso". Como a mestra lê a regra (o Victor pode mudar qualquer ponto):
+
+- Na cabeça do Kenji cabem **até 3 ecos desbloqueados** ao mesmo tempo. Esses 3 podem conversar com ele.
+- A **persona atual** é sempre um dos 3. Trocar a persona atual entre eles custa 0 e pode ser a qualquer momento. Só a persona atual empresta a signature e a Sincronização.
+- Um eco desbloqueado que não está entre os 3 fica **guardado**: não fala e não pode ser persona atual.
+- Quem está na cabeça só muda **num descanso** (uma noite de sono). Aí o Kenji guarda e traz quem quiser, até 3.
+- Eco recém-conectado entra na cabeça na hora se houver vaga; sem vaga, fica guardado até o próximo descanso.
+- Hoje: **Naruto do início (persona atual) e Menma**, 2 de 3 vagas.
+
+Na ficha, a aba Personas mostra "Na cabeça: x/3", deixa trocar a persona atual só entre os 3 e tem um botão de descanso para mudar quem está na cabeça. Todos os ecos aparecem na aba (pedido do Victor em 31/12: "queria os ecos visiveis na ficha, indepedente do Kenji não ter conhecido"), com nome, local e peso; os não conectados ficam marcados e não entram na cabeça. Segredos (requisitos, ganchos) continuam só na área do mestre.
+
 ## 17. Decisões da mestra sobre as pendências do jogo (decidido pela mestra em 31/12/2026, a pedido do Victor: "Defina por mim essas decisões")
 
 1. **Fôlego do olho aceso fora de luta.**
@@ -517,7 +530,7 @@ Pedido do Victor: "a mesma questão dos jutsu do Menma é de todo e outro qualqu
    - **Ketsugan fora de luta** (aceso sozinho perto de um eco, ou durante a conexão do coração): **10 de Fôlego por minuto**, sem chakra da Kurama. Em luta continua valendo a Parte B da Sharingan v3 (chakra da Kurama, sem Fôlego).
    - **Volta:** como o resto do Fôlego (a ficha enche com o descanso; uma noite de sono sempre devolve inteiro). Fôlego zerado com o olho aceso: apaga e −10 em testes mentais na cena (regra que já existia).
 2. **Vontade do Fogo, como volta.** Volta 1 ponto (máximo 1) quando o Kenji protege alguém ou cumpre uma promessa importante em cena sem pedir nada em troca; se isso não acontecer, volta sozinho no começo de cada mês de jogo.
-3. **Persona atual: Naruto do início.** É com quem o Kenji fala desde o dia 3. O Menma continua desbloqueado e fala quando a mestra quiser; trocar continua custando 0.
+3. **Persona atual: Naruto do início.** É com quem o Kenji fala desde o dia 3. O Menma continua desbloqueado e fala quando a mestra quiser; trocar continua custando 0. (Desde 31/12, os dois estão entre os 3 ecos na cabeça, §16.1.)
 4. **Chakra da turma:** Taro (Akimichi Genta) 250, Itsuki 140, Ren 130, Chihiro 110, Yui 100. O Kōsuke tem 550 (aprovado em 30/12). O Kenji tem 300.
 5. **Truque da avó Ume (apagar o olho):** teste de Controle de Chakra, mas fica fora do progresso, porque é sobre o olho (os olhos ficam de fora, §15.3).
 

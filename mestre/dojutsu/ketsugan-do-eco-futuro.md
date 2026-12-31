@@ -50,7 +50,7 @@ Um local pode guardar **mais de uma persona**, e nem toda conexão é simples. A
 
 ## Todos os locais de conexão (lista da mestra, 31/12/2026)
 
-A pedido do Victor ("Pode criar novos Ecos pro Kenji se conectar, não necessariamente as técnicas de cada mas definir quais são, locais e informações básicas"), a mestra criou 14 ecos novos. Um arquivo por eco e a tabela completa ficam em [ecos/indice.md](ecos/indice.md). Nenhum eco novo tem técnica: signature, Sincronização, ultimate, chakra e arte são do Victor.
+A pedido do Victor ("Pode criar novos Ecos pro Kenji se conectar, não necessariamente as técnicas de cada mas definir quais são, locais e informações básicas"), a mestra criou 14 ecos novos; depois o Victor pediu o Sasuke do início (15 no total). Um arquivo por eco e a tabela completa ficam em [ecos/indice.md](ecos/indice.md). Nenhum eco novo tem técnica: signature, Sincronização, ultimate, chakra e arte são do Victor.
 
 **Em Konoha**
 - Balanço da árvore grande da Academia: Naruto Uzumaki (início). Conectado no dia 3.
@@ -61,6 +61,7 @@ A pedido do Victor ("Pode criar novos Ecos pro Kenji se conectar, não necessari
 - Trilha da floresta pelo portão norte: Kushina menina (peso 4).
 - Pedra Memorial: o olho só acende fraco pelo Obito; a conexão é em Kannabi.
 - Pátio da família secundária, no complexo Hyūga: Neji menino (peso 5).
+- Píer do lago, na beira do distrito Uchiha, ao pôr do sol: Sasuke Uchiha (início), pedido do Victor em 31/12 (peso 4).
 - Casa do Fugaku, no distrito Uchiha: Uchiha Itachi (peso 8).
 - Topo do Monte dos Hokages, na cabeça do Quarto: Minato do mundo do Menma (peso 9).
 
@@ -71,9 +72,20 @@ A pedido do Victor ("Pode criar novos Ecos pro Kenji se conectar, não necessari
 - Vale do Fim: Hashirama e Madara da batalha (peso 10) e Uzumaki Mito (peso 8).
 - A Lua: Ōtsutsuki Hamura (peso 10).
 
-## Substituição de persona
+## Substituição de persona e os 3 ecos na cabeça
 
-A persona que acompanha o Kenji **pode ser substituída** por outra já desbloqueada. Ao trocar, o link com a anterior se desfaz: **ela não pode mais falar com o Kenji**. Quem acompanha, fala com ele e empresta a signature é só a persona atual — se o Naruto do início entrar, o Menma sai e não fala mais com ele (definido pelo Victor em 2026-12-26).
+**Substitui a regra antiga** (26/12), em que, ao trocar de persona, a anterior não podia mais falar com o Kenji.
+
+Pedido do Victor (31/12/2026): "colocar uma regra de só 3 Ecos na cabeça por momento. Esses 3 podem ser trocados a cada descanso". Como a mestra lê a regra (o Victor pode mudar qualquer ponto):
+
+- Na cabeça do Kenji cabem **até 3 ecos desbloqueados** ao mesmo tempo. Esses 3 podem conversar com ele.
+- A **persona atual** é sempre um dos 3. Trocar a persona atual entre eles custa 0 e pode ser a qualquer momento. Só a persona atual empresta a signature e a Sincronização.
+- Um eco desbloqueado que não está entre os 3 fica **guardado**: não fala e não pode ser persona atual.
+- Quem está na cabeça só muda **num descanso** (uma noite de sono). Aí o Kenji guarda e traz quem quiser, até 3.
+- Eco recém-conectado entra na cabeça na hora se houver vaga; sem vaga, fica guardado até o próximo descanso.
+- Hoje: **Naruto do início (persona atual) e Menma**, 2 de 3 vagas.
+
+Mesma regra nas regras do mestre, §16.1.
 
 ## Registro na ficha
 

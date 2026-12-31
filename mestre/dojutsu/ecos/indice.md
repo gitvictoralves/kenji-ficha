@@ -1,6 +1,6 @@
 # Ecos do Ketsugan: lista da mestra (SPOILERS)
 
-Criada pela mestra em 31/12/2026, a pedido do Victor: "Pode criar novos Ecos pro Kenji se conectar, não necessariamente as técnicas de cada mas definir quais são, locais e informações básicas."
+Criada pela mestra em 31/12/2026, a pedido do Victor (o Sasuke do início entrou depois, também a pedido dele): "Pode criar novos Ecos pro Kenji se conectar, não necessariamente as técnicas de cada mas definir quais são, locais e informações básicas."
 
 As regras dos ecos estão em [ketsugan-do-eco-futuro.md](../ketsugan-do-eco-futuro.md) e nas regras do mestre, §16. Um eco não é a pessoa: é a versão gravada de um momento, num lugar ligado ao coração e à história dela. Perto, o olho dourado acende sozinho (fora de luta, 10 de Fôlego por minuto, regras §17). Depois o Kenji precisa conectar o coração: automático se o coração dele já é parecido, com teste se não. Como esse teste funciona ainda está em aberto.
 
@@ -33,6 +33,7 @@ A dificuldade sugerida usa os nomes da tabela de testes da ficha (Fácil 10, Com
 | [Hashirama menino, as pedras do rio](hashirama-crianca.md) | passado desta Konoha | curva das pedras chatas, rio acima do campo do rio | 3 | automática |
 | [Hinata, atrás da cerca na neve](hinata-crianca.md) | do Naruto | cerca do bosque de cedros atrás da Academia, só com neve | 3 | teste Comum |
 | [Kotori, a menina que não dormiu](kotori.md) | futuro da visão | abrigo dentro do Monte dos Hokages | 4 | automática, precisa entrar no abrigo |
+| [Sasuke Uchiha (início), o píer ao pôr do sol](sasuke-inicio.md) | do Naruto | píer do lago, na beira do distrito Uchiha, ao pôr do sol | 4 | teste Difícil (Comum com o Naruto do início na cabeça); pedido do Victor em 31/12 |
 | [Kushina menina, os fios vermelhos](kushina-crianca.md) | passado desta Konoha | trilha da floresta pelo portão norte | 4 | teste Difícil |
 | [Madara menino, a outra margem](madara-crianca.md) | passado desta Konoha | a mesma curva do rio, margem de lá | 5 | teste Difícil; só com o Hashirama menino como persona atual |
 | [Uchiha Obito, debaixo das pedras](obito.md) | passado desta Konoha | Ponte de Kannabi (País da Grama); na Pedra Memorial o olho só acende fraco | 5 | automática em Kannabi |
@@ -51,7 +52,7 @@ A dificuldade sugerida usa os nomes da tabela de testes da ficha (Fácil 10, Com
 - Trilha do portão norte (Kushina).
 - Pedra Memorial (Obito, só o sinal fraco).
 - Complexo Hyūga, casa da família secundária (Neji).
-- Distrito Uchiha, casa do Fugaku (Itachi).
+- Distrito Uchiha: casa do Fugaku (Itachi); píer do lago, ao pôr do sol (Sasuke do início).
 
 ## Fora de Konoha
 Ponte de Kannabi, País da Grama (Obito) · Sunagakure (Gaara) · vale da emboscada na Chuva (Yahiko) · Vale do Fim (Hashirama e Madara adultos, Mito) · a Lua (Hamura).
@@ -61,5 +62,8 @@ Ponte de Kannabi, País da Grama (Obito) · Sunagakure (Gaara) · vale da embosc
 - Ninguém que está vivo neste mundo e o Kenji pode conhecer em pessoa como eco da mesma linha (ex.: Minato, Rin, Kakashi, Haku). O Minato do mundo do Menma é de outra linha, por isso não se funde nem é o Minato daqui.
 - **Fusão:** Hashirama menino com o Hashirama do Vale, e Madara menino com o Madara do Vale, são da mesma pessoa e da mesma linha: se fundem e o menino vira a forma padrão (regra da aba Personas).
 
-## Como pôr um eco na ficha quando o Kenji souber dele
-Na ficha, a aba Personas mostra um eco ainda não conectado como silhueta "???" só quando o Kenji já sabe onde ele está. Na lista `personas` da ficha, a entrada fica com `desbloqueada: false`, `conhecido: true` e `local` com o que o Kenji sabe do lugar (nada de nome nem segredo). Sem `conhecido: true`, o eco não aparece para o jogador.
+## Só 3 na cabeça (Victor, 31/12/2026)
+Até 3 ecos desbloqueados ficam na cabeça do Kenji, podem falar com ele e são as opções de persona atual (troca custa 0). Os outros ficam guardados e só entram num descanso. Leitura completa nas regras do mestre, §16.1.
+
+## Na ficha
+Desde 31/12 (Victor: "queria os ecos visiveis na ficha, indepedente do Kenji não ter conhecido"), a aba Personas mostra todos os ecos desta lista com nome, local e peso, marcados como não conectados. Requisitos, ganchos e segredos ficam só aqui. A lista que a ficha usa fica no index.html, na constante ECOS_CATALOGO. Quando o Kenji conectar um eco, ele entra na lista `personas` da ficha com `desbloqueada: true` e o mesmo `id` do catálogo, e o cartão de não conectado some sozinho.

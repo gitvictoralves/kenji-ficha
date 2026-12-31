@@ -20,7 +20,7 @@ Coragem pequena. Admira quem não desiste. Acha que ninguém espera nada dela.
 Que força também é ficar, e que tem gente que precisa de tempo, não de empurrão.
 
 ## Gancho de cena
-Se a persona atual for o **Naruto do início**, ela vê o laranja no olho do Kenji e some atrás do poste. Para falar com ela, talvez o Kenji tenha que trocar de persona antes (troca custa 0, e o Naruto não fala mais enquanto isso).
+Se a persona atual for o **Naruto do início**, ela vê o laranja no olho do Kenji e some atrás do poste. Para falar com ela, talvez o Kenji tenha que pôr outra persona como atual (troca custa 0 entre os 3 ecos na cabeça; se o Naruto continuar na cabeça, ele ainda pode falar e atrapalhar).
 
 ## Ainda não se sabe (a definir com o Victor)
 - Signature, técnicas da Sincronização e ultimate. O Byakugan é do sangue dela: a regra de dōjutsu copiado fica com o Victor.

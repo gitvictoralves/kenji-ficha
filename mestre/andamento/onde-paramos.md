@@ -14,7 +14,7 @@
 - Controle de Chakra 7 (0/34), Atletismo 5 (5/30), Taijutsu básico 5 (7/30). Controle do dia 5 já foi contado; Taijutsu do dia 5 também.
 - **Vontade do Fogo 0/1** (gasta no dia 5). Volta quando ele protege alguém ou cumpre uma promessa importante sem pedir nada em troca, ou no começo do mês de jogo (maio).
 - Natureza Vento (secundária não rolada). Persona Naruto do início desbloqueada. Trilha de Influência: Menma 0, Naruto 0.
-- **Persona atual: Naruto do início** (desde o dia 3). O Menma continua desbloqueado e fala quando a mestra quiser.
+- **Persona atual: Naruto do início** (desde o dia 3). O Menma continua desbloqueado e fala quando a mestra quiser. Na cabeça (regra dos 3, regras §16.1): Naruto e Menma, 2 de 3.
 - Fôlego 101/101. Sharingan aceso fora de luta gasta 5 por minuto; Ketsugan aceso fora de luta, 10 por minuto.
 - A ficha (index.html e dados-salvos.json) tem tudo.
 
