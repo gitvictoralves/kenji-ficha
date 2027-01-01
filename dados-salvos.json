@@ -1424,7 +1424,7 @@
   },
   {
    "nome": "Teuchi",
-   "foto": "",
+   "foto": "img/teuchi.webp",
    "papel": "dono da barraca de lámen Ichiraku",
    "conhecido": "",
    "relacao": "",
@@ -1436,7 +1436,7 @@
   },
   {
    "nome": "Ōta Genzō",
-   "foto": "",
+   "foto": "img/ota-genzo.webp",
    "papel": "vizinho de cerca da casa Senju; marceneiro aposentado",
    "conhecido": "",
    "relacao": "",
@@ -1448,7 +1448,7 @@
   },
   {
    "nome": "Matsuda Sanae",
-   "foto": "",
+   "foto": "img/matsuda-sanae.webp",
    "papel": "dona da casa de chá do atalho",
    "conhecido": "",
    "relacao": "",
@@ -1460,7 +1460,7 @@
   },
   {
    "nome": "Kajiwara Isao",
-   "foto": "",
+   "foto": "img/kajiwara-isao.webp",
    "papel": "ferreiro; pai do Uchiha Ren e marido da Mikoto",
    "conhecido": "",
    "relacao": "",
@@ -1472,7 +1472,7 @@
   },
   {
    "nome": "Uchiha Aya",
-   "foto": "",
+   "foto": "img/uchiha-aya.webp",
    "papel": "mãe da Chihiro; arquivista do Arquivo Central da vila",
    "conhecido": "",
    "relacao": "",
@@ -1484,7 +1484,7 @@
   },
   {
    "nome": "Akimichi Mari",
-   "foto": "",
+   "foto": "img/akimichi-mari.webp",
    "papel": "mãe do Taro; cozinheira do restaurante do clã Akimichi",
    "conhecido": "",
    "relacao": "",
@@ -1496,7 +1496,7 @@
   },
   {
    "nome": "Tachibana Ichirō",
-   "foto": "",
+   "foto": "img/tachibana-ichiro.webp",
    "papel": "pai da Yui; arquiteto civil do conselho",
    "conhecido": "",
    "relacao": "",
@@ -1508,7 +1508,7 @@
   },
   {
    "nome": "Hoshino Michiko",
-   "foto": "",
+   "foto": "img/hoshino-michiko.webp",
    "papel": "diretora do Lar dos Órfãos da Guerra",
    "conhecido": "",
    "relacao": "",
@@ -1520,7 +1520,7 @@
   },
   {
    "nome": "Kuroda Jin",
-   "foto": "",
+   "foto": "img/kuroda-jin.webp",
    "papel": "aluno do 2º ano da Academia; mora no Lar dos Órfãos",
    "conhecido": "",
    "relacao": "",
@@ -1532,7 +1532,7 @@
   },
   {
    "nome": "Sawada Ryūji",
-   "foto": "",
+   "foto": "img/sawada-ryuji.webp",
    "papel": "policial da Polícia mista; faz a ronda da rua da casa Senju",
    "conhecido": "",
    "relacao": "",
@@ -1544,7 +1544,7 @@
   },
   {
    "nome": "Sugiyama Nobu",
-   "foto": "",
+   "foto": "img/sugiyama-nobu.webp",
    "papel": "funcionário do mural de pedidos de ajuda",
    "conhecido": "",
    "relacao": "",
@@ -1556,7 +1556,7 @@
   },
   {
    "nome": "Uzumaki Hisae",
-   "foto": "",
+   "foto": "img/uzumaki-hisae.webp",
    "papel": "avó da Uzumaki Aoi; professora da salinha do selo",
    "conhecido": "",
    "relacao": "",
@@ -1568,7 +1568,7 @@
   },
   {
    "nome": "Yoshida Kanbei",
-   "foto": "",
+   "foto": "img/yoshida-kanbei.webp",
    "papel": "zelador da Academia",
    "conhecido": "",
    "relacao": "",
@@ -1580,7 +1580,7 @@
   },
   {
    "nome": "Fujiwara Daichi",
-   "foto": "",
+   "foto": "img/fujiwara-daichi.webp",
    "papel": "aluno do 4º ano; o valentão do pátio",
    "conhecido": "",
    "relacao": "",
@@ -1592,7 +1592,7 @@
   },
   {
    "nome": "Yamanaka Kaede",
-   "foto": "",
+   "foto": "img/yamanaka-kaede.webp",
    "papel": "florista; mãe da Yamanaka Mio e esposa do Inoichi",
    "conhecido": "",
    "relacao": "",
@@ -1604,7 +1604,7 @@
   },
   {
    "nome": "Uchiha Teyaki e Uruchi",
-   "foto": "",
+   "foto": "img/uchiha-teyaki-e-uruchi.webp",
    "papel": "casal da loja de senbei do distrito Uchiha; avós da professora Jun",
    "conhecido": "",
    "relacao": "",
@@ -1688,7 +1688,7 @@
   },
   {
    "nome": "Uchiha Hōsen",
-   "foto": "",
+   "foto": "img/uchiha-hosen.webp",
    "papel": "ancião do conselho do clã Uchiha",
    "conhecido": "",
    "relacao": "",
@@ -1700,7 +1700,7 @@
   },
   {
    "nome": "Uchiha Raita",
-   "foto": "",
+   "foto": "img/uchiha-raita.webp",
    "papel": "aluno do último ano da Academia; primo da Chihiro",
    "conhecido": "",
    "relacao": "",
@@ -1712,7 +1712,7 @@
   },
   {
    "nome": "Hyūga Kaname",
-   "foto": "",
+   "foto": "img/hyuga-kaname.webp",
    "papel": "ancião da casa principal dos Hyūga",
    "conhecido": "",
    "relacao": "",
@@ -1724,7 +1724,7 @@
   },
   {
    "nome": "Nara Shikaku",
-   "foto": "",
+   "foto": "img/nara-shikaku.webp",
    "papel": "chefe do clã Nara",
    "conhecido": "",
    "relacao": "",
@@ -1736,7 +1736,7 @@
   },
   {
    "nome": "Akimichi Chōza",
-   "foto": "",
+   "foto": "img/akimichi-choza.webp",
    "papel": "chefe do clã Akimichi",
    "conhecido": "",
    "relacao": "",
@@ -1748,7 +1748,7 @@
   },
   {
    "nome": "Yamanaka Inoichi",
-   "foto": "",
+   "foto": "img/yamanaka-inoichi.webp",
    "papel": "chefe do clã Yamanaka; Divisão de Inteligência",
    "conhecido": "",
    "relacao": "",
@@ -1760,7 +1760,7 @@
   },
   {
    "nome": "Aburame Shibi",
-   "foto": "",
+   "foto": "img/aburame-shibi.webp",
    "papel": "chefe do clã Aburame",
    "conhecido": "",
    "relacao": "",
@@ -1772,7 +1772,7 @@
   },
   {
    "nome": "Inuzuka Tsume",
-   "foto": "",
+   "foto": "img/inuzuka-tsume.webp",
    "papel": "chefe do clã Inuzuka",
    "conhecido": "",
    "relacao": "",
@@ -1784,7 +1784,7 @@
   },
   {
    "nome": "Nara Sayuri",
-   "foto": "",
+   "foto": "img/nara-sayuri.webp",
    "papel": "mãe da Yui; cuida da floresta dos cervos",
    "conhecido": "",
    "relacao": "",
@@ -1796,7 +1796,7 @@
   },
   {
    "nome": "Nara Tomoe",
-   "foto": "",
+   "foto": "img/nara-tomoe.webp",
    "papel": "mãe do Nara Haruki",
    "conhecido": "",
    "relacao": "",
@@ -1808,7 +1808,7 @@
   },
   {
    "nome": "Aburame Kikyō",
-   "foto": "",
+   "foto": "img/aburame-kikyo.webp",
    "papel": "apicultora do clã Aburame; mãe da Suzu",
    "conhecido": "",
    "relacao": "",
@@ -1820,7 +1820,7 @@
   },
   {
    "nome": "Inuzuka Gen",
-   "foto": "",
+   "foto": "img/inuzuka-gen.webp",
    "papel": "veterinário dos cães do clã Inuzuka; pai do Kaoru",
    "conhecido": "",
    "relacao": "",
@@ -2222,5 +2222,5 @@
    "txt": "Regras aprovadas em 30/12: marco de treino, salto de tempo novo, refazer o que já acertou (+5), Vontade do Fogo também para rerolar, cura da Kurama. Controle de Chakra subiu de 6 para 7 (0/34); Atletismo 5/30; Taijutsu básico 7/30."
   }
  ],
- "versao": "2026-12-31z"
+ "versao": "2027-01-01a"
 }
