@@ -700,7 +700,7 @@
      "tipo": "Ninjutsu, espaço-tempo",
      "estado": "Sabe",
      "custo": "",
-     "foto": "",
+     "foto": "img/jutsu-minato-hiraishin.webp",
      "nota": "Aparece na hora onde deixou uma marca: a kunai de três pontas, um selo no chão ou no corpo de alguém. É o que dá o nome de Relâmpago Amarelo.",
      "segredo": false
     },
@@ -710,18 +710,28 @@
      "tipo": "Ninjutsu",
      "estado": "Sabe",
      "custo": "",
-     "foto": "",
+     "foto": "img/jutsu-minato-rasengan.webp",
      "nota": "A esfera de chakra girando na palma, criação dele.",
      "segredo": false
     },
     {
-     "nome": "Rasengan de Vento (completo)",
+     "nome": "Fūton: Rasengan do Vento Cortante",
      "rank": "S",
      "tipo": "Ninjutsu, Vento",
      "estado": "Sabe",
      "custo": "",
-     "foto": "",
-     "nota": "O Rasengan com a natureza vento, completo.",
+     "foto": "img/jutsu-minato-rasengan-vento.webp",
+     "nota": "O Rasengan completo com Vento, verde-esmeralda: lâminas em espiral, pode ser arremessado e se abre ao acertar.",
+     "segredo": false
+    },
+    {
+     "nome": "Fūton: Dai Rasengan do Vento Primordial",
+     "rank": "S+",
+     "tipo": "Ninjutsu, Vento, Senjutsu",
+     "estado": "Sabe",
+     "custo": "",
+     "foto": "img/jutsu-minato-dai-rasengan.webp",
+     "nota": "Versão máxima do Rasengan de Vento: Modo Sábio, Vento e Hiraishin numa esfera gigante verde-esmeralda com oito lâminas. Pode arremessar, teleportar para uma marca ou detonar no ar como tempestade cortante.",
      "segredo": false
     },
     {
@@ -730,7 +740,7 @@
      "tipo": "Senjutsu",
      "estado": "Sabe",
      "custo": "",
-     "foto": "",
+     "foto": "img/jutsu-minato-modo-sabio.webp",
      "nota": "Modo Sábio perfeito, aprendido na linha do Jiraiya.",
      "segredo": false
     },
@@ -740,7 +750,7 @@
      "tipo": "Invocação",
      "estado": "Sabe",
      "custo": "",
-     "foto": "",
+     "foto": "img/jutsu-minato-kuchiyose.webp",
      "nota": "Invoca os sapos do Monte Myōboku, como o Jiraiya.",
      "segredo": false
     },
@@ -750,7 +760,7 @@
      "tipo": "Fūinjutsu",
      "estado": "Sabe",
      "custo": "",
-     "foto": "",
+     "foto": "img/jutsu-minato-selamentos.webp",
      "nota": "Mestre de selos e barreiras.",
      "segredo": false
     },
@@ -760,7 +770,7 @@
      "tipo": "Ninjutsu, espaço-tempo",
      "estado": "Sabe",
      "custo": "",
-     "foto": "",
+     "foto": "img/jutsu-minato-hiraishin-rede.webp",
      "nota": "Marcas de Hiraishin escondidas por Konoha: ele chega a qualquer ponto da vila num piscar (regras, §18). Se alguém apagar ou mudar uma marca, é sinal de traidor por dentro.",
      "segredo": true
     }
@@ -2443,5 +2453,5 @@
    "txt": "Regras aprovadas em 30/12: marco de treino, salto de tempo novo, refazer o que já acertou (+5), Vontade do Fogo também para rerolar, cura da Kurama. Controle de Chakra subiu de 6 para 7 (0/34); Atletismo 5/30; Taijutsu básico 7/30."
   }
  ],
- "versao": "2027-01-01f"
+ "versao": "2027-01-01g"
 }
