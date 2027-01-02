@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=2027-01-01e">
+<link rel="stylesheet" href="estilo.css?v=2027-01-01f">
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -1258,7 +1258,7 @@ function npcVFicha(n){if(!ND.spoil)return[npcGate("A ficha de números dos NPCs 
  const d=npcDeriv(n);
  out.push(h("h4",{},"Recursos"),h("div",{class:"npc-res"},...[["Vida",d.vida,"80 + 2×Vigor + Estamina"],["Chakra",d.chakra,d.chakraManual?"valor da mestra (a tabela por faixa daria "+fmt(d.chakraTab)+")":"tabela por faixa do atributo de Chakra"],["Fôlego",d.folego,"30 + 2×Estamina + Agilidade"]].map(([l,v,f])=>h("div",{},h("span",{},l),h("b",{},fmt(Math.round(v))),h("small",{},f)))));
  out.push(h("h4",{},"Atributos"),h("div",{class:"npc-atr"},...ATR.map(([k,l])=>{const raw=String(st.atr?.[k]??"").trim(),v=num(raw);return h("div",{},h("span",{class:"npc-rk"},raw===""?"—":rank(v)),h("span",{class:"nm"},l),h("b",{},raw===""?"—":fmt(v)),h("i",{style:"--w:"+clamp(v,0,100)+"%"}))})));
- out.push(h("h4",{},"Derivados"),h("div",{class:"npc-der"},...[["Ninjutsu",d.nin,1],["Genjutsu",d.gen,1],["Taijutsu",d.tai,1],["Velocidade",d.vel,1],["Desvio",d.desv],["Bloqueio",d.bloq],["PA por rodada",d.pa],["Iniciativa",d.ini],["Velocidade em km/h",d.kmh]].map(([l,v,r])=>h("div",{},h("span",{},l),h("b",{},fmt(Math.round(v*10)/10)),r?h("span",{class:"npc-rk sm"},rank(v)):null))));
+ out.push(h("h4",{},"Derivados"),h("div",{class:"npc-der"},...[["Ninjutsu",d.nin,1],["Genjutsu",d.gen,1],["Taijutsu",d.tai,1],["Velocidade",d.vel,1],["Desvio",d.desv],["Bloqueio",d.bloq],["PA por rodada",d.pa],["Iniciativa",d.ini],["km/h",d.kmh]].map(([l,v,r])=>h("div",{},h("span",{},l),h("b",{},fmt(Math.round(v*10)/10)),r?h("span",{class:"npc-rk sm"},rank(v)):null))));
  const per=(n.pericias||[]).filter(p=>p.n);
  if(per.length)out.push(h("h4",{},"Perícias"),h("div",{class:"npc-per"},...per.map(p=>{const v=npcPerV(n,p);return h("div",{},h("span",{},p.n,h("small",{},(p.b?String(p.b).split("+").map(k=>ATRN[k]||k).join(" + "):"sem base")+" · proficiência "+fmt(num(p.p)))),h("b",{},v==null?"—":fmt(Math.round(v*10)/10)))})));
  if(st.nota)out.push(h("h4",{},"Notas da mestra"),h("p",{},npcTx(st.nota)));

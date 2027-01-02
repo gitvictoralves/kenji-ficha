@@ -601,8 +601,8 @@ dialog::backdrop{background:rgba(6,9,18,.82)}
 /* ficha completa dos NPCs (01/01/2027) */
 .npc-bar{grid-template-columns:minmax(0,1fr) auto auto}
 @media(max-width:480px){.npc-bar{grid-template-columns:minmax(0,1fr) auto}.npc-bar #npc-novo{grid-column:1/-1}}
-.npc-flag{position:absolute;top:6px;left:6px;z-index:1;font-size:11px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--gold);color:var(--night)}
-#npc-dlg{width:min(96vw,680px)}
+.npc-card .npc-flag{display:block;position:absolute;top:6px;left:6px;z-index:1;font-size:11px;font-weight:700;line-height:1.5;margin:0;padding:1px 8px;border-radius:999px;background:var(--gold);color:var(--night)}
+#npc-dlg{width:min(96vw,680px);min-height:min(86vh,620px)}
 #npc-dlg .sheet-head{position:sticky;top:-18px;background:var(--night2);padding:10px 0 8px;margin:-10px 0 4px;z-index:2}
 #npc-dlg .sheet-head #npc-ed{min-height:38px;padding:4px 14px}
 .npc-tabs{display:flex;width:100%;margin:0 0 14px}.npc-tabs button{flex:1;padding:4px 6px}
