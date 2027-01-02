@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=2027-01-01g">
+<link rel="stylesheet" href="estilo.css?v=2027-01-01h">
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -682,13 +682,13 @@ function evoPts(t){const e=ev(),r=num(e.ritmo)||1;let b=0;
  else b=num(e.marco[t.marco]);
  return Math.max(0,Math.round(b*r))}
 function drawEvoInfo(){const e=ev(),box=$("per-regras");if(!box)return;const r=num(e.ritmo)||1,mx=r!==1?" (já vezes o ritmo "+fmt(r)+")":"";const m=k=>fmt(Math.round(num(k)*r));
- box.replaceChildren(h("summary",{},"Como as perícias sobem"),
+ box.replaceChildren(...[h("summary",{},"Como as perícias sobem"),
   h("p",{},"Com dois atributos, a base é a média dos dois. Dia jogado: 1 vez por dia em cada perícia, numa cena de treino de verdade: falha "+m(e.dia.falha)+", falha que move "+m(e.dia.move)+", sucesso "+m(e.dia.suc)+", sucesso limpo "+m(e.dia.limpo)+"; aprender algo novo em cena, mais "+m(e.dia.novo)+mx+"."),
   h("p",{},"Salto de tempo: 1 perícia principal e 1 secundária, um d100 para cada. Principal: falha "+m(e.salto.falha)+", falha que move "+m(e.salto.move)+", sucesso "+m(e.salto.suc)+", sucesso limpo "+m(e.salto.limpo)+"; secundária: "+fmt(num(e.salto.sec))+"% disso; aprender algo novo no período, mais "+m(e.salto.novo)+"."),
   h("p",{},"Marco de treino: terminar um exercício de professor ou aprender técnica nova dá Difícil +"+m(e.marco.dif)+", Muito difícil +"+m(e.marco.mdif)+", Além +"+m(e.marco.alem)+", fora do limite de 1 vez por dia."),
   h("p",{},"Subir 1 de proficiência custa "+fmt(num(e.custoBase))+" + "+fmt(num(e.custoProf))+" × a proficiência atual. O atributo sobe "+fmt(num(e.atrPasso))+" a cada "+cadaN()+" pontos de proficiência ganhos, até o teto genético. Os olhos ficam de fora: sobem por marco de história. A página sobe sozinha quando o progresso chega no alvo."),
   h("p",{},"Regras da mestra: refazer algo que ele já acertou dá +5. A signature de uma persona sem o olho aceso: a primeira vez é Controle Muito difícil, depois Difícil."),
-  evoMudado()?h("p",{style:"color:var(--gold)"},"Você mudou o ritmo: os números acima já são os seus. O combinado nas regras (§15) fica no botão Voltar ao combinado."):null)}
+  evoMudado()?h("p",{style:"color:var(--gold)"},"Você mudou o ritmo: os números acima já são os seus. O combinado nas regras (§15) fica no botão Voltar ao combinado."):null].filter(Boolean))}
 function drawEvoForm(){const box=$("evo-form");if(!box)return;const e=ev();
  const set=(path,v)=>{const x=ev();let o=x;for(const k of path.slice(0,-1))o=o[k];o[path.at(-1)]=v;S.ficha.evo=x;saveDoc("ficha");drawEvoInfo();drawEvoTreino(true);drawPericias()};
  const nf=(lab,path,o={})=>{let v=e;for(const k of path)v=v[k];const id="ev-"+path.join("-");const inp=h("input",{type:"number",id,step:"any",min:"0",inputmode:"decimal",value:v});
@@ -706,7 +706,7 @@ const ET={i:0,tipo:"dia",res:"suc",novo:false,marco:"dif",conf:false};
 function drawEvoTreino(soft){const box=$("evo-treino");if(!box)return;const P=S.ficha.per;if(ET.i>=P.length)ET.i=0;const x=P[ET.i];if(!x)return;
  const pts=evoPts(ET),ja=ET.tipo==="dia"&&x.diaTreino===hojeKey();
  const sel=(id,lab,val,opts,on)=>h("div",{},h("label",{for:id},lab),h("select",{id,on:{change:e=>{on(e.target.value);ET.conf=false;drawEvoTreino()}}},...opts.map(([v,l])=>h("option",{value:v,selected:String(val)===String(v)},l))));
- box.replaceChildren(h("h3",{},"Registrar treino"),h("p",{class:"small"},"Soma os pontos no progresso da perícia pelo seu ritmo. Hoje na campanha: "+hojeTxt()+"."),
+ box.replaceChildren(...[h("h3",{},"Registrar treino"),h("p",{class:"small"},"Soma os pontos no progresso da perícia pelo seu ritmo. Hoje na campanha: "+hojeTxt()+"."),
   h("div",{class:"evo-f"},sel("et-p","Perícia",ET.i,P.map((p,i)=>[i,p.n]),v=>ET.i=num(v)),
    sel("et-t","Tipo",ET.tipo,[["dia","Dia jogado"],["sp","Salto de tempo: principal"],["ss","Salto de tempo: secundária"],["marco","Marco de treino"]],v=>ET.tipo=v),
    ET.tipo==="marco"?sel("et-m","Dificuldade",ET.marco,MARCO_EVO,v=>ET.marco=v):sel("et-r","Resultado",ET.res,RES_EVO,v=>ET.res=v)),
@@ -714,7 +714,7 @@ function drawEvoTreino(soft){const box=$("evo-treino");if(!box)return;const P=S.
   ja?h("p",{class:"small",style:"color:var(--orange2)"},x.n+" já ganhou progresso de dia jogado hoje ("+hojeTxt()+"). A regra é 1 vez por dia."):null,
   h("div",{class:"evo-bar"},h("b",{class:"evo-pts"},"+"+pts),h("span",{class:"small"},"Progresso "+fmt(num(x.prog))+" de "+custoSubir(x.p)),
    h("button",{type:"button",class:"pri",on:{click:()=>{if(ja&&!ET.conf){ET.conf=true;drawEvoTreino();return}const tx=ET.tipo==="marco"?"marco "+MARCO_EVO.find(z=>z[0]===ET.marco)[1]:((ET.tipo==="dia"?"dia jogado":ET.tipo==="sp"?"salto, principal":"salto, secundária")+", "+RES_EVO.find(z=>z[0]===ET.res)[1].toLowerCase()+(ET.novo?", aprendeu algo novo":""));
-    x.prog=num(x.prog)+pts;if(ET.tipo==="dia")x.diaTreino=hojeKey();addLog("Treino: "+x.n+" +"+pts+" ("+tx+").");subir(ET.i);saveDoc("ficha");ET.conf=false;ET.novo=false;refresh(true);toast(x.n+" +"+pts+".")}}},ja&&ET.conf?"Somar mesmo assim":"Somar ao progresso")))}
+    x.prog=num(x.prog)+pts;if(ET.tipo==="dia")x.diaTreino=hojeKey();addLog("Treino: "+x.n+" +"+pts+" ("+tx+").");subir(ET.i);saveDoc("ficha");ET.conf=false;ET.novo=false;refresh(true);toast(x.n+" +"+pts+".")}}},ja&&ET.conf?"Somar mesmo assim":"Somar ao progresso"))].filter(Boolean))}
 function drawEvo(){drawEvoInfo();if(!$("evo-box")?.open)return;drawEvoForm()}
 
 /* ---------- combat ---------- */
