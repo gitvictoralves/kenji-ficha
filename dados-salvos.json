@@ -721,7 +721,7 @@
      "estado": "Sabe",
      "custo": "",
      "foto": "",
-     "nota": "O Rasengan com a natureza vento, completo (caderno, seção 11).",
+     "nota": "O Rasengan com a natureza vento, completo.",
      "segredo": false
     },
     {
@@ -731,7 +731,7 @@
      "estado": "Sabe",
      "custo": "",
      "foto": "",
-     "nota": "Modo Sábio perfeito, aprendido na linha do Jiraiya (caderno, seção 11).",
+     "nota": "Modo Sábio perfeito, aprendido na linha do Jiraiya.",
      "segredo": false
     },
     {
@@ -751,7 +751,7 @@
      "estado": "Sabe",
      "custo": "",
      "foto": "",
-     "nota": "Mestre de selos: reconheceria a base de um selo Hakke e o defeito dele.",
+     "nota": "Mestre de selos e barreiras.",
      "segredo": false
     },
     {
@@ -2443,5 +2443,5 @@
    "txt": "Regras aprovadas em 30/12: marco de treino, salto de tempo novo, refazer o que já acertou (+5), Vontade do Fogo também para rerolar, cura da Kurama. Controle de Chakra subiu de 6 para 7 (0/34); Atletismo 5/30; Taijutsu básico 7/30."
   }
  ],
- "versao": "2027-01-01e"
+ "versao": "2027-01-01f"
 }
