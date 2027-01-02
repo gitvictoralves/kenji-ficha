@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=2027-01-01h">
+<link rel="stylesheet" href="estilo.css?v=2027-01-01i">
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -1242,7 +1242,7 @@ const npcPerV=(n,p)=>{const ks=String(p.b||"").split("+").filter(Boolean);if(!ks
 const rkCls=r=>"rank rank-"+String(r||"").toLowerCase().replace("+","plus");
 function npcSave(){if(ND.n)saveItem("npcs",ND.n)}
 function npcOpen(n){ND.n=n;ND.tab="sobre";ND.ed=false;ND.spoil=false;ND.add=null;npcDraw();$("npc-dlg").showModal();$("npc-dlg").scrollTop=0}
-function npcDraw(){const n=ND.n;if(!n)return;$("npc-t").textContent=n.nome||"";$("npc-ed").textContent=ND.ed?"Pronto":"Editar";$("npc-ed").classList.toggle("pri",ND.ed);
+function npcDraw(){const n=ND.n;if(!n)return;$("npc-t").textContent=n.nome||"";$("npc-ed").textContent=ND.ed?"Pronto":"Editar";$("npc-ed").classList.toggle("pri",ND.ed);$("npc-ed").classList.toggle("ghost",!ND.ed);
  const nj=(n.jutsus||[]).length,nf=(n.fotos||[]).length+(n.foto?1:0);
  const tabs=h("div",{class:"segc npc-tabs",role:"tablist","aria-label":"Partes da ficha"},...[["sobre","Sobre",""],["ficha","Ficha",""],["jutsus","Jutsus",nj?" "+nj:""],["fotos","Fotos",nf?" "+nf:""]].map(([k,l,c])=>h("button",{type:"button",role:"tab","aria-selected":String(ND.tab===k),on:{click:()=>{ND.tab=k;ND.add=null;npcDraw();$("npc-dlg").scrollTop=0}}},l,c?h("small",{},c):null)));
  const body=ND.ed?({sobre:npcEdSobre,ficha:npcEdFicha,jutsus:npcEdJutsus,fotos:npcEdFotos}[ND.tab])(n):({sobre:npcVSobre,ficha:npcVFicha,jutsus:npcVJutsus,fotos:npcVFotos}[ND.tab])(n);
