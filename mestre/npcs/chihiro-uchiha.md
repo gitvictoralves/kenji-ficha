@@ -32,6 +32,13 @@ Frases dela: "Quem disse isso?", "Onde está escrito?", "Isso foi terça. Não, 
 
 - Turma da Academia (turma da professora Uchiha Jun), junto com o Kenji.
 
+## Ficha de números (na página, criada pela mestra em 01/01/2027)
+
+- Na ficha do jogador, aba NPCs, Chihiro: atributos, perícias, jutsus e fotos (dados em `dados-salvos.json`).
+- Decisão da mestra: atributos pensados para bater com os ranks que ela já tinha no caderno §7 (Ninjutsu E, Genjutsu F, Taijutsu F, Velocidade E, Controle E); chakra 110, o aprovado em 31/12 (regras §17). A cabeça dela aparece nas perícias (Leitura e escrita, Caligrafia, Investigação), não no atributo.
+- Jutsus: Sentir o próprio chakra e Papel na palma vêm do jogo (dia 2). O Gōkakyū "aprendendo" é decisão da mestra a partir do "treina pouco o Katon" do caderno.
+- Natureza Fogo: papel de natureza do dia 3. O gene do Sharingan **não** aparece na ficha (segredo, caderno §9); lá só diz "ainda não despertou".
+
 ## Segredos
 
 - Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`, seções 7 (perfil) e 9 (segredos).

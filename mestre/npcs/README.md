@@ -2,6 +2,17 @@
 
 Área dos personagens importantes da campanha. Um arquivo por NPC, sempre no mesmo formato: foto, ficha, história e comportamento. Esta pasta faz parte da área do mestre (aba Mestre, atrás do aviso de spoiler), então páginas e índice podem citar segredo. **Regra (31/12/2026):** o lugar oficial dos segredos é o caderno (`mestre/caderno/caderno-de-mestre-SPOILERS.md`, seção 9); quando uma página, o índice ou uma tabela de `mestre/vilas/` resume um segredo, marca como segredo e aponta a seção do caderno. Se a página e o caderno discordarem, vale o caderno. O que o jogador vê dos NPCs fica só no cartão da ficha (`dados-salvos.json`), sem segredo.
 
+## Ficha completa na página (01/01/2027)
+
+Pedido do Victor em 01/01/2027: cada NPC tem na ficha do jogador (aba NPCs) quatro partes:
+
+- **Sobre:** foto, papel, importância, relação, dados, história, comportamento e aparições (o cartão de antes).
+- **Ficha:** posto, vila, natureza, kekkei genkai, Vontade, talento, os 11 atributos, perícias e notas da mestra. Vida, Chakra, Fôlego e os derivados saem sozinhos pelas fórmulas das regras (§1). **Fica atrás de aviso**, porque número exato de NPC é segredo da mestra (caderno §9).
+- **Jutsus:** cada jutsu com rank, tipo, situação, custo, nota e foto se tiver. Jutsu marcado como segredo só aparece depois do aviso.
+- **Fotos:** a foto principal ("agora"), fotos **por idade** (quando o NPC crescer na história) e fotos **de eventos**, cada uma com quando e legenda. Foto marcada como segredo só aparece depois do aviso.
+
+Tudo se edita pelo botão Editar do próprio NPC e salva sozinho no navegador. Foto pode ser um endereço (`img/nome.webp`, o melhor, porque não pesa) ou um arquivo (a página encolhe). O botão **+ NPC** cria um NPC novo. Primeiros preenchidos, de teste: **Chihiro** e **Minato** (números da mestra; ver a página de cada um). Os dados ficam em `dados-salvos.json`, no campo `npcs` (`stats`, `pericias`, `jutsus`, `fotos`).
+
 ## Importância na história (0 a 10)
 
 Pedido do Victor em 31/12/2026: todo NPC tem uma nota de importância para a história. A nota é da mestra e muda com o jogo: sobe quando o NPC ganha peso em cena, desce quando sai da história.

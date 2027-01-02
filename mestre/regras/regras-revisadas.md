@@ -24,6 +24,8 @@ Status: **aprovada** = Victor aprovou; **em teste** = usada em cena, não fechad
 | Iniciativa | Velocidade + Percepção ÷ 2 | em discussão | Derivados |
 | Velocidade em km/h | 10 + Velocidade² ÷ 80, com comparação | em teste | Ficha, cartão de velocidade |
 | Perícia | atributo base + proficiência (base de dois atributos = média deles); Liderança/Intimidação +10 pelo grupo | em teste | Tabela de perícias |
+| Evolução por treino (§15) | pontos por resultado; subir custa fixo + por proficiência; atributo sobe a cada N de proficiência. **O ritmo é do Victor (01/01/2027):** o padrão é o da §15 e o que vale é o que estiver na ficha | aprovada | Perícias: Registrar treino e Ritmo da evolução |
+| Ficha de NPC | Vida, Chakra, Fôlego e derivados pelas mesmas fórmulas do Kenji, a partir dos atributos do NPC; Chakra pode ser o valor da mestra (aí a tabela fica só de referência) | aprovada | NPCs: aba Ficha de cada NPC |
 | Teste geral d100 | 50 + Valor − Dificuldade, entre 5 e 95 | em teste | Dados, com seletor de atributo/perícia |
 | Dificuldades e modificadores | 10/20/30/40/50; ajuda +10, calma +5, pressa −10, olhos fechados −10, foco −5 | em discussão | Dados, botões |
 | Margem | sucesso por 30+ limpo; falha por 30+ complicação leve | em discussão | Resultado do teste |
@@ -496,6 +498,11 @@ Pedido: fechar a pendência "como treino vira número na ficha". Treino de verda
 ### 15.2c Regras da mestra usadas em cena (30/12/2026)
 - Refazer algo que ele já acertou: +5.
 - Signature de persona usada sem o olho dourado aceso: a primeira vez é Controle Muito difícil; depois fica Difícil.
+
+### 15.0 O ritmo agora é do Victor (pedido dele em 01/01/2027: "quero aumentar eu mesmo o quanto evolui diariamente os atributos")
+- Na ficha, aba Ficha > Perícias, o quadro **Ritmo da evolução: você ajusta** deixa o Victor mudar todos os números desta seção: pontos do dia jogado, do salto de tempo e do marco, o custo para subir, a cada quantos pontos de proficiência o atributo sobe e quanto ele sobe, e um **ritmo geral** que multiplica todos os pontos (1 = normal, 2 = dobro).
+- Os números abaixo são o **padrão combinado** (o botão Voltar ao combinado põe eles de volta). **Vale o que estiver na ficha.** Mudar o ritmo vale para os próximos treinos e não refaz os antigos.
+- O quadro **Registrar treino** soma os pontos sozinho: escolhe a perícia, o tipo (dia jogado, salto principal ou secundário, marco) e o resultado. O dia jogado guarda o dia da campanha e avisa se a perícia já ganhou naquele dia (a regra de 1 vez por dia continua; dá para somar mesmo assim, se a mestra liberar).
 
 ### 15.3 Subir
 - Subir 1 de proficiência custa **20 + 2 × a proficiência atual** (a fórmula da pendência antiga).

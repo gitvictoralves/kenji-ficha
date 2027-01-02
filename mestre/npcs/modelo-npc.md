@@ -22,6 +22,10 @@
 
 - (Sessões/cenas em que já apareceu, ou "ainda não apareceu em cena".)
 
+## Ficha de números (na página)
+
+- Atributos, perícias, jutsus (com foto) e fotos por idade e por evento ficam na ficha do jogador, aba NPCs, botão Editar do NPC (README desta pasta). Aqui só vai o que foi decisão e de onde veio.
+
 ## Segredos
 
 - Ficam no caderno do mestre: `mestre/caderno/caderno-de-mestre-SPOILERS.md`, seção ___.

@@ -279,7 +279,95 @@
    "historia": "Chihiro cresceu na casa do chefe do clã, no distrito Uchiha, organizada como um arquivo: a estante da mãe na sala, o gabinete do pai sempre trancado. Aos domingos à tarde, o pai a deixa separar relatórios velhos, já encerrados e sem importância, na mesa da cozinha — é o único tempo que os dois passam juntos sem plateia.\n\nO lema dela, \"provar fatos, não boatos\", veio da mãe: foi um papel achado por Aya no arquivo que provou a inocência de um Uchiha acusado, e foi assim que os pais se conheceram. O sonho dela é organizar o arquivo da Polícia. O medo, apagar um registro importante.\n\nEla quer o Sharingan pelo motivo errado para uma Uchiha: ler uma página inteira num olhar e nunca mais copiar errado. E treina pouco o Katon — um primo mais velho já a chamou de \"Uchiha sem fogo\". Um dia perguntou ao pai quem ele tinha perdido para despertar o Mangekyō. Ele não respondeu e saiu da mesa. Ela nunca mais perguntou em voz alta — mas a pergunta está na coluna de dúvidas do caderno dela, com data.",
    "comportamento": "Metódica, curiosa, pouco competitiva. Talento: memória documental e caligrafia. Seu defeito: acredita mais no que está escrito do que em quem está na frente dela; quando não tem certeza, não age — fica parada conferindo.\n\nGestos: empurra os óculos com o nó do dedo indicador, nunca com a ponta. Quando fica nervosa, confere as coisas três vezes: conta os lápis, confere a data da página, aperta o nó do lenço índigo. Não ri alto: quando acha graça, anota alguma coisa e esconde a boca atrás do caderno.\n\nFrases dela: \"Quem disse isso?\", \"Onde está escrito?\", \"Isso foi terça. Não, quarta.\" Chama o pai de \"pai\" em casa e de \"comandante\" na sede da Polícia, porque ele pediu uma vez e ela nunca esqueceu.",
    "aparicoes": "- Turma da Academia (turma da professora Uchiha Jun), junto com o Kenji.\n- Dia 1: anotou tudo e desconfiou do olho do Kenji. No almoço, sentou com o grupo. O Kenji contou a ela da voz e do sonho do monstro de dez caudas (promessa de mindinho) e ela escreveu \"Acredito.\". Tem \"uma lista inteira\" de perguntas.\n- Dia 2: sentou do lado do Kenji; com a ajuda dele achou o próprio chakra (\"pequenininho, na barriga, mas é quente\") e depois o papel dela ficou 1 segundo. Dia 4: dupla com o Kenji para sentir chakra; pisou no pé do Ren para ele não entregar o professor secreto. Dia 5: anotou \"Professor existe. Nome: ?\" e saiu calada no fim da aula.",
-   "importancia": 8
+   "importancia": 8,
+   "stats": {
+    "posto": "Estudante da Academia (turma da professora Jun)",
+    "vila": "Konoha",
+    "natureza": "Fogo (papel de natureza da aula da Jun, dia 3)",
+    "kekkei": "Sharingan: ainda não despertou",
+    "vontade": "Vontade do Fogo (Konoha)",
+    "talento": "Memória documental e caligrafia (ainda sem bônus em número)",
+    "atr": {
+     "int": 12,
+     "sab": 12,
+     "car": 8,
+     "agi": 12,
+     "des": 12,
+     "for": 5,
+     "est": 8,
+     "vig": 8,
+     "per": 11,
+     "emp": 6,
+     "cha": 10
+    },
+    "chakra": 110,
+    "nota": "Atributos criados pela mestra em 01/01/2027, pensados para bater com os ranks que ela já tinha (Ninjutsu E, Genjutsu F, Taijutsu F, Velocidade E, Controle E). O chakra 110 é o aprovado em 31/12. A cabeça dela aparece mais nas perícias do que no atributo."
+   },
+   "pericias": [
+    {
+     "n": "Leitura e escrita",
+     "b": "int",
+     "p": 8
+    },
+    {
+     "n": "Caligrafia",
+     "b": "des",
+     "p": 8
+    },
+    {
+     "n": "Investigação",
+     "b": "int+per",
+     "p": 5
+    },
+    {
+     "n": "Selos de Mão",
+     "b": "des",
+     "p": 3
+    },
+    {
+     "n": "Controle de Chakra",
+     "b": "sab",
+     "p": 1
+    },
+    {
+     "n": "Taijutsu básico",
+     "b": "for+agi",
+     "p": 0
+    }
+   ],
+   "jutsus": [
+    {
+     "nome": "Sentir o próprio chakra",
+     "rank": "",
+     "tipo": "Exercício da Academia",
+     "estado": "Sabe",
+     "custo": "",
+     "foto": "",
+     "nota": "Dia 2: achou o próprio chakra com a ajuda do Kenji (\"pequenininho, aqui na barriga, mas é quente\").",
+     "segredo": false
+    },
+    {
+     "nome": "Papel na palma",
+     "rank": "",
+     "tipo": "Exercício da Academia",
+     "estado": "Aprendendo",
+     "custo": "",
+     "foto": "",
+     "nota": "Dia 2: o papel dela ficou 1 segundo, depois que o Kenji sorriu para ela.",
+     "segredo": false
+    },
+    {
+     "nome": "Katon: Gōkakyū no Jutsu (Bola de Fogo)",
+     "rank": "C",
+     "tipo": "Ninjutsu, Fogo",
+     "estado": "Aprendendo",
+     "custo": "",
+     "foto": "",
+     "nota": "Treina pouco, em casa, e a bola de fogo ainda não sai de verdade. Um primo mais velho já a chamou de \"Uchiha sem fogo\".",
+     "segredo": false
+    }
+   ],
+   "fotos": []
   },
   {
    "nome": "Danzō Shimura",
@@ -540,11 +628,144 @@
    "papel": "Quarto Hokage — o Relâmpago Amarelo de Konoha",
    "conhecido": "",
    "relacao": "",
-   "ficha": "Nome completo: Minato Namikaze",
-   "historia": "",
-   "comportamento": "",
-   "aparicoes": "",
-   "importancia": 8
+   "ficha": "Nome completo: Minato Namikaze\nIdade: uns 30 anos\nClã / família: Namikaze\nPosto: Quarto Hokage, o Relâmpago Amarelo de Konoha\nMestre: foi aluno do Jiraiya",
+   "historia": "O Hokage de agora. Ganhou o apelido de Relâmpago Amarelo porque chega antes do golpe: aparece onde deixou uma marca.\n\nComo Hokage, fez as reformas que a vila vive hoje: ninguém se forma na Academia antes dos 11 ou 12 anos, turmas com clãs misturados, ninja médico nas equipes de missão B para cima, lar para os órfãos da guerra, Polícia mista, mural de pedido de ajuda para os alunos e a escola do selo para quem tem sangue Uzumaki.",
+   "comportamento": "Rápido, gentil e muito eficiente. Trabalha ficha por ficha e não perde um detalhe. O defeito dele: cuida da vila como um sistema, e de perto pode parecer distante.",
+   "aparicoes": "- Ainda não apareceu em cena.",
+   "importancia": 8,
+   "stats": {
+    "posto": "Quarto Hokage",
+    "vila": "Konoha",
+    "natureza": "Vento",
+    "kekkei": "Nenhum",
+    "vontade": "Vontade do Fogo (Konoha)",
+    "talento": "",
+    "atr": {
+     "int": 88,
+     "sab": 86,
+     "car": 80,
+     "agi": 98,
+     "des": 94,
+     "for": 62,
+     "est": 78,
+     "vig": 70,
+     "per": 92,
+     "emp": 66,
+     "cha": 84
+    },
+    "chakra": "",
+    "nota": "Números da mestra (01/01/2027): no material ele é o segundo mais forte em atividade hoje, logo atrás do Nagato, por isso quase tudo em S e a Agilidade em S+. O chakra sai da tabela por faixa. Os custos dos jutsus ficam em branco até a gente combinar."
+   },
+   "pericias": [
+    {
+     "n": "Fūinjutsu",
+     "b": "int+des",
+     "p": 45
+    },
+    {
+     "n": "Selos de Mão",
+     "b": "des",
+     "p": 45
+    },
+    {
+     "n": "Controle de Chakra",
+     "b": "sab",
+     "p": 45
+    },
+    {
+     "n": "Armas ninja (kunai de três pontas)",
+     "b": "des",
+     "p": 40
+    },
+    {
+     "n": "Tática",
+     "b": "int+sab",
+     "p": 40
+    },
+    {
+     "n": "Liderança",
+     "b": "car",
+     "p": 30
+    },
+    {
+     "n": "Taijutsu",
+     "b": "for+agi",
+     "p": 30
+    }
+   ],
+   "jutsus": [
+    {
+     "nome": "Hiraishin no Jutsu (Deus Trovão Voador)",
+     "rank": "S",
+     "tipo": "Ninjutsu, espaço-tempo",
+     "estado": "Sabe",
+     "custo": "",
+     "foto": "",
+     "nota": "Aparece na hora onde deixou uma marca: a kunai de três pontas, um selo no chão ou no corpo de alguém. É o que dá o nome de Relâmpago Amarelo.",
+     "segredo": false
+    },
+    {
+     "nome": "Rasengan",
+     "rank": "A",
+     "tipo": "Ninjutsu",
+     "estado": "Sabe",
+     "custo": "",
+     "foto": "",
+     "nota": "A esfera de chakra girando na palma, criação dele.",
+     "segredo": false
+    },
+    {
+     "nome": "Rasengan de Vento (completo)",
+     "rank": "S",
+     "tipo": "Ninjutsu, Vento",
+     "estado": "Sabe",
+     "custo": "",
+     "foto": "",
+     "nota": "O Rasengan com a natureza vento, completo (caderno, seção 11).",
+     "segredo": false
+    },
+    {
+     "nome": "Modo Sábio (sapos)",
+     "rank": "S",
+     "tipo": "Senjutsu",
+     "estado": "Sabe",
+     "custo": "",
+     "foto": "",
+     "nota": "Modo Sábio perfeito, aprendido na linha do Jiraiya (caderno, seção 11).",
+     "segredo": false
+    },
+    {
+     "nome": "Kuchiyose: sapos",
+     "rank": "B",
+     "tipo": "Invocação",
+     "estado": "Sabe",
+     "custo": "",
+     "foto": "",
+     "nota": "Invoca os sapos do Monte Myōboku, como o Jiraiya.",
+     "segredo": false
+    },
+    {
+     "nome": "Selamentos (Fūinjutsu)",
+     "rank": "S",
+     "tipo": "Fūinjutsu",
+     "estado": "Sabe",
+     "custo": "",
+     "foto": "",
+     "nota": "Mestre de selos: reconheceria a base de um selo Hakke e o defeito dele.",
+     "segredo": false
+    },
+    {
+     "nome": "Hiraishin em rede pela vila",
+     "rank": "S",
+     "tipo": "Ninjutsu, espaço-tempo",
+     "estado": "Sabe",
+     "custo": "",
+     "foto": "",
+     "nota": "Marcas de Hiraishin escondidas por Konoha: ele chega a qualquer ponto da vila num piscar (regras, §18). Se alguém apagar ou mudar uma marca, é sinal de traidor por dentro.",
+     "segredo": true
+    }
+   ],
+   "fotos": []
   },
   {
    "nome": "Hiruzen Sarutobi",
@@ -2222,5 +2443,5 @@
    "txt": "Regras aprovadas em 30/12: marco de treino, salto de tempo novo, refazer o que já acertou (+5), Vontade do Fogo também para rerolar, cura da Kurama. Controle de Chakra subiu de 6 para 7 (0/34); Atletismo 5/30; Taijutsu básico 7/30."
   }
  ],
- "versao": "2027-01-01d"
+ "versao": "2027-01-01e"
 }
